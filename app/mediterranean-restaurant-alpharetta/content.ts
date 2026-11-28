@@ -149,6 +149,10 @@ export const FAQS: Faq[] = [
     a: "Mezze and sharing plates alongside grilled skewers. Hummus della Casa, baba ghanoush, lavender whipped feta, crispy cauliflower, chicken tawook, lamb chops, braised lamb shank and the watermelon and feta salad. Italian dishes and house-made pasta sit on the same menu.",
   },
   {
+    q: "Is the meat at Siena halal?",
+    a: "Yes, the beef and lamb are halal, including the lamb chops, braised lamb shank and filet mignon kabob. Ask your server if you have a question about any other dish.",
+  },
+  {
     q: "Is there much for vegetarians?",
     a: "Yes. Between the hummus, baba ghanoush, whipped feta, crispy cauliflower, the salads and the pastas you can build a full meal without meat. Because everything is shareable, mixed groups eat together easily.",
   },
