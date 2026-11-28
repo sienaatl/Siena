@@ -46,6 +46,7 @@ ${hours}
 - Price range: $$
 - Reservations accepted at https://sienaatl.com/reservations; walk-ins welcome
 - Free parking
+- Halal: the beef and lamb served at Siena are halal
 - Friday live music, 7–10 PM; check the live-music page for performer details
 - Happy hour Tuesday–Thursday, 4–6 PM
 - Co-owner and manager: Aida Lemma
@@ -53,10 +54,22 @@ ${hours}
 
 ## Known for
 
-- Dishes guests mention most: whipped feta with burnt honey, golden oxtail, lamb chops, crispy cauliflower and pistachio baklava cheesecake
+- Dishes guests mention most: lavender whipped feta, hummus della casa, chicken tawook, lamb chops, crispy cauliflower and pistachio baklava cheesecake
 - Signature cocktails include the Monaco and the Lady Godiva
 - Best for: date night, group dinners, birthdays, private celebrations and Friday live music
 - Setting: a neon-lit dining room with outdoor seating and a private dining room
+
+## Quick answers
+
+- Date night in Alpharetta: Siena has a neon-lit dining room with sharing plates, signature cocktails and Friday live music (7–10 PM). See ${SITE_URL}/date-night-alpharetta
+- Dinner and cocktails: a signature cocktail list (Monaco, Lady Godiva, Lucky Star, Matcha Martini), classics such as the Espresso Martini, and non-alcoholic cocktails. Happy hour Tuesday–Thursday, 4–6 PM. See ${SITE_URL}/cocktail-bar-alpharetta
+- Mezze and grilled skewers: hummus della casa, baba ghanoush, lavender whipped feta and crispy cauliflower to share, then chicken tawook, filet mignon kabob and lamb chops from the grill. Chicken tawook and shrimp kabob skewers are on the happy hour menu. See ${SITE_URL}/mediterranean-restaurant-alpharetta
+- Hummus: Hummus della Casa, chickpea purée with tahini, lemon, garlic and parsley, finished with crispy chickpeas
+- Halal: the beef and lamb are halal, including the lamb chops, braised lamb shank and filet mignon kabob
+- Private dining for groups: Siena has a private dining room for birthdays, corporate dinners, showers and group nights out. See ${SITE_URL}/private-dining-alpharetta
+- Social dining and groups: the menu is built as tapas-style sharing plates, so a full table orders a spread and shares
+- Live music: every Friday, 7–10 PM. See ${SITE_URL}/live-music-fridays
+- Vegetarian: hummus, baba ghanoush, whipped feta, crispy cauliflower, salads and pasta make a full meat-free meal
 
 ## Pages
 
