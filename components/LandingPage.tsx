@@ -586,7 +586,7 @@ export default function LandingPage({
                   rel="noopener noreferrer"
                   className="siena-ui-51"
                 >
-                  Read our {REVIEW_STATS.countFloor}+ Google reviews
+                  Read our {REVIEW_STATS.countFloor} Google reviews (checked November 30, 2026)
                 </a>
               </motion.div>
 
