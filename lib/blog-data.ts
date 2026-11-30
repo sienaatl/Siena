@@ -240,7 +240,7 @@ export const blogs: Blog[] = [
     <p class="my-5">You can <a href="/reservations">reserve a table online</a> or walk in when space allows. Choose a date, time and guest count to see availability. For parties of 14 or more, send an <a href="/event-inquiry">event inquiry</a> so our team can discuss the right arrangements. A gallery photo does not confirm that a particular space is available on your date.</p>
     <h2 class="text-white font-semi-bold text-xl">Questions before your first visit</h2>
     <h3 class="text-white font-semi-bold text-lg">Can I visit for brunch?</h3>
-    <p class="my-5">A separate brunch menu is listed online. Call <a href="tel:+14049990373">(404) 999-0373</a> to confirm service dates and hours before making brunch plans. The regular dinner schedule does not confirm brunch availability.</p>
+    <p class="my-5">Brunch is not currently available. Siena serves dinner from 4 PM Tuesday through Sunday. <a href="/reservations">Reserve dinner online</a> or call <a href="tel:+14049990373">(404) 999-0373</a>.</p>
     <h3 class="text-white font-semi-bold text-lg">What if someone has a food allergy?</h3>
     <p class="my-5">Tell the team about allergies or dietary restrictions before ordering. Ask about ingredients and preparation for the dishes you are considering; do not rely on a photo or a general cuisine description to decide whether a dish is suitable.</p>
     <h3 class="text-white font-semi-bold text-lg">How do I plan a group dinner?</h3>
@@ -1088,7 +1088,7 @@ export const blogs: Blog[] = [
     // Blog Page
     title: "The Rise of Mediterranean Italian Restaurants in Alpharetta: A Perfect Blend of Flavor and Tradition",
 
-    description: "Nature provides a lot of delicious food that connects people together just one day at a time. Handcrafted dishes with honest cooking and friendly service at a Mediterranean Italian Restaurant. Relax in comfortable areas and savor each meal. Fresh produce offers better flavors and better meals, daily. Siena cooks Mediterranean dishes with care and quality. Each trip has significant moments, which are provided by tasty food and kind service. People love Mediterranean Food in Alpharetta, as all their food is fresh and comforting. Delicious starters and handcrafted pasta make for fun eating every day. There is brunch on the weekends and happy hour, too. Each meal is an extraordinary experience thanks to careful planning and gracious service. Each meal brings a different taste and satisfaction to the guests; this is the reason why they return.",
+    description: "Nature provides a lot of delicious food that connects people together just one day at a time. Handcrafted dishes with honest cooking and friendly service at a Mediterranean Italian Restaurant. Relax in comfortable areas and savor each meal. Fresh produce offers better flavors and better meals, daily. Siena cooks Mediterranean dishes with care and quality. Each trip has significant moments, which are provided by tasty food and kind service. People love Mediterranean Food in Alpharetta, as all their food is fresh and comforting. Delicious starters and handcrafted pasta make for fun eating every day. Brunch is not currently available. Happy hour runs Tuesday through Thursday, 4–6 PM. Each meal is an extraordinary experience thanks to careful planning and gracious service. Each meal brings a different taste and satisfaction to the guests; this is the reason why they return.",
 
     // SEO
     seo: {
@@ -1130,7 +1130,7 @@ export const blogs: Blog[] = [
     <h2 class="text-white font-semi-bold text-xl">Dining Experiences Match Every Occasion With Comfort</h2>
 
     <p class="my-5">
-    A Mediterranean Italian Restaurant is here to make every day a good day to eat and every occasion a great one to celebrate. Lunch and brunch at weekends are served in comfortable surroundings. Happy hour helps to make pleasant times after long workdays. Each week, families have a chance to relax around a warm and inviting dining experience. Siena also provides private parties, catering and special arrangements. Each event is memorable due to fresh food and comfortable surroundings.
+    A Mediterranean Italian Restaurant is here to make every day a good day to eat and every occasion a great one to celebrate. Lunch and brunch are not currently available. Dinner service begins at 4 PM Tuesday through Sunday. Happy hour helps to make pleasant times after long workdays. Each week, families have a chance to relax around a warm and inviting dining experience. Siena also provides private parties, catering and special arrangements. Each event is memorable due to fresh food and comfortable surroundings.
     </p>
 
     <img class="rounded-xl mb-5" src="/blogs/blog1.webp" alt="Italian Restaurant Alpharetta"/>
@@ -1144,7 +1144,7 @@ export const blogs: Blog[] = [
     <h2 class="text-white font-semi-bold text-xl">Warm Hospitality Makes Every Mediterranean Italian Restaurant Visit Better</h2>
 
     <p class="my-5">
-    Friendly service makes a welcoming moment every day at a Mediterranean Italian Restaurant. The comfortable dining spaces make all visitors feel relaxed at every visit. Each individually prepared meal offers something new, deliciously prepared. Another great way to get people coming back is with a weekend brunch. All restaurant meals, including family dinners, romantic dates and group outings, help support family meals. This is where good hospitality comes in handy and makes each visit memorable from first to last. Quality food and attention are the hallmarks of every meal and it makes a lasting impression.
+    Friendly service makes a welcoming moment every day at a Mediterranean Italian Restaurant. The comfortable dining spaces make all visitors feel relaxed at every visit. Each individually prepared meal offers something new, deliciously prepared. Dinner service begins at 4 PM Tuesday through Sunday; brunch is not currently available. All restaurant meals, including family dinners, romantic dates and group outings, help support family meals. This is where good hospitality comes in handy and makes each visit memorable from first to last. Quality food and attention are the hallmarks of every meal and it makes a lasting impression.
     </p>
 
     <h2 class="text-white font-semi-bold text-xl">Friendly Service creates Long Lasting Relationships</h2>
@@ -1180,7 +1180,7 @@ export const blogs: Blog[] = [
 
     <h2 class="text-white font-semi-bold text-xl mt-3">3. Is Mediterranean Food available at Alpharetta brunch?</h2>
     <p class="mt-2">
-    Yes, weekend brunch is new Mediterranean inspired dishes every weekend. Visitors must say goodbye to their mornings, they are so relaxing and the meals have such a taste. Each brunch visit is a fulfilling dining experience.
+    No. Brunch is not currently available at Siena. Join us for Mediterranean and Italian dinner from 4 PM Tuesday through Sunday.
     </p>
 
     <h2 class="text-white font-semi-bold text-xl mt-3">4. Does the restaurant have happy hour on a daily basis?</h2>
