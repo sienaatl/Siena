@@ -4182,7 +4182,7 @@
     {
       "id": "a58fe893-080c-48f8-8ac4-340bab7c7c21",
       "title": "Customized Experiences",
-      "description": "Every event thoughtfully tailored: menus, pacing, and flow crafted so your gathering feels effortless, elevated, and entirely your own.",
+      "description": "Share your preferred date, guest count, and occasion to discuss menu options, space, and availability with our team. An inquiry is not a confirmed booking.",
       "image_url": "/assets/pages/Home/SS-CustomizedExperience.jpg",
       "ideal": [
         "Bespoke menus",
@@ -10764,7 +10764,7 @@
         "id": "a58fe893-080c-48f8-8ac4-340bab7c7c21",
         "location_id": null,
         "title": "Customized Experiences",
-        "description": "Every event thoughtfully tailored: menus, pacing, and flow crafted so your gathering feels effortless, elevated, and entirely your own.",
+        "description": "Share your preferred date, guest count, and occasion to discuss menu options, space, and availability with our team. An inquiry is not a confirmed booking.",
         "start_date": "2026-05-18",
         "start_time": null,
         "end_time": null,
