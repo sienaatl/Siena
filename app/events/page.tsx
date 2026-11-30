@@ -10,27 +10,27 @@ const steps = [
   {
     num: "01",
     title: "Reach Out",
-    desc: "Contact our events team with your vision, date, and party size. We'll get back to you within 24 hours.",
+    desc: "Share your preferred date, guest count, and occasion with our team.",
   },
   {
     num: "02",
     title: "We Plan Together",
-    desc: "Collaborate with our team to customize the menu, flow, and space to match your occasion perfectly.",
+    desc: "Discuss space, menu options, and availability with our team.",
   },
   {
     num: "03",
     title: "You Celebrate",
-    desc: "Arrive and enjoy. Every detail is handled, from food and service to ambiance, so you can focus on the moment.",
+    desc: "Confirm the arrangements with our team before making plans. An inquiry is not a confirmed booking.",
   },
 ];
 
 const amenities = [
-  "Curated chef-driven menus tailored to your event",
-  "Private and semi-private dining spaces available",
-  "Full bar with custom cocktail pairings",
-  "Dedicated event coordinator from start to finish",
-  "Flexible setup for intimate or larger gatherings",
-  "Audio/visual support available upon request",
+  "Birthday dinners",
+  "Anniversary celebrations",
+  "Corporate and team dinners",
+  "Client dinners",
+  "Showers and family gatherings",
+  "Milestone celebrations",
 ];
 
 export default function Events() {
@@ -154,9 +154,11 @@ export default function Events() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.7, delay: 0.5, ease: "easeOut" }}
             >
-              Whether it&apos;s an intimate celebration or a curated corporate gathering, Siena provides the perfect
-              Mediterranean backdrop: warm, refined, and entirely your own.
+              Siena hosts group dinners and private celebrations in Alpharetta. Share your preferred date, guest count, and occasion so our team can discuss space, menu options, and availability. An inquiry is not a confirmed booking.
             </motion.p>
+            <p className="text-white/80 mt-5">
+              <Link href="/menus" className="underline">View our current menu</Link> or call <a href="tel:+14049990373" className="underline">(404) 999-0373</a> to discuss your gathering.
+            </p>
             <motion.a
               href="/event-inquiry"
               className="group bg-[#e0b265] text-[#1b312e] px-4 md:px-9 mt-[30px] py-2 font-normal text-[14px] md:text-[15px] leading-[24px] flex items-center gap-2 border border-transparent hover:bg-white hover:text-[#1b312e] hover:border-white transition"
@@ -165,7 +167,7 @@ export default function Events() {
               viewport={{ once: true, amount: 0.3 }}
               transition={{ duration: 0.6, delay: 0.65, ease: "easeOut" }}
             >
-              BOOK AN EVENT
+              INQUIRE ABOUT AN EVENT
               <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
                 <path d="M15.3025 11.0285L2 11.0285L2 8.97146L15.3025 8.97146L11.1214 4.45436L12.4872 3L19 10L12.4872 17L11.1214 15.5456L15.3025 11.0285Z" fill="#1b312e" />
               </svg>
