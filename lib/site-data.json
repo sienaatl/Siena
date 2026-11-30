@@ -4134,7 +4134,7 @@
     {
       "id": "c1859cc7-7b3c-4414-8400-c307a97fe014",
       "title": "Private Dinners",
-      "description": "An intimate dinner with warm lighting, thoughtful service, and a menu curated just for your table.",
+      "description": "Plan a group dinner for your occasion. Ask our team about menu options, space, and availability.",
       "image_url": "/assets/pages/Home/SS-PrivateDinner-card.jpg",
       "ideal": [
         "Birthday dinners",
@@ -4170,7 +4170,7 @@
     {
       "id": "bc7cd183-0d44-493c-935a-09befa45a827",
       "title": "Celebrations & Milestones",
-      "description": "From graduations to rehearsal dinners, Siena offers flexible spaces and menus that feel celebratory without being overdone.",
+      "description": "From graduations to rehearsal dinners, share your plans with our team to discuss menu options and availability.",
       "image_url": "/assets/pages/Home/SS-Celeberation.jpg",
       "ideal": [
         "Rehearsal dinners",
@@ -10648,7 +10648,7 @@
         "id": "c1859cc7-7b3c-4414-8400-c307a97fe014",
         "location_id": null,
         "title": "Private Dinners",
-        "description": "An intimate dinner with warm lighting, thoughtful service, and a menu curated just for your table.",
+        "description": "Plan a group dinner for your occasion. Ask our team about menu options, space, and availability.",
         "start_date": "2026-05-18",
         "start_time": null,
         "end_time": null,
@@ -10735,7 +10735,7 @@
         "id": "bc7cd183-0d44-493c-935a-09befa45a827",
         "location_id": null,
         "title": "Celebrations & Milestones",
-        "description": "From graduations to rehearsal dinners, Siena offers flexible spaces and menus that feel celebratory without being overdone.",
+        "description": "From graduations to rehearsal dinners, share your plans with our team to discuss menu options and availability.",
         "start_date": "2026-05-18",
         "start_time": null,
         "end_time": null,
