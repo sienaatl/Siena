@@ -36,9 +36,9 @@ export const VISIT_PLANS: Record<string, VisitPlan> = {
     links: [link("Happy-hour menu", "/menus?tab=happy-hour"), link("Dinner at Siena", "/dinner-alpharetta"), music],
   },
   "brunch-alpharetta": {
-    heading: "Confirm brunch before you visit",
-    text: "Please call to confirm current brunch days, hours and reservations. The online booking calendar currently lists dinner service; contact the team directly for brunch arrangements.",
-    links: [link("Explore the brunch menu", "/menus?tab=weekend-brunch"), groups, link("Dining near Avalon", "/restaurants-near-avalon-alpharetta")],
+    heading: "Brunch is not currently available",
+    text: "Siena does not currently serve brunch. Dinner service begins at 4 PM Tuesday through Sunday; we are closed on Mondays.",
+    links: [link("Explore the dinner menu", "/menus"), groups, link("Dining near Avalon", "/restaurants-near-avalon-alpharetta")],
   },
   "private-dining-alpharetta": {
     heading: "Tell us what you are celebrating",
