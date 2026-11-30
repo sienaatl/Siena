@@ -72,7 +72,7 @@ export const metadata: Metadata = {
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const info = await getRestaurantInfo();
-  const jsonLd = {
+  const restaurantJsonLd = {
     "@context": "https://schema.org",
     "@type": "Restaurant",
     name: "Siena Restaurant & Bar",
@@ -137,6 +137,18 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       },
       result: { "@type": "FoodEstablishmentReservation", name: "Reserve a table at Siena" },
     },
+  };
+
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [restaurantJsonLd, {
+      "@type": "WebSite",
+      "@id": "https://sienaatl.com/#website",
+      url: "https://sienaatl.com/",
+      name: "Siena Restaurant & Bar",
+      publisher: { "@id": "https://sienaatl.com/#restaurant" },
+      inLanguage: "en-US",
+    }],
   };
 
   return (
