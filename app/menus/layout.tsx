@@ -51,7 +51,7 @@ const CURRENCY = "USD";
 function buildMenuSchema() {
   const tabs = (siteData.menuTabs ?? []) as RawTab[];
 
-  const sections = tabs.flatMap((tab) =>
+  const sections = tabs.filter((tab) => tab.id !== "weekend-brunch").flatMap((tab) =>
     (tab.subsections ?? []).map((sec) => ({
       "@type": "MenuSection",
       name: [tab.label, sec.title].filter(Boolean).join(" — ") || sec.title,
