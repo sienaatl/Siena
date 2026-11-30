@@ -130,10 +130,16 @@ export default function Home() {
           />
 
           <p className="hero-fadein mb-5 max-w-xl text-base leading-6 text-white md:text-lg">
-            Mediterranean &amp; Italian dining in Alpharetta
+            Mediterranean &amp; Italian dinner in downtown Alpharetta
+          </p>
+          <p className="hero-fadein mb-4 max-w-2xl text-sm leading-6 text-white">
+            124 Devore Rd, Alpharetta, GA 30009<br />
+            Tue–Thu &amp; Sun 4–10 PM · Fri–Sat 4 PM–12 AM · Closed Monday<br />
+            <a href="tel:+14049990373" className="underline underline-offset-4">Call (404) 999-0373 to reserve a table</a>
           </p>
           <nav aria-label="Explore Siena" className="hero-fadein mb-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white">
             <Link href="/menus" className="underline underline-offset-4">View the menu</Link>
+            <Link href="https://order.toasttab.com/online/sienaatl" className="underline underline-offset-4">Order online</Link>
             <Link href="/reservations" className="underline underline-offset-4">Reserve a table</Link>
             <Link href="/live-music-fridays" className="underline underline-offset-4">Friday live music</Link>
           </nav>
@@ -559,34 +565,6 @@ export default function Home() {
                       <p className="siena-view-170">
                         Chef-crafted Mediterranean plates
                       </p>
-                    </div>
-                    <div className="siena-view-171">
-                      <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 20 20" fill="none"><use href="/assets/siena-ui-icons.svg#siena-icon-12" /></svg>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </motion.a>
-
-            {/* Card top centro - Brunch */}
-            <motion.a
-              href="/menus?tab=weekend-brunch"
-              className="siena-view-172 group"
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.15 }}
-              transition={{ duration: 0.38, delay: 0.08, ease: "easeOut" }}
-              whileHover={{ y: -6, transition: { duration: 0.22 } }}
-            >
-              <Image src="/assets/pages/Home/ETF-Brunch.jpg" alt="Brunch" fill quality={65} sizes="(max-width: 767px) 100vw, 390px" loading="lazy" className="siena-view-41" />
-              <div className="siena-view-168" />
-
-              <div className="siena-view-42">
-                <div className="siena-view-43">
-                  <div className="flex items-end justify-between gap-3">
-                    <div className="min-w-0 flex-1">
-                      <h3 className="siena-view-169">BRUNCH</h3>
-                      <p className="siena-view-170">Call to confirm availability</p>
                     </div>
                     <div className="siena-view-171">
                       <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 20 20" fill="none"><use href="/assets/siena-ui-icons.svg#siena-icon-12" /></svg>
