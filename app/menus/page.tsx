@@ -292,7 +292,7 @@ function MenuContent() {
           <div className="siena-menu-25">
             <div ref={tabsContainerRef} className="overflow-x-auto scrollbar-hide">
               <div className="siena-menu-26">
-                {tabs.map((tab) => {
+                {tabs.filter((tab) => tab.id !== "weekend-brunch").map((tab) => {
                   const isActive = activeTab === tab.id;
                   return (
                     <button
@@ -383,6 +383,9 @@ function MenuContent() {
                       at Siena
                     </motion.span>
                   </div>
+                  {tab.id === "weekend-brunch" && (
+                    <p className="siena-menu-39">Brunch is not currently available. Our regular dinner service begins at 4 PM Tuesday through Sunday. <a href="/reservations" className="underline">Reserve dinner</a>.</p>
+                  )}
                   {tab.id === "happy-hour" && (
                     <p className="siena-menu-39">
                       Tuesday–Thursday · 4–6 PM
