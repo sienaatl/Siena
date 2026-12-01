@@ -130,7 +130,7 @@ export default function Home() {
           />
 
           <p className="hero-fadein mb-5 max-w-xl text-base leading-6 text-white md:text-lg">
-            Mediterranean &amp; Italian dinner in downtown Alpharetta
+            Mediterranean restaurant in downtown Alpharetta
           </p>
           <p className="hero-fadein mb-4 max-w-2xl text-sm leading-6 text-white">
             124 Devore Rd, Alpharetta, GA 30009<br />
