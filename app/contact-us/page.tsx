@@ -586,6 +586,40 @@ export default function ContactUs() {
         </div>
       </section>
 
+      <section className="w-full px-5 py-14" style={{ backgroundColor: "#142117" }}>
+        <div className="mx-auto max-w-4xl text-white/80 leading-7 space-y-4">
+          <h2 className="text-2xl md:text-3xl text-[#e0b265]">Directions, Parking &amp; Visiting Siena in Alpharetta</h2>
+          <p>
+            Siena Restaurant &amp; Bar is located at 124 Devore Rd, Alpharetta, GA 30009, right off Haynes Bridge Road and minutes from Downtown Alpharetta, Avalon, Old Milton Parkway, and GA-400 (Exits 9 and 10). Complimentary on-site parking is available directly outside our entrance, including step-free wheelchair-accessible spaces near the front door, making dinner, Happy Hour, and group arrivals simple without downtown garage traffic.
+          </p>
+          <p>
+            We serve dinner Tuesday through Thursday and Sunday from 4:00 PM to 10:00 PM, and Friday and Saturday from 4:00 PM to 12:00 AM (closed Mondays). Join us Tuesday through Thursday from 4:00 PM to 6:00 PM for Happy Hour, or book a table for Friday Live Music from 7:00 PM to 10:00 PM. Walk-in guests are always welcome at the dining room and cocktail bar subject to seating availability, and online reservations are available anytime through our website or OpenTable.
+          </p>
+          <p>
+            For same-day table requests, dietary questions, takeout orders, or physical gift cards, call our host stand at (404) 999-0373 or email info@sienaatl.com. Planning a birthday dinner, corporate gathering, bridal shower, or off-site Mediterranean and Italian catering in Alpharetta, Roswell, Johns Creek, or Milton? Use our event inquiry form so our hospitality team can follow up with custom menu and seating options.
+          </p>
+          <h3 className="text-xl text-[#e0b265] pt-3">Quick Answers Before You Visit</h3>
+          <p>
+            <strong>How close is Siena to Downtown Alpharetta, Avalon, and Ameris Bank Amphitheatre?</strong> We are about five minutes from Downtown Alpharetta and Avalon and roughly ten minutes from Ameris Bank Amphitheatre, making Siena an easy stop for pre-concert dinners, post-show cocktails on Friday and Saturday nights until midnight, or weeknight dining without downtown parking garages.
+          </p>
+          <p>
+            <strong>How do I reach Siena from GA-400, Roswell, or Johns Creek?</strong> From GA-400, exit at Old Milton Parkway (Exit 10) or Haynes Bridge Road (Exit 9) and head toward Devore Road. Guests arriving from Roswell, Johns Creek, Milton, and Cumming can pull directly into our complimentary surface lot right outside 124 Devore Rd.
+          </p>
+          <p>
+            <strong>Can you accommodate dietary restrictions or allergies?</strong> Yes. Our scratch Mediterranean and Italian menu naturally features vegetarian, vegan, and gluten-free friendly plates, including Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, fresh salads, grilled seafood, and meats. Please mention allergies in your reservation notes or when speaking with our team.
+          </p>
+          <p>
+            <strong>How do I inquire about private events, catering, or lost items?</strong> For groups of eight or more or off-site catering, submit our event inquiry form so co-owner Aida Lemma and our hospitality team can respond with tailored options. For lost items, takeout adjustments, or same-day seating updates, call (404) 999-0373 during business hours.
+          </p>
+          <p>
+            <strong>What are the best times to visit for Happy Hour, live music, or late-night drinks?</strong> Happy Hour runs Tuesday through Thursday from 4:00 PM to 6:00 PM with shareable starters and featured drinks. Live Music Fridays fill the dining room from 7:00 PM to 10:00 PM every week, and on Fridays and Saturdays our bar and kitchen remain open until midnight so you can linger over signature cocktails, wine, and desserts.
+          </p>
+          <p>
+            <strong>Can I order takeout or purchase a gift card online?</strong> Yes. Online pickup orders are prepared fresh by our kitchen through Toast for easy curbside or counter pickup at 124 Devore Rd, and digital e-gift cards can be sent instantly or scheduled for any celebration.
+          </p>
+        </div>
+      </section>
+
       <section className="relative w-full h-[28px] overflow-hidden bg-[#030302]">
         <img src="/assets/divisor_estrella3.svg" alt="decorative divider" className="absolute inset-0 w-full h-full object-cover scale-y-125" />
       </section>

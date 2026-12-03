@@ -368,6 +368,35 @@ export default function AboutUs() {
         </div>
       </section>
 
+      {/* CULINARY ROOTS & HOSPITALITY */}
+      <section className="w-full px-5 py-14" style={{ backgroundColor: "#142117" }}>
+        <div className="mx-auto max-w-4xl text-white/80 leading-7 space-y-4">
+          <h2 className="text-2xl md:text-3xl text-[#e0b265]">Our Kitchen, Hospitality &amp; Alpharetta Roots</h2>
+          <p>
+            Siena Restaurant &amp; Bar was created to bring the unhurried rhythm of Mediterranean and Italian dining to North Fulton. Located at 124 Devore Rd in Alpharetta, GA 30009, our women-led hospitality team and Executive Chef Baba Estavillo built Siena around a simple conviction: great restaurants feel both refined and deeply welcoming, where every plate is cooked from scratch and every guest is greeted like a regular.
+          </p>
+          <p>
+            Our kitchen bridges coastal Mediterranean brightness with comforting Italian technique. Meals naturally start with shareable spreads and tapas—Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, and Calamari Fritti Siena—before moving into handmade pastas like Rigatoni alla Vodka and Bucatini al Pepe Nero, alongside wood-grilled Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops. Our menu welcomes vegetarian, vegan, and gluten-free friendly diners, and finishes with house-made desserts like Pistachio Baklava Cheesecake and Tiramisu della Casa.
+          </p>
+          <p>
+            Beyond the kitchen, Siena is a neighborhood gathering place throughout the week. Stop in Tuesday through Thursday from 4:00 PM to 6:00 PM for Happy Hour, enjoy Live Music Fridays from 7:00 PM to 10:00 PM, linger over signature cocktails until midnight on Fridays and Saturdays, or partner with our team for private dining and off-site catering across Alpharetta, Roswell, Johns Creek, and Milton. Complimentary on-site parking is available right outside our doors. Call (404) 999-0373 or reserve online anytime.
+          </p>
+          <h3 className="text-xl text-[#e0b265] pt-3">Frequently Asked Questions About Siena</h3>
+          <p>
+            <strong>What kind of cuisine does Siena serve?</strong> Siena pairs coastal Mediterranean flavors—fresh herbs, roasted eggplant, whipped feta, grilled meats, and whole Mediterranean seafood—with handmade Italian pastas and classic sauces, all prepared from scratch for sharing or multi-course dining.
+          </p>
+          <p>
+            <strong>Who leads Siena&apos;s kitchen and hospitality team?</strong> Siena is proudly women-led in the heart of Alpharetta, with Executive Chef Baba Estavillo guiding our scratch culinary program and co-owner Aida Lemma overseeing guest hospitality, private dining, and custom event menus.
+          </p>
+          <p>
+            <strong>Is Siena good for date nights, families, and groups?</strong> Yes. Couples love our candlelit tables, cocktail bar, and Friday live music; families appreciate our welcoming staff, shareable plates, and Bambini kids menu; and groups of eight or more can coordinate custom sharing menus for birthdays, anniversaries, showers, and corporate dinners.
+          </p>
+          <p>
+            <strong>Where do guests park, and do we need a reservation?</strong> Free on-site parking is located right outside 124 Devore Rd with step-free accessible spaces near the entrance. Reservations are recommended for Friday and Saturday evenings, while walk-ins are always welcome at our dining room and bar as seating allows.
+          </p>
+        </div>
+      </section>
+
       {/* PHOTO STRIP */}
       <section className="w-full overflow-hidden">
         <style>{`
@@ -375,7 +404,7 @@ export default function AboutUs() {
           .strip-au { display:flex; width:max-content; animation:strip-au 35s linear infinite; }
         `}</style>
         <div className="strip-au">
-          {[0, 1, 2, 3].map((r) => (
+          {[0, 1].map((r) => (
             <div key={r} className="flex">
               {[3, 6, 10, 14, 20, 26].map((n) => (
                 <div key={n} className="flex-shrink-0 h-[220px] md:h-[300px] w-[220px] md:w-[300px] overflow-hidden group">

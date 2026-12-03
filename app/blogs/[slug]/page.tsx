@@ -1,8 +1,8 @@
 import { blogs } from "@/lib/blog-data";
 import { notFound } from "next/navigation";
-import Image from "next/image";
 import { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import BlogDetailClient from "@/components/BlogDetailClient";
 
 // The canonical host. Every other page in the app resolves to the bare domain via
 // metadataBase in app/layout.tsx — these blog URLs were the only ones still on www,
@@ -139,47 +139,7 @@ export default async function BlogDetails({ params }: Props) {
         }}
       />
 
-      <section className="max-w-5xl mx-auto px-5 py-14">
-        {/* Blog Title */}
-
-        <h1 className="text-4xl md:text-4xl font-bold text-center leading-tight mt-15 text-[#e0b265]">
-          {blog.title}
-        </h1>
-
-        {/* Publish Date */}
-
-        <p className="text-center text-white/50 mt-4">
-          Published on {blog.publishedAt}
-        </p>
-
-        {/* Featured Image */}
-
-        <div className="mt-10">
-          <Image
-            src={blog.image}
-            alt={blog.title}
-            width={1200}
-            height={700}
-            preload
-            className="rounded-xl w-full object-cover"
-          />
-        </div>
-
-        {/* Blog Description */}
-
-        <p className="text-lg mt-10 text-white/70">
-          {blog.description}
-        </p>
-
-        {/* Blog Content */}
-
-        <article
-          className="prose prose-lg max-w-none mt-12 text-white/70"
-          dangerouslySetInnerHTML={{
-            __html: blog.content,
-          }}
-        />
-      </section>
+      <BlogDetailClient slug={blog.slug} />
     </>
   );
 }

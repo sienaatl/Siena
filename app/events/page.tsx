@@ -87,7 +87,7 @@ export default function Events() {
           .mq-ev { display:flex; width:max-content; animation:mq-ev 22s linear infinite; }
         `}</style>
         <div className="mq-ev">
-          {[0, 1, 2, 3].map((r) => (
+          {[0, 1].map((r) => (
             <div key={r} className="flex items-center">
               <span className="text-white text-[15px] font-semibold tracking-[0.2em] uppercase px-8 whitespace-nowrap">PRIVATE DINNERS</span>
               <img src="/assets/star.svg" alt="decorative star" className="w-5 h-5 flex-shrink-0" />
@@ -334,6 +334,65 @@ export default function Events() {
               </a>
             </motion.div>
 
+          </div>
+
+          <div className="mx-auto mt-16 max-w-5xl border-t border-white/15 pt-12 text-white/80 leading-7 space-y-5">
+            <h2 className="text-2xl md:text-3xl text-[#e0b265]">Private Events, Group Dining &amp; Catering in Alpharetta</h2>
+            <p>
+              Whether you are planning an executive boardroom dinner, a milestone birthday celebration, a bridal or baby shower, an engagement toast, an anniversary gathering, or a seasonal holiday party, Siena Restaurant &amp; Bar makes group hosting effortless at 124 Devore Rd in Alpharetta, GA 30009. Our warm, European-inspired dining room and full cocktail bar sit just minutes from Downtown Alpharetta, Avalon, Windward, and GA-400, with complimentary on-site parking for all of your guests.
+            </p>
+            <p>
+              Because Executive Chef Baba Estavillo&apos;s kitchen cooks in a generous Mediterranean and Italian sharing-plate tradition, group menus feel abundant, interactive, and seamless to serve. Hosts commonly build a custom progression starting with Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, and Calamari Fritti Siena, followed by handmade pastas like Rigatoni alla Vodka and Bucatini al Pepe Nero, grilled entrées including Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops, and house desserts such as Pistachio Baklava Cheesecake and Tiramisu della Casa.
+            </p>
+            <p>
+              Vegetarian, vegan, and gluten-free friendly guests are naturally well cared for across our menu, and our bar team can tailor welcome cocktails, a curated wine selection from our thirty-bottle list, or zero-proof pairings for your evening. Hosting on a Friday? Live music plays from 7:00 PM to 10:00 PM and adds instant atmosphere to your celebration. Prefer to host at your office, home, or an outside venue in Alpharetta, Roswell, Johns Creek, Milton, or Cumming? Explore our{" "}
+              <Link href="/catering-alpharetta" className="text-[#e0b265] underline">Mediterranean &amp; Italian catering in Alpharetta</Link> or{" "}
+              <Link href="/private-dining-alpharetta" className="text-[#e0b265] underline">private dining guide</Link>, then submit your date and estimated headcount through our{" "}
+              <Link href="/event-inquiry" className="text-[#e0b265] underline">event inquiry form</Link> or call (404) 999-0373.
+            </p>
+            <h3 className="text-xl text-[#e0b265] pt-2">Event Planning Details at a Glance</h3>
+            <p>
+              Our women-led hospitality team coordinates every detail directly—from flexible table layouts for intimate ten-person dinners to larger celebratory clusters across the dining room, custom printed menus, pacing for toasts and speeches, and dedicated service staff. We recommend submitting your inquiry at least two weeks in advance for weekend evenings and earlier for spring showers, graduations, and November–December holiday parties. Dinner service runs Tuesday through Thursday and Sunday from 4:00 PM to 10:00 PM, and Friday and Saturday from 4:00 PM to 12:00 AM, with Tuesday–Thursday Happy Hour from 4:00 PM to 6:00 PM for casual corporate mixers and after-work receptions.
+            </p>
+            <h3 className="text-xl text-[#e0b265] pt-2">Sample Group Menu Progression</h3>
+            <p>
+              <strong>First Course (Shareable Mezze &amp; Antipasti):</strong> Tables open with warm pita and house-made Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, crispy Cavolfiore Croccante, and Calamari Fritti Siena so guests can graze immediately upon arrival while sipping welcome drinks.
+            </p>
+            <p>
+              <strong>Second Course (Handmade Pasta &amp; Grilled Entrées):</strong> Choose a curated mix of Rigatoni alla Vodka, Bucatini al Pepe Nero, Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops—served either family-style down the center of the table or individually plated to match the formality of your event.
+            </p>
+            <p>
+              <strong>Sweet Finish &amp; Bar Pairings:</strong> Close the night with Pistachio Baklava Cheesecake, Tiramisu della Casa, and espresso or digestifs. Our bar team can customize signature welcome cocktails, curated red and white wine pairings from our thirty-bottle cellar, and zero-proof botanical drinks for guests who prefer non-alcoholic options.
+            </p>
+            <h3 className="text-xl text-[#e0b265] pt-2">Private Event FAQs</h3>
+            <p>
+              <strong>What types of events work best at Siena?</strong> Corporate client dinners, executive team celebrations, milestone birthdays, wedding rehearsal dinners, bridal and baby showers, anniversary toasts, graduation dinners, and seasonal holiday parties all fit naturally in our Alpharetta dining room.
+            </p>
+            <p>
+              <strong>Is there parking for large groups?</strong> Yes. Siena has a complimentary surface parking lot right outside 124 Devore Rd with step-free accessible spaces near the entrance, making arrival simple for guests traveling from Downtown Alpharetta, Avalon, Roswell, Johns Creek, Milton, and Cumming.
+            </p>
+            <p>
+              <strong>Can we arrange live music or off-site catering?</strong> Friday evenings feature live music from 7:00 PM to 10:00 PM built right into the atmosphere, and if you are hosting at an office, home, or outside venue, our kitchen provides custom Mediterranean and Italian catering trays for pickup or coordinated drop-off across North Fulton.
+            </p>
+            <p>
+              <strong>How do we confirm availability and pricing?</strong> Share your preferred date, approximate guest count, and event style through our event inquiry form or call (404) 999-0373. Co-owner Aida Lemma and our events team will reply promptly with custom menu options, seating arrangements, and transparent pricing.
+            </p>
+            <h3 className="text-xl text-[#e0b265] pt-2">Why Hosts Across North Fulton Choose Siena</h3>
+            <p>
+              <strong>Central Alpharetta Access Without Parking Stress:</strong> Sitting just off Haynes Bridge Road five minutes from Downtown Alpharetta and Avalon, 124 Devore Rd gives guests easy access from GA-400, Roswell, Johns Creek, Milton, and Cumming—with complimentary surface parking steps from the front door and wheelchair-accessible entry.
+            </p>
+            <p>
+              <strong>Scratch-Made Menu Built for Dietary Variety:</strong> Feeding a mixed group of meat lovers, seafood fans, vegetarians, vegans, and gluten-free diners is effortless when Executive Chef Baba Estavillo&apos;s kitchen prepares Mediterranean mezze, roasted vegetables, fresh salads, handmade pastas, grilled chicken, branzino, salmon, and lamb from scratch every evening.
+            </p>
+            <p>
+              <strong>Warm Atmosphere &amp; Dedicated Women-Led Coordination:</strong> From intimate anniversary tables and rehearsal dinners to corporate client evenings and seasonal holiday receptions, you work directly with our hospitality leadership from your first inquiry through the final dessert course—ensuring attentive pacing, polished cocktails, and a memorable night for every guest.
+            </p>
+            <p>
+              <strong>Flexible Timing for Weeknights &amp; Weekends:</strong> Tuesday through Thursday evenings (including Happy Hour from 4:00 PM to 6:00 PM) offer a relaxed, easy-to-book window for North Fulton corporate dinners, client appreciation receptions, and team milestones, while Friday nights (with live music from 7:00 PM to 10:00 PM) and Saturday evenings (open until midnight) bring high-energy weekend celebration vibes.
+            </p>
+            <p>
+              <strong>Simple Next Steps:</strong> Submit your preferred date, estimated guest count, and any dietary or seating preferences through our online event inquiry form—or call our Alpharetta hospitality desk directly at (404) 999-0373—and our team will send a tailored proposal promptly.
+            </p>
           </div>
         </div>
       </section>

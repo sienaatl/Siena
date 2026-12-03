@@ -18,8 +18,8 @@ for (let i = 45; i <= 186; i++) {
 
 const TOTAL = images.length;
 // Show this many images on first render; user loads more on demand.
-const INITIAL_BATCH = 48;
-const LOAD_MORE_BATCH = 48;
+const INITIAL_BATCH = 16;
+const LOAD_MORE_BATCH = 32;
 
 export default function Gallery() {
   const [visible, setVisible] = useState(INITIAL_BATCH);
@@ -135,7 +135,7 @@ export default function Gallery() {
           .gal-item { animation: gal-fade 0.5s ease both; }
         `}</style>
         <div className="mq-gal">
-          {[0, 1, 2, 3].map((r) => (
+          {[0, 1].map((r) => (
             <div key={r} className="flex items-center">
               <span className="text-white text-[15px] font-semibold tracking-[0.2em] uppercase px-8 whitespace-nowrap">MEDITERRANEAN FLAVORS</span>
               <img src="/assets/star.svg" alt="decorative star" className="w-5 h-5 flex-shrink-0" />
@@ -242,9 +242,7 @@ export default function Gallery() {
                 />
                 <div className="absolute inset-0 bg-[#1b312e]/0 group-hover:bg-[#1b312e]/30 transition-colors duration-400 flex items-center justify-center">
                   <div className="w-9 h-9 border border-[#f4eedd] flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-400">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="#f4eedd" strokeWidth="2">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-4.35-4.35M17 11A6 6 0 115 11a6 6 0 0112 0zm-6-3.5v7m-3.5-3.5h7" />
-                    </svg>
+                    <span aria-hidden="true" className="text-[#f4eedd] text-lg leading-none">+</span>
                   </div>
                 </div>
               </button>
@@ -265,6 +263,48 @@ export default function Gallery() {
               </button>
             </div>
           )}
+
+          <div className="mx-auto mt-14 max-w-4xl border-t border-white/15 pt-10 text-white/80 leading-7 space-y-4">
+            <h2 className="text-2xl text-[#e0b265]">Inside Siena Restaurant &amp; Bar in Alpharetta</h2>
+            <p>
+              Our photo gallery captures the atmosphere, dishes, and craftsmanship you will experience at 124 Devore Rd in Alpharetta, GA 30009. From warm candlelit tables and lush green-and-gold interiors to our lively cocktail bar, every corner of the dining room is designed for unhurried Mediterranean and Italian hospitality—equally welcoming for a Tuesday Happy Hour, a romantic Saturday date night, or a milestone celebration with family and friends.
+            </p>
+            <p>
+              On the culinary side, Executive Chef Baba Estavillo&apos;s scratch kitchen plates vibrant shareable spreads including Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, crispy Cavolfiore Croccante, and Calamari Fritti Siena alongside handmade Rigatoni alla Vodka, Bucatini al Pepe Nero, Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops. At the bar, twelve house cocktails and a thirty-bottle wine list pair naturally with small plates and desserts such as Pistachio Baklava Cheesecake and Tiramisu della Casa.
+            </p>
+            <p>
+              Every Friday evening from 7:00 PM to 10:00 PM, live music fills the dining room, and on Fridays and Saturdays our bar and kitchen stay open until midnight. Complimentary on-site parking is available right outside our doors, minutes from Downtown Alpharetta, Avalon, and the Ameris Bank Amphitheatre. Browse our{" "}
+              <Link href="/menus" className="text-[#e0b265] underline">current dinner and drinks menu</Link>,{" "}
+              <Link href="/reservations" className="text-[#e0b265] underline">reserve a table online</Link>, or explore{" "}
+              <Link href="/private-dining-alpharetta" className="text-[#e0b265] underline">private dining</Link> and{" "}
+              <Link href="/catering-alpharetta" className="text-[#e0b265] underline">catering in Alpharetta</Link>.
+            </p>
+            <h3 className="text-xl text-[#e0b265] pt-3">What You Will Experience at Siena</h3>
+            <p>
+              <strong>Warm, European-Inspired Dining Room:</strong> Deep emerald walls, brushed gold accents, warm pendant lighting, and generous table spacing give Siena an inviting coastal-European elegance that feels equally right for a relaxed weeknight dinner or a dressed-up anniversary celebration.
+            </p>
+            <p>
+              <strong>Scratch-Made Mediterranean &amp; Italian Plates:</strong> Every photo of our food reflects real dishes served nightly—whipped spreads finished with olive oil and herbs, crisp golden calamari and cauliflower, handmade pastas tossed to order, fire-kissed lamb chops and chicken tawook, and plated desserts crafted in house.
+            </p>
+            <p>
+              <strong>Signature Cocktail Bar &amp; Curated Wine List:</strong> Pull up a seat at the bar for Tuesday–Thursday Happy Hour (4:00 PM–6:00 PM), sip one of twelve house cocktails like our espresso martini or citrus-forward Mediterranean pours, or stay late until midnight on Fridays and Saturdays with live music every Friday from 7:00 PM to 10:00 PM.
+            </p>
+            <p>
+              <strong>Celebrations, Private Dinners &amp; Catering:</strong> Our gallery also highlights real birthdays, corporate dinners, showers, and holiday gatherings hosted at 124 Devore Rd. Use our event inquiry form or call (404) 999-0373 to start planning your own evening.
+            </p>
+            <p>
+              <strong>Convenient Alpharetta Location &amp; Hours:</strong> Located at 124 Devore Rd, Alpharetta, GA 30009 with complimentary surface parking and step-free access, Siena is five minutes from Downtown Alpharetta and Avalon and ten minutes from Ameris Bank Amphitheatre. We serve dinner Tuesday–Thursday and Sunday from 4:00 PM to 10:00 PM, and Friday–Saturday from 4:00 PM to 12:00 AM (closed Mondays).
+            </p>
+            <p>
+              <strong>Dining Room &amp; Culinary Highlights:</strong> Whether you are sharing Lavender Whipped Feta and Calamari Fritti Siena at the bar, savoring Rigatoni alla Vodka or Mediterranean Branzino in the main dining room, or celebrating with Pistachio Baklava Cheesecake and Tiramisu della Casa, every visit reflects our commitment to scratch Mediterranean and Italian cooking and warm women-led hospitality.
+            </p>
+            <p>
+              <strong>Plan Your Evening from These Photos:</strong> Seen a dish or cocktail that caught your eye? Explore our full live menu for current ingredients and pricing, check out Tuesday–Thursday Happy Hour from 4:00 PM to 6:00 PM, or reserve a table for Friday Live Music (7:00 PM–10:00 PM) and late-night drinks until midnight on Fridays and Saturdays.
+            </p>
+            <p>
+              <strong>Share Your Siena Moments:</strong> Dining with us at 124 Devore Rd? Follow and tag @sienaatl on Instagram, Facebook, and TikTok—or call (404) 999-0373 if you are planning a birthday, anniversary, corporate dinner, or off-site catering spread in Alpharetta, Roswell, Johns Creek, or Milton.
+            </p>
+          </div>
         </div>
       </section>
 

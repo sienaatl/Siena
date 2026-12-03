@@ -649,6 +649,50 @@ export default function Careers() {
         </div>
       </section>
 
+      {/* CAREERS GUIDE */}
+      <section className="w-full px-5 py-14" style={{ backgroundColor: "#142117" }}>
+        <div className="mx-auto max-w-4xl text-white/80 leading-7 space-y-4">
+          <h2 className="text-2xl md:text-3xl text-[#e0b265]">Working at Siena Restaurant &amp; Bar in Alpharetta</h2>
+          <p>
+            Siena Restaurant &amp; Bar is a women-led, independently operated Mediterranean and Italian restaurant at 124 Devore Rd in Alpharetta, GA 30009, just minutes from Downtown Alpharetta and Avalon. We are always glad to meet warm, dependable hospitality professionals who take pride in scratch cooking, thoughtful tableside service, and creating a dining room where neighborhood regulars and first-time guests feel genuinely welcomed.
+          </p>
+          <p>
+            We accept applications year-round across front-of-house and back-of-house roles, including hosts, servers, food runners, bussers, bartenders, barbacks, prep cooks, line cooks, dishwashers, and shift supervisors. In the kitchen, Executive Chef Baba Estavillo leads a scratch Mediterranean and Italian program focused on handmade pasta, fresh seafood, shareable mezze, and wood-grilled meats. Behind the bar, our team crafts twelve signature cocktails and pours a curated thirty-bottle wine list during dinner service, Tuesday–Thursday Happy Hour, Friday Live Music nights, and late-night Friday–Saturday service until midnight.
+          </p>
+          <p>
+            Because Siena is closed on Mondays and opens at 4:00 PM Tuesday through Sunday (closing at 10:00 PM Tuesday–Thursday and Sunday, and 12:00 AM Friday–Saturday), our schedule supports consistent evening shifts with predictable days off and free on-site parking for staff. Whether you are an experienced fine-casual server, a creative bartender, or a line cook looking to grow in a chef-driven kitchen, complete the application form above with your preferred position and availability—or call (404) 999-0373 with questions. Our leadership team reviews every submission directly and reaches out promptly when an opening matches your background.
+          </p>
+          <h3 className="text-xl text-[#e0b265] pt-3">Roles Across Our Alpharetta Restaurant</h3>
+          <p>
+            <strong>Hosts &amp; Guest Relations:</strong> As the first smile guests see at 124 Devore Rd, hosts manage OpenTable reservations, welcome walk-in diners, coordinate pacing with the dining room and bar, and help private event groups settle in smoothly.
+          </p>
+          <p>
+            <strong>Servers, Food Runners &amp; Bussers:</strong> Our dining room team guides guests through Executive Chef Baba Estavillo&apos;s shareable Mediterranean and Italian menu, recommends wine and cocktail pairings, accommodates dietary preferences with care, and delivers polished, unhurried hospitality.
+          </p>
+          <p>
+            <strong>Bartenders &amp; Barbacks:</strong> Siena&apos;s bar is a centerpiece of the room—especially during Tuesday–Thursday Happy Hour (4:00 PM–6:00 PM), Friday Live Music (7:00 PM–10:00 PM), and Friday–Saturday late-night service until midnight. Bartenders craft twelve house cocktails, pour from our thirty-bottle wine list, and build loyal local regulars.
+          </p>
+          <p>
+            <strong>Line Cooks, Prep Cooks &amp; Dishwashers:</strong> Our back-of-house team takes pride in scratch execution—preparing house mezze spreads, handmade pastas, fresh seafood, grilled meats, and desserts in a clean, organized, team-oriented kitchen.
+          </p>
+          <p>
+            <strong>How Our Hiring Process Works:</strong> Submit your details and resume above. If your availability and experience fit an active opening, our management team will contact you to schedule an in-person conversation at Siena in Alpharetta.
+          </p>
+          <p>
+            <strong>What Makes Our Culture Different:</strong> As an independent, women-led restaurant in North Fulton, we value clear communication, mutual respect between front-of-house and back-of-house, thorough menu and wine training, and a genuinely collaborative floor where everyone pitches in so guests leave thrilled.
+          </p>
+          <p>
+            <strong>Location, Commute &amp; Schedule:</strong> Siena is located at 124 Devore Rd, Alpharetta, GA 30009—easily accessible from GA-400 (Exits 9 and 10), Old Milton Parkway, Haynes Bridge Road, Roswell, Johns Creek, Milton, and Cumming, with complimentary on-site employee parking and Mondays off every week. Questions about a position? Email info@sienaatl.com or call (404) 999-0373.
+          </p>
+          <p>
+            <strong>Training, Growth &amp; Hospitality Standards:</strong> New team members receive hands-on guidance on our Mediterranean and Italian dishes, wine and cocktail program, dietary accommodations, and tableside pacing. Many of our strongest hosts, servers, bartenders, and cooks have grown their responsibilities with us as Siena has become a year-round destination for weeknight dinners, Friday live music, private celebrations, and catering across Alpharetta.
+          </p>
+          <p>
+            <strong>Part-Time &amp; Full-Time Evening Shifts:</strong> Whether you are balancing university classes, building a long-term culinary career, or bringing years of fine-casual dining experience, let us know your preferred days and shift goals in the notes above so our leadership team can match you with the right role.
+          </p>
+        </div>
+      </section>
+
       {/* PHOTO STRIP */}
       <section className="w-full overflow-hidden">
         <style>{`
@@ -656,7 +700,7 @@ export default function Careers() {
           .strip-car { display:flex; width:max-content; animation:strip-car 35s linear infinite; }
         `}</style>
         <div className="strip-car">
-          {[0, 1, 2, 3].map((r) => (
+          {[0, 1].map((r) => (
             <div key={r} className="flex">
               {[2, 5, 9, 13, 17, 23].map((n) => (
                 <div key={n} className="flex-shrink-0 h-[220px] md:h-[300px] w-[220px] md:w-[300px] overflow-hidden group">
