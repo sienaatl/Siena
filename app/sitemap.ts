@@ -28,6 +28,7 @@ const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   { path: "/wine-bar-alpharetta", priority: 0.8, lastModified: "2026-10-25" },
   { path: "/holiday-parties-alpharetta", priority: 0.9, lastModified: "2026-10-25" },
   { path: "/cocktail-bar-alpharetta", priority: 0.8, lastModified: "2026-10-25" },
+  { path: "/late-night-bar-alpharetta", priority: 0.8, lastModified: "2026-12-03" },
   { path: "/restaurants-near-ameris-bank-amphitheatre", priority: 0.7, lastModified: "2026-09-24" },
   { path: "/restaurants-near-avalon-alpharetta", priority: 0.7, lastModified: "2026-09-24" },
   { path: "/dinner-alpharetta", priority: 0.7, lastModified: "2026-10-25" },
