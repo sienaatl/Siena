@@ -70,7 +70,7 @@ const restaurantJsonLd = {
       publisher: { "@type": "Organization", name: "FOX 5 Atlanta" },
     },
     {
-      "@type": "Review",
+      "@type": "NewsArticle",
       name: "Siena brings Euro-style vibes to Alpharetta",
       url: "https://www.ajc.com/food-and-dining/2026/02/siena-brings-euro-style-vibes-to-alpharetta/",
       publisher: { "@type": "Organization", name: "The Atlanta Journal-Constitution" },
