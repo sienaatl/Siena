@@ -88,6 +88,7 @@ ${hours}
 - [Date Night](${SITE_URL}/date-night-alpharetta): dinner for two
 - [Dinner](${SITE_URL}/dinner-alpharetta): evening dining
 - [Happy Hour](${SITE_URL}/happy-hour-alpharetta): menu and specials
+- [Late-Night Bar](${SITE_URL}/late-night-bar-alpharetta): Friday & Saturday drinks and small plates until midnight
 - [Live Music](${SITE_URL}/live-music-fridays): Friday music series
 - [Brunch](${SITE_URL}/brunch-alpharetta): current brunch availability and dinner hours
 - [Private Dining](${SITE_URL}/private-dining-alpharetta): groups and celebrations
