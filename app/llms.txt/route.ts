@@ -91,6 +91,7 @@ ${hours}
 - [Live Music](${SITE_URL}/live-music-fridays): Friday music series
 - [Brunch](${SITE_URL}/brunch-alpharetta): current brunch availability and dinner hours
 - [Private Dining](${SITE_URL}/private-dining-alpharetta): groups and celebrations
+- [Catering](${SITE_URL}/catering-alpharetta): Mediterranean & Italian catering in Alpharetta and North Fulton
 - [Birthdays](${SITE_URL}/birthday-dinner-alpharetta): birthday dinners
 - [Near Avalon](${SITE_URL}/restaurants-near-avalon-alpharetta): dinner around a visit to Avalon
 - [Near Ameris Bank Amphitheatre](${SITE_URL}/restaurants-near-ameris-bank-amphitheatre): concert-night planning

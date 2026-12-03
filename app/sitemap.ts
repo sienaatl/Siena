@@ -34,6 +34,7 @@ const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   { path: "/vegetarian-restaurant-alpharetta", priority: 0.7, lastModified: "2026-10-25" },
   { path: "/best-restaurants-alpharetta", priority: 0.8 },
   { path: "/private-dining-alpharetta", priority: 0.85, lastModified: "2026-10-25" },
+  { path: "/catering-alpharetta", priority: 0.85, lastModified: "2026-12-03" },
   { path: "/alpharetta-restaurant-week", priority: 0.3, lastModified: "2026-12-03" },
   { path: "/date-night-alpharetta", priority: 0.8, lastModified: "2026-10-25" },
   { path: "/birthday-dinner-alpharetta", priority: 0.8, lastModified: "2026-12-03" },

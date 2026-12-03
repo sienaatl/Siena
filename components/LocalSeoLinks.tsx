@@ -18,6 +18,7 @@ const links = [
   ["Vegetarian Alpharetta", "/vegetarian-restaurant-alpharetta"],
   ["Date Night Alpharetta", "/date-night-alpharetta"],
   ["Private Dining Alpharetta", "/private-dining-alpharetta"],
+  ["Catering Alpharetta", "/catering-alpharetta"],
   ["Birthday Dinner Alpharetta", "/birthday-dinner-alpharetta"],
   ["Brunch Alpharetta", "/brunch-alpharetta"],
   ["Happy Hour Alpharetta", "/happy-hour-alpharetta"],
