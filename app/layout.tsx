@@ -84,12 +84,20 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     "@id": "https://sienaatl.com/#restaurant",
     url: "https://sienaatl.com/",
     telephone: info.phone.replace(/[^\d+]/g, ""),
-    priceRange: "$$",
+    priceRange: "$$$",
     menu: "https://sienaatl.com/menus",
     hasMenu: { "@type": "Menu", "@id": "https://sienaatl.com/menus#menu", url: "https://sienaatl.com/menus" },
     servesCuisine: ["Italian", "Mediterranean"],
     acceptsReservations: "https://sienaatl.com/reservations",
     hasMap: info.maps_url,
+    amenityFeature: [
+      { "@type": "LocationFeatureSpecification", name: "Free parking", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Wheelchair accessible entrance", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Outdoor seating", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Private dining", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Live music on Fridays", value: true },
+      { "@type": "LocationFeatureSpecification", name: "Full cocktail bar", value: true },
+    ],
     areaServed: {
       "@type": "City",
       name: "Alpharetta",
@@ -121,7 +129,20 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       "https://www.threads.net/@sienaatl",
       info.maps_url,
       "https://www.opentable.com/r/siena-restaurant-alpharetta",
-      "https://www.tripadvisor.com/Restaurant_Review-g29196-d34075603-Reviews-Siena_Restaurant-Alpharetta_Georgia.html",
+    ],
+    subjectOf: [
+      {
+        "@type": "NewsArticle",
+        name: "Dining Out Tuesdays: Alpharetta's Siena",
+        url: "https://www.fox5atlanta.com/news/dining-out-tuesdays-alpharettas-siena",
+        publisher: { "@type": "Organization", name: "FOX 5 Atlanta" },
+      },
+      {
+        "@type": "Review",
+        name: "Siena brings Euro-style vibes to Alpharetta",
+        url: "https://www.ajc.com/food-and-dining/2026/02/siena-brings-euro-style-vibes-to-alpharetta/",
+        publisher: { "@type": "Organization", name: "The Atlanta Journal-Constitution" },
+      },
     ],
     // Restaurant is the most specific LocalBusiness type. Reviews remain visible
     // on the site, but self-serving aggregate ratings do not belong in this node.
