@@ -113,12 +113,12 @@ export const BLOCKS: Block[] = [
     kind: "split",
     bg: "green",
     heading: "Where It Sits",
-    script: "downtown, near avalon",
+    script: "on devore rd near avalon",
     image: "/assets/Siena_20.03.26-A-05.webp",
-    alt: "The entrance and host stand at Siena Restaurant & Bar on Devore Rd in downtown Alpharetta",
+    alt: "The entrance and host stand at Siena Restaurant & Bar on Devore Rd in Alpharetta",
     paras: [
-      "124 Devore Rd puts Siena in <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta</a>, minutes from Avalon and the Ameris Bank Amphitheatre. It works as a stop before a show or after an afternoon out.",
-      "It is a short drive from Roswell, Johns Creek, Milton and Cumming, which is part of why people from across North Atlanta have it on their list already.",
+      "124 Devore Rd places Siena right alongside the top <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta restaurants</a>, minutes from Avalon and the Ameris Bank Amphitheatre. It works as a stop before a show or after an afternoon out.",
+      "It is a short drive from Roswell, Johns Creek, Milton and Cumming, which is part of why people comparing <a href=\"/best-restaurants-alpharetta\">Alpharetta restaurants</a> across North Atlanta already have Siena on their list.",
       "Parking is straightforward and the entrance is step-free.",
     ],
   },
@@ -127,7 +127,7 @@ export const BLOCKS: Block[] = [
 export const FAQS: Faq[] = [
   {
     q: "When did Siena open?",
-    a: "December 2025, at 124 Devore Rd in downtown Alpharetta.",
+    a: "December 2025, at 124 Devore Rd in Alpharetta, GA 30009.",
   },
   {
     q: "What kind of food is it?",
