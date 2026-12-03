@@ -1,3 +1,4 @@
+"use client";
 import LandingPage from "@/components/LandingPage";
 import { H1, H1_SCRIPT, MARQUEE, INTRO, BLOCKS, FAQS, REVIEWS, PRACTICAL, CLOSING } from "./content";
 

@@ -1,25 +1,6 @@
-import type { Metadata } from "next";
+"use client";
 import Link from "next/link";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
-
-export const metadata: Metadata = {
-  title: "Birthday Dinner in Alpharetta, GA",
-  description: "Celebrate a birthday dinner at Siena in Alpharetta with Mediterranean-inspired cuisine, cocktails, wine and an elevated atmosphere.",
-  alternates: { canonical: "https://sienaatl.com/birthday-dinner-alpharetta" },
-  openGraph: {
-    title: "Birthday Dinner in Alpharetta | Siena",
-    description: "Celebrate birthdays and special occasions at Siena in Alpharetta, Georgia.",
-    url: "https://sienaatl.com/birthday-dinner-alpharetta",
-    type: "website",
-    images: [{ url: "/assets/Siena_20.03.26-A-02.webp", width: 1200, height: 630, alt: "Siena Restaurant & Bar in Alpharetta" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Birthday Dinner in Alpharetta | Siena",
-    description: "Celebrate birthdays and special occasions at Siena in Alpharetta, Georgia.",
-    images: ["/assets/Siena_20.03.26-A-02.webp"],
-  },
-};
 
 export default function BirthdayDinnerPage() {
   return (
@@ -43,15 +24,21 @@ export default function BirthdayDinnerPage() {
           </section>
           <section>
             <h2 className="text-3xl text-[#e0b265] mb-4">Choose the Food and Atmosphere</h2>
-            <p>Explore the <Link className="underline text-[#e0b265]" href="/menus">current dinner and drinks menus</Link> before inviting your guests. Mediterranean and Italian-inspired dishes, cocktails and wine give your group a starting point for planning the evening. Tell the team about dietary needs before you arrive so they can discuss suitable options.</p>
-            <p className="mt-4">Planning a Friday celebration? See our <Link className="underline text-[#e0b265]" href="/live-music-fridays">Live Music Fridays</Link> page for music from 7–10 PM. For a birthday dinner for two, explore our <Link className="underline text-[#e0b265]" href="/date-night-alpharetta">date-night dining</Link> page and choose the evening that suits you.</p>
+            <p>Explore the <Link className="underline text-[#e0b265]" href="/menus">current dinner and drinks menus</Link> before inviting your guests. Start the celebration with shareable Mediterranean mezze, house-made hummus, warm bread and appetizers that get the whole table talking, then move into handmade Italian pastas, fresh Mediterranean seafood, grilled lamb and prime steaks. Tell the team about dietary needs—including vegetarian or gluten-conscious guests—before you arrive so we can recommend suitable dishes.</p>
+            <p className="mt-4">Our full bar crafts signature cocktails, celebratory martinis, curated wines by the glass or bottle, and zero-proof mocktails. Planning a Friday celebration? See our <Link className="underline text-[#e0b265]" href="/live-music-fridays">Live Music Fridays</Link> page for live performances from 7–10 PM, and on Friday and Saturday nights our <Link className="underline text-[#e0b265]" href="/late-night-bar-alpharetta">late-night bar</Link> stays open until midnight so your birthday toast never feels rushed. For a birthday dinner for two, explore our <Link className="underline text-[#e0b265]" href="/date-night-alpharetta">date-night dining</Link> page and choose the evening that suits you.</p>
+          </section>
+          <section>
+            <h2 className="text-3xl text-[#e0b265] mb-4">Hours, Location &amp; Free Parking</h2>
+            <p>Siena Restaurant &amp; Bar is located at 124 Devore Rd, Alpharetta, GA 30009, right in downtown Alpharetta with free on-site parking for all guests—making it effortless for friends and family arriving from Roswell, Milton, Johns Creek and across North Atlanta. Dinner service runs Tuesday through Thursday and Sunday from 4:00 PM to 10:00 PM, and Friday through Saturday from 4:00 PM to 12:00 AM (closed Mondays). For weekday celebrations, happy hour runs Tuesday through Thursday from 4:00 PM to 6:00 PM.</p>
           </section>
           <section>
             <h2 className="text-3xl text-[#e0b265] mb-4">Questions Before You Book?</h2>
             <h3 className="text-xl text-white mb-2">Can I bring a cake or decorations?</h3>
             <p>Call <a className="underline text-[#e0b265]" href="tel:+14049990373">(404) 999-0373</a> to check arrangements for cakes, decorations and other special requests before bringing them. The team can confirm any applicable requirements.</p>
             <h3 className="text-xl text-white mt-5 mb-2">How do I reserve for a group?</h3>
-            <p>Check the online calendar for your party size. If your group needs arrangements beyond the available table options, contact the private dining team through the event inquiry form.</p>
+            <p>Check the online calendar for your party size. If your group needs arrangements beyond the available table options, contact the private dining team through the event inquiry form to review seating and menu options.</p>
+            <h3 className="text-xl text-white mt-5 mb-2">What is the dress code for a birthday dinner at Siena?</h3>
+            <p>Smart casual to upscale evening attire fits right in. Guests dress comfortably for weeknight dinners and step it up for Friday live music, Saturday nights and milestone birthday celebrations.</p>
           </section>
         </div>
         <div className="flex flex-wrap justify-center gap-4">
