@@ -155,7 +155,7 @@ export default function Home() {
 
         <div className="absolute inset-0 bg-black/50" />
 
-        <div className="siena-view-142 pb-32 md:pb-20">
+        <div className="siena-view-142">
           {/* Above the fold, so it competes with the LCP poster. next/image
               serves AVIF at the size actually rendered instead of the full
               746px original; eager because the default here would be lazy. */}
@@ -168,6 +168,7 @@ export default function Home() {
             loading="eager"
             className="w-[280px] md:w-[400px] h-auto mb-5 hero-fadein"
           />
+
           <form
             onSubmit={handleBookNow}
             className="hero-fadein w-full max-w-[760px] flex flex-col sm:flex-row items-stretch bg-black/35 backdrop-blur-md border border-white/25 divide-y sm:divide-y-0 sm:divide-x divide-white/20"
@@ -244,24 +245,25 @@ export default function Home() {
             </span>
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 20 20" fill="none" className="siena-view-64"><use href="/assets/siena-ui-icons.svg#siena-icon-3" className="siena-view-149" /></svg>
           </Link>
-        </div>
-
-        {/* Hero info block — positioned at bottom right */}
-        <div className="hero-fadein absolute bottom-3 left-4 right-4 z-20 text-right md:left-auto md:bottom-16 md:right-8 lg:right-12 md:max-w-md">
-          <p className="mb-1.5 text-sm leading-5 text-white md:text-base md:leading-6">
-            Mediterranean restaurant in downtown Alpharetta
-          </p>
-          <p className="mb-2.5 text-xs leading-5 text-white/90 md:text-sm md:leading-6">
-            124 Devore Rd, Alpharetta, GA 30009<br />
-            Tue–Thu &amp; Sun 4–10 PM · Fri–Sat 4 PM–12 AM · Closed Monday<br />
-            <a href="tel:+14049990373" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Call (404) 999-0373 to reserve a table</a>
-          </p>
-          <nav aria-label="Explore Siena" className="flex flex-wrap justify-end gap-x-4 gap-y-1.5 text-xs text-white md:text-sm">
-            <Link href="/menus" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">View the menu</Link>
-            <Link href="https://order.toasttab.com/online/sienaatl" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Order online</Link>
-            <Link href="/reservations" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Reserve a table</Link>
-            <Link href="/live-music-fridays" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Friday live music</Link>
-          </nav>
+          {/* Restaurant details: bottom-right corner of the hero on tablet and
+              desktop (above the address/phone bar), in normal flow under the
+              booking form on phones so it never covers the logo or the form. */}
+          <div className="hero-fadein mt-6 flex max-w-md flex-col items-center text-center md:absolute md:bottom-20 md:right-8 md:mt-0 md:items-end md:text-right lg:right-12">
+            <p className="mb-2 text-base leading-6 text-white md:text-lg">
+              Mediterranean restaurant in downtown Alpharetta
+            </p>
+            <p className="mb-3 text-sm leading-6 text-white">
+              124 Devore Rd, Alpharetta, GA 30009<br />
+              Tue–Thu &amp; Sun 4–10 PM · Fri–Sat 4 PM–12 AM · Closed Monday<br />
+              <a href="tel:+14049990373" className="underline underline-offset-4">Call (404) 999-0373 to reserve a table</a>
+            </p>
+            <nav aria-label="Explore Siena" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white md:justify-end">
+              <Link href="/menus" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">View the menu</Link>
+              <Link href="https://order.toasttab.com/online/sienaatl" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Order online</Link>
+              <Link href="/reservations" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Reserve a table</Link>
+              <Link href="/live-music-fridays" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Friday live music</Link>
+            </nav>
+          </div>
         </div>
 
         {/* Barra inferior — ubicación e Instagram */}
