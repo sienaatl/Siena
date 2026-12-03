@@ -113,6 +113,29 @@ export const BLOCKS: Block[] = [
       "We recommend reaching out at least one to two weeks ahead for larger gatherings, especially during spring celebrations and the <a href=\"/holiday-parties-alpharetta\">holiday party season</a>.",
     ],
   },
+  {
+    kind: "cards",
+    bg: "black",
+    icon: "/assets/icon_aboutus.svg",
+    heading: "Catering Formats & Service Areas",
+    script: "alpharetta & north fulton",
+    intro:
+      "Prepared fresh in our kitchen at 124 Devore Rd, Alpharetta, GA 30009 and tailored to your event schedule, headcount, and serving style.",
+    cards: [
+      {
+        title: "Pickup & Drop-Off Catering",
+        desc: "Convenient scheduled pickup from our Alpharetta kitchen or coordinated drop-off for offices, residences, and local event venues.",
+      },
+      {
+        title: "Family-Style & Buffet Spreads",
+        desc: "Generous trays of mezze, handmade pasta, grilled meats, seafood, and desserts designed for easy serving and memorable presentation.",
+      },
+      {
+        title: "North Fulton Coverage",
+        desc: "Serving Downtown Alpharetta, Avalon, Windward, Roswell, Johns Creek, Milton, and Cumming with direct coordination from our team.",
+      },
+    ],
+  },
 ];
 
 export const FAQS: Faq[] = [
