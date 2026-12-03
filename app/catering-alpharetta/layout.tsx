@@ -37,9 +37,35 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     })),
   };
 
+  const serviceSchema = {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    name: "Mediterranean & Italian Catering in Alpharetta",
+    serviceType: "Event Catering",
+    url: "https://sienaatl.com/catering-alpharetta",
+    description:
+      "Custom Mediterranean and Italian catering from Siena Restaurant & Bar in Alpharetta for corporate events, weddings, showers, and private celebrations across North Fulton.",
+    provider: {
+      "@type": "Restaurant",
+      "@id": "https://sienaatl.com/#restaurant",
+      name: "Siena Restaurant & Bar",
+      telephone: "+1-404-999-0373",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "124 Devore Rd",
+        addressLocality: "Alpharetta",
+        addressRegion: "GA",
+        postalCode: "30009",
+        addressCountry: "US",
+      },
+    },
+    areaServed: ["Alpharetta", "Roswell", "Johns Creek", "Milton", "Cumming"],
+  };
+
   return (
     <>
       <BreadcrumbSchema trail={[{ name: "Catering in Alpharetta", path: "/catering-alpharetta" }]} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       {children}
     </>

@@ -460,7 +460,7 @@ export default function Home() {
 
         <section aria-labelledby="plan-your-evening" className="mx-auto max-w-6xl px-5 py-12 text-white">
           <h2 id="plan-your-evening" className="mb-7 text-center text-3xl text-[#e0b265]">Plan your evening at Siena</h2>
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             <article className="border border-white/20 p-6">
               <h3 className="text-xl text-[#e0b265]">Happy hour</h3>
               <p className="my-4 leading-7">Meet after work Tuesday through Thursday, 4–6 PM. Check the current food and drinks menu before you visit, then stay for dinner.</p>
@@ -475,6 +475,11 @@ export default function Home() {
               <h3 className="text-xl text-[#e0b265]">Groups and private dining</h3>
               <p className="my-4 leading-7">Planning a birthday, business dinner or social gathering? Send your date and guest count. Our team will discuss the menu, space and availability.</p>
               <Link href="/private-dining-alpharetta" className="underline underline-offset-4">Explore private dining</Link>
+            </article>
+            <article className="border border-white/20 p-6">
+              <h3 className="text-xl text-[#e0b265]">Catering in Alpharetta</h3>
+              <p className="my-4 leading-7">Bring Siena&apos;s scratch-made mezze spreads, handmade pasta, grilled entrées, and desserts to your office, home, or venue across Alpharetta and North Fulton.</p>
+              <Link href="/catering-alpharetta" className="underline underline-offset-4">Explore catering in Alpharetta</Link>
             </article>
           </div>
           <div className="mt-8 border-t border-white/20 pt-6 text-center leading-7">

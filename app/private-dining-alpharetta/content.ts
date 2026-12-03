@@ -136,6 +136,7 @@ export const BLOCKS: Block[] = [
       "Send us the date, a rough headcount and what the night is for. That is enough for us to come back with options.",
       "<a href=\"/events\">See the events page</a> or <a href=\"/event-inquiry\">fill in the enquiry form</a> and the team will be in touch. If you would rather talk it through, call the restaurant and ask for the events team.",
       "For a smaller table that does not need a full event setup, a normal <a href=\"/reservations\">reservation</a> is often all you need.",
+      "Hosting at your office, home, or an outside venue instead? Explore our <a href=\"/catering-alpharetta\">Mediterranean &amp; Italian catering in Alpharetta</a>.",
     ],
   },
 ];
