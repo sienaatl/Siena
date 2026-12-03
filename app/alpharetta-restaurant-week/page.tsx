@@ -86,6 +86,10 @@ export default function AlpharettaRestaurantWeekPage() {
               <h3 className="text-xl font-semibold text-[#1b312e]">Where is Siena located and is parking free?</h3>
               <p className="mt-1">Siena Restaurant &amp; Bar is located at 124 Devore Rd, Alpharetta, GA 30009, right in downtown Alpharetta near Main Street, Avalon and Ameris Bank Amphitheatre, with free on-site parking for all guests.</p>
             </div>
+            <div>
+              <h3 className="text-xl font-semibold text-[#1b312e]">What makes Siena a favorite for Alpharetta diners year-round?</h3>
+              <p className="mt-1">Even outside of Restaurant Week, guests visit Siena for a complete multi-course Mediterranean and Italian experience—starting with shareable hummus, warm pita, calamari and mezze before moving to handmade pastas, grilled branzino, lamb chops, chicken tawook and steaks. Pair dinner with house cocktails like the Monaco and Lady Godiva, coastal Mediterranean wines, tiramisu and warm baklava in an upscale yet welcoming dining room.</p>
+            </div>
           </div>
         </div>
 
