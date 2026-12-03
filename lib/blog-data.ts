@@ -216,7 +216,7 @@ export const blogs: Blog[] = [
     title: "Alpharetta Restaurant Hidden Gems: A Dinner Guide to Siena",
     description: "Looking for a new dinner spot in Alpharetta? Explore Siena's Mediterranean and Italian dishes, shared plates, cocktails and Friday live music, with practical tips for your visit.",
     seo: {
-      title: "Alpharetta Restaurant Hidden Gems | Discover Siena",
+      title: "Alpharetta Restaurant Hidden Gems",
       description: "Discover Siena on Devore Road: Mediterranean and Italian dinner, shared plates, cocktails and Friday live music. Get menu, parking and reservation tips.",
       keywords: ["Alpharetta restaurant hidden gems", "Siena Restaurant Alpharetta"],
     },

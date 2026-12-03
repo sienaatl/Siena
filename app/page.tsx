@@ -121,7 +121,7 @@ export default function Home() {
               746px original; eager because the default here would be lazy. */}
           <Image
             src="/assets/logo_hero.webp"
-            alt="Logo"
+            alt="Siena Restaurant & Bar"
             width={746}
             height={440}
             sizes="(max-width: 767px) 280px, 400px"
@@ -283,22 +283,22 @@ export default function Home() {
               <span className="siena-view-93">
                 MEDI-TALIAN CUISINE
               </span>
-              <img width={29} height={29} src="/assets/star.svg" alt="star" className="w-5 h-5 flex-shrink-0" />
+              <img width={29} height={29} src="/assets/star.svg" alt="" aria-hidden="true" className="w-5 h-5 flex-shrink-0" />
 
               <span className="siena-view-93">
                 CHEF-DRIVEN EXPERIENCE
               </span>
-              <img width={29} height={29} src="/assets/star.svg" alt="star" className="w-5 h-5 flex-shrink-0" />
+              <img width={29} height={29} src="/assets/star.svg" alt="" aria-hidden="true" className="w-5 h-5 flex-shrink-0" />
 
               <span className="siena-view-93">
                 ELEVATED SHARED PLATES
               </span>
-              <img width={29} height={29} src="/assets/star.svg" alt="star" className="w-5 h-5 flex-shrink-0" />
+              <img width={29} height={29} src="/assets/star.svg" alt="" aria-hidden="true" className="w-5 h-5 flex-shrink-0" />
 
               <span className="siena-view-93">
                 REFINED YET INVITING ATMOSPHERE
               </span>
-              <img width={29} height={29} src="/assets/star.svg" alt="star" className="w-5 h-5 flex-shrink-0" />
+              <img width={29} height={29} src="/assets/star.svg" alt="" aria-hidden="true" className="w-5 h-5 flex-shrink-0" />
 
             </div>
           ))}
@@ -324,7 +324,7 @@ export default function Home() {
             {/* Icono arriba centrado */}
             <motion.img width={132} height={98} loading="lazy"
               src="/assets/icono_123.svg"
-              alt="icono1"
+              alt="" aria-hidden="true"
               className="w-[60px] md:w-[75px]"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -423,7 +423,7 @@ export default function Home() {
             </article>
             <article className="border border-white/20 p-6">
               <h3 className="text-xl text-[#e0b265]">Music and date nights</h3>
-              <p className="my-4 leading-7">Friday live music runs 7–10 PM. Join us for Saturday date night, 4–11 PM, with dinner, drinks and time together. Reserve your preferred time online.</p>
+              <p className="my-4 leading-7">Friday live music runs 7–10 PM. Join us for Saturday date night, 4 PM–12 AM, with dinner, drinks and time together. Reserve your preferred time online.</p>
               <Link href="/date-night-alpharetta" className="underline underline-offset-4">Plan a date night</Link>
             </article>
             <article className="border border-white/20 p-6">
@@ -449,7 +449,7 @@ export default function Home() {
       <section className="siena-view-160">
         <img width={1512} height={58} loading="lazy"
           src="/assets/divisor_beige.svg"
-          alt="divider"
+          alt="" aria-hidden="true"
           className="siena-view-28"
         />
       </section>
@@ -639,7 +639,7 @@ export default function Home() {
       <section className="siena-view-160">
         <img width={1512} height={58} loading="lazy"
           src="/assets/divisor_beige.svg"
-          alt="divider"
+          alt="" aria-hidden="true"
           className="siena-view-28"
         />
       </section>
@@ -657,7 +657,7 @@ export default function Home() {
             {/* Icono arriba centrado */}
             <motion.img width={59} height={54} loading="lazy"
               src="/assets/icon6.svg"
-              alt="icono1"
+              alt="" aria-hidden="true"
               className="w-[60px] md:w-[75px]"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -734,7 +734,7 @@ export default function Home() {
       <section className="relative w-full h-[58px]">
         <img width={1512} height={58} loading="lazy"
           src="/assets/divisor_negro.svg"
-          alt="divider"
+          alt="" aria-hidden="true"
           className="siena-view-28"
         />
       </section>
@@ -868,7 +868,7 @@ export default function Home() {
             {/* Icono arriba centrado */}
             <motion.img width={323} height={103} loading="lazy"
               src="/assets/icono_testimonios.svg"
-              alt="icono1"
+              alt="" aria-hidden="true"
               className="w-[130px] md:w-[172px]"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -919,7 +919,7 @@ export default function Home() {
       <section className="siena-view-190">
         <img width={1512} height={27} loading="lazy"
           src="/assets/divisor_estrella3.svg"
-          alt="divider"
+          alt="" aria-hidden="true"
           className="siena-view-191"
         />
       </section>
@@ -1009,7 +1009,7 @@ export default function Home() {
             <div className="siena-view-205">
               <iframe
                 title="Siena Restaurant location on Google Maps"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.051868613463!2d-84.2991249!3d34.06818459999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f575f4dbde006b%3A0x8a505a045593f782!2sSiena%20Restaurant!5e0!3m2!1ses-419!2scr!4v1777903381535!5m2!1ses-419!2scr"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3305.051868613463!2d-84.2991249!3d34.06818459999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88f575f4dbde006b%3A0x8a505a045593f782!2sSiena%20Restaurant!5e0!3m2!1sen!2sus!4v1777903381535!5m2!1sen!2sus"
                 className="w-full h-full absolute inset-0"
                 style={{ border: 0 }}
                 allowFullScreen
@@ -1024,7 +1024,7 @@ export default function Home() {
       <section className="siena-view-190">
         <img width={1512} height={27} loading="lazy"
           src="/assets/divisor_estrella3.svg"
-          alt="divider"
+          alt="" aria-hidden="true"
           className="siena-view-191"
         />
       </section>

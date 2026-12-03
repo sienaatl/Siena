@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Contact Siena Restaurant | Alpharetta GA",
+  title: { absolute: "Contact Siena Restaurant | Alpharetta GA" },
   description:
     "Contact Siena Restaurant at 124 Devore Rd, Alpharetta, GA. Call (404) 999-0373 for dining questions, directions or private events. Book a table online.",
   openGraph: {

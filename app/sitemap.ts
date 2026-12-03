@@ -6,9 +6,9 @@ const SITE_URL = "https://sienaatl.com";
 // Every indexable page. /event-inquiry/thank-you is deliberately absent, since it is
 // marked noindex and a post-submission page has no business in search results.
 const PAGES: { path: string; priority: number; lastModified?: string }[] = [
-  { path: "", priority: 1.0, lastModified: "2026-10-25" },
+  { path: "", priority: 1.0, lastModified: "2026-12-03" },
   { path: "/mediterranean-restaurant-alpharetta", priority: 0.95, lastModified: "2026-10-25" },
-  { path: "/menus", priority: 0.9 },
+  { path: "/menus", priority: 0.9, lastModified: "2026-12-03" },
   { path: "/reservations", priority: 0.9, lastModified: "2026-09-24" },
 
   // Landing pages built on the SEO branch. The date night and private dining pages
@@ -34,12 +34,12 @@ const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   { path: "/vegetarian-restaurant-alpharetta", priority: 0.7, lastModified: "2026-10-25" },
   { path: "/best-restaurants-alpharetta", priority: 0.8 },
   { path: "/private-dining-alpharetta", priority: 0.85, lastModified: "2026-10-25" },
-  { path: "/alpharetta-restaurant-week", priority: 0.85 },
+  { path: "/alpharetta-restaurant-week", priority: 0.3, lastModified: "2026-12-03" },
   { path: "/date-night-alpharetta", priority: 0.8, lastModified: "2026-10-25" },
-  { path: "/birthday-dinner-alpharetta", priority: 0.8, lastModified: "2026-09-24" },
-  { path: "/brunch-alpharetta", priority: 0.8, lastModified: "2026-09-24" },
+  { path: "/birthday-dinner-alpharetta", priority: 0.8, lastModified: "2026-12-03" },
+  { path: "/brunch-alpharetta", priority: 0.4, lastModified: "2026-09-24" },
   { path: "/happy-hour-alpharetta", priority: 0.8, lastModified: "2026-10-25" },
-  { path: "/mediterranean-restaurant-near-roswell-ga", priority: 0.8 },
+  { path: "/mediterranean-restaurant-near-roswell-ga", priority: 0.8, lastModified: "2026-12-03" },
   { path: "/events", priority: 0.8 },
   { path: "/event-inquiry", priority: 0.8 },
   { path: "/live-music-fridays", priority: 0.7, lastModified: "2026-09-24" },

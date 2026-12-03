@@ -190,7 +190,7 @@ export default function Header() {
                         <div className="w-[70px] h-[40px]">
                             <img width={746} height={414} loading="lazy"
                                 src="/assets/logo_siena.svg"
-                                alt="logo"
+                                alt="Siena Restaurant & Bar"
                                 className="w-full h-full object-contain"
                             />
                         </div>
