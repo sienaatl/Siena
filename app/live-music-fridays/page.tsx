@@ -275,6 +275,9 @@ export default function LiveMusicFridays() {
                 <p className="mt-4">
                   Siena Restaurant &amp; Bar is located at 124 Devore Rd, Alpharetta, GA 30009, offering Mediterranean and Italian dinner Tuesday through Thursday and Sunday from 4:00 PM to 10:00 PM, and Friday through Saturday from 4:00 PM to 12:00 AM (closed Mondays). Vegetarian, seafood and gluten-conscious dishes are prepared fresh nightly, with outdoor seating, a wheelchair-accessible entrance and free on-site parking for guests arriving from downtown Alpharetta, Avalon, Roswell, Milton and Johns Creek. Reserve online or call (404) 999-0373 for Friday tables, birthday dinners, anniversaries and private group celebrations. Our hospitality team is happy to note special occasions, dietary needs or seating preferences when you book ahead.
                 </p>
+                <p className="mt-4">
+                  If you are coming from a workday in Alpharetta or Milton, arrive early for a relaxed 5:30 PM or 6:00 PM seating so you can enjoy shared mezze, warm bread and a first round of cocktails as the music begins at 7:00 PM. Couples celebrating anniversaries and groups of friends kicking off the weekend love pairing handmade Italian pastas, Mediterranean branzino, seared salmon or grilled lamb chops with coastal European wines by the bottle. After the live acoustic set finishes at 10:00 PM, linger in the lounge with tiramisu, espresso martinis or nightcaps until midnight. Walk-in seating is always available at the bar first-come, first-served, and our full dinner menu is served all evening so late arrivals never miss out on a full meal.
+                </p>
               </div>
             </div>
           </div>

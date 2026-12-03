@@ -39,6 +39,8 @@ export default function BirthdayDinnerPage() {
             <p>Check the online calendar for your party size. If your group needs arrangements beyond the available table options, contact the private dining team through the event inquiry form to review seating and menu options.</p>
             <h3 className="text-xl text-white mt-5 mb-2">What is the dress code for a birthday dinner at Siena?</h3>
             <p>Smart casual to upscale evening attire fits right in. Guests dress comfortably for weeknight dinners and step it up for Friday live music, Saturday nights and milestone birthday celebrations.</p>
+            <h3 className="text-xl text-white mt-5 mb-2">What are the best dishes and drinks for a birthday toast?</h3>
+            <p>For groups and couples alike, we recommend opening with shareable hummus, warm pita, crispy calamari and mezze platters so everyone can sample multiple flavors, followed by handmade Italian pastas, Mediterranean branzino, lamb chops or prime steaks. Finish the evening with classic tiramisu, warm baklava, espresso martinis or a celebratory bottle of wine from our Mediterranean and Italian cellar.</p>
           </section>
         </div>
         <div className="flex flex-wrap justify-center gap-4">

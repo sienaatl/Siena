@@ -572,6 +572,15 @@ export default function LandingPage({
             <p className="siena-ui-53">
               Whether you are planning an intimate anniversary dinner, a casual midweek glass of wine at the bar, a family birthday celebration or a corporate group gathering, our culinary and hospitality teams tailor the pacing and pairings to your evening. Vegetarian, seafood and gluten-conscious selections are available across our starters and entrees, and walk-in guests are always welcome at the bar and dining room as seating permits. Online takeout ordering and Siena digital gift cards are also available year-round for guests across Alpharetta, Roswell, Milton and Johns Creek.
             </p>
+            <p className="siena-ui-53">
+              On the dinner menu, guests often begin with warm pita, house-made hummus, crispy calamari, burrata or Mediterranean mezze platters built for sharing before choosing from handmade Italian pastas, grilled branzino, seared salmon, tender lamb chops, chicken tawook or prime steaks. Save room for classic desserts like tiramisu and warm baklava alongside espresso, digestifs or an after-dinner cocktail.
+            </p>
+            <p className="siena-ui-53">
+              Our full cocktail bar features house signatures such as the Monaco and Lady Godiva, seasonal martinis, coastal Mediterranean and Italian wines by the glass or bottle, local craft beers and thoughtful zero-proof mocktails. Stop in Tuesday through Thursday between 4:00 PM and 6:00 PM for weekday happy hour specials at the bar, or stay past dinner on Friday and Saturday nights when the bar pours until midnight.
+            </p>
+            <p className="siena-ui-53">
+              Located just off Old Milton Parkway and Alpharetta Highway at 124 Devore Rd, Siena sits minutes from downtown Alpharetta&apos;s Main Street, Avalon shopping and Ameris Bank Amphitheatre—with free on-site surface parking so you never have to circle a garage before dinner. For parties of six or more, birthday celebrations, rehearsal dinners or corporate events, submit an inquiry online or call (404) 999-0373 so our team can coordinate seating and menu options in advance.
+            </p>
           </div>
 
           {relatedGuide && (
