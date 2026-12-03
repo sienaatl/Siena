@@ -37,6 +37,46 @@ const slides = [
   "/assets/slider_about2.webp",
 ];
 
+const HOME_FAQS = [
+  {
+    q: "Where is Siena Restaurant & Bar located, and is there free parking?",
+    a: "Siena Restaurant & Bar is at 124 Devore Rd, Alpharetta, GA 30009, minutes from Avalon and the Ameris Bank Amphitheatre. Free on-site parking is available right outside the restaurant.",
+  },
+  {
+    q: "What are your hours and when is Happy Hour?",
+    a: "We serve dinner and drinks Tuesday–Thursday and Sunday from 4:00 PM to 10:00 PM, and Friday–Saturday from 4:00 PM to 12:00 AM (closed Mondays). Happy Hour runs Tuesday–Thursday from 4:00 PM to 6:00 PM.",
+  },
+  {
+    q: "Do you take reservations or walk-ins?",
+    a: "Yes. You can book a table online at sienaatl.com/reservations or on OpenTable, and walk-in guests are always welcome as seating allows. Online pickup ordering is also available via Toast.",
+  },
+  {
+    q: "Is Siena wheelchair accessible?",
+    a: "Yes. Siena has a step-free entrance and accessible parking near the front door.",
+  },
+  {
+    q: "Do you offer vegetarian, vegan, gluten-free, or kids menu options?",
+    a: "Yes. Our Mediterranean and Italian menu includes vegetarian, vegan, and gluten-free friendly dishes, zero-proof cocktails, and a Bambini kids menu for dinner. Please let your server know about any allergies.",
+  },
+  {
+    q: "When is live music, and do you host private dining or group events?",
+    a: "Live Music Fridays take place every Friday from 7:00 PM to 10:00 PM. We also host birthdays, anniversaries, corporate dinners, and private celebrations—submit an inquiry at sienaatl.com/event-inquiry.",
+  },
+];
+
+const homeFaqJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: HOME_FAQS.map((f) => ({
+    "@type": "Question",
+    name: f.q,
+    acceptedAnswer: {
+      "@type": "Answer",
+      text: f.a,
+    },
+  })),
+};
+
 export default function Home() {
   // The hero poster is the LCP element. A <video poster> is found by the
   // preload scanner but not prioritised, so ask for it explicitly.
@@ -1017,6 +1057,41 @@ export default function Home() {
                 referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="siena-view-190">
+        <img width={1512} height={27} loading="lazy"
+          src="/assets/divisor_estrella3.svg"
+          alt="" aria-hidden="true"
+          className="siena-view-191"
+        />
+      </section>
+
+      {/* FREQUENTLY ASKED QUESTIONS */}
+      <section
+        aria-labelledby="home-faq-heading"
+        className="relative w-full overflow-hidden"
+        style={{ backgroundColor: "#142117" }}
+      >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqJsonLd) }}
+        />
+        <div className="siena-view-51">
+          <div className="text-center mb-10">
+            <h2 id="home-faq-heading" className="text-[#e0b265] text-3xl md:text-4xl font-serif tracking-wide">
+              Frequently Asked Questions
+            </h2>
+          </div>
+          <div className="flex flex-col">
+            {HOME_FAQS.map((f, i) => (
+              <div key={i} className="siena-view-52">
+                <h3 className="siena-view-53">{f.q}</h3>
+                <p className="siena-ui-52">{f.a}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
