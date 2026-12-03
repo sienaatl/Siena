@@ -395,7 +395,8 @@ export default function AboutUs() {
       <section className="relative w-full h-[28px] overflow-hidden bg-[#030302]">
         <img
           src="/assets/divisor_estrella3.svg"
-          alt="divider"
+          alt=""
+          aria-hidden="true"
           className="absolute inset-0 w-full h-full object-cover scale-y-125"
         />
       </section>

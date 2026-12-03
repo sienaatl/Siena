@@ -69,7 +69,7 @@ ${hours}
 - [Dinner](${SITE_URL}/dinner-alpharetta): evening dining
 - [Happy Hour](${SITE_URL}/happy-hour-alpharetta): menu and specials
 - [Live Music](${SITE_URL}/live-music-fridays): Friday music series
-- [Brunch](${SITE_URL}/brunch-alpharetta): brunch menu; call to confirm service
+- [Brunch](${SITE_URL}/brunch-alpharetta): current brunch availability and dinner hours
 - [Private Dining](${SITE_URL}/private-dining-alpharetta): groups and celebrations
 - [Birthdays](${SITE_URL}/birthday-dinner-alpharetta): birthday dinners
 - [Near Avalon](${SITE_URL}/restaurants-near-avalon-alpharetta): dinner around a visit to Avalon

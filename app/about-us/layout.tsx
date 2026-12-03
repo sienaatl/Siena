@@ -4,11 +4,11 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 export const metadata: Metadata = {
   title: { absolute: "About Siena Restaurant Alpharetta | Our Story" },
   description:
-    "Meet Siena Restaurant & Bar in Alpharetta. Explore Mediterranean and Italian dining, sharing plates, Friday live music and happy hour Tuesday–Thursday, 4–6 PM.",
+    "Meet Siena Restaurant & Bar in Alpharetta. Explore Mediterranean and Italian dining, sharing plates, Friday live music and happy hour Tue–Thu, 4–6 PM.",
   openGraph: {
     title: "About Siena Restaurant Alpharetta | Our Story",
     description:
-      "Meet Siena Restaurant & Bar in Alpharetta. Explore Mediterranean and Italian dining, sharing plates, Friday live music and happy hour Tuesday–Thursday, 4–6 PM.",
+      "Meet Siena Restaurant & Bar in Alpharetta. Explore Mediterranean and Italian dining, sharing plates, Friday live music and happy hour Tue–Thu, 4–6 PM.",
     url: "https://sienaatl.com/about-us",
     images: [{ url: "/assets/Siena_20.03.26-A-03.webp", alt: "Siena Restaurant interior" }],
   },

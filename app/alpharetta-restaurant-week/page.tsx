@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
   title: "2026 Restaurant Week Archive",
@@ -7,48 +8,26 @@ export const metadata: Metadata = {
     "Archive of Siena’s October 10–17, 2026 Restaurant Week page. The event has ended; see our current menu and dinner reservations.",
   alternates: { canonical: "https://sienaatl.com/alpharetta-restaurant-week" },
   openGraph: {
-    title: "2026 Restaurant Week Archive",
+    title: "2026 Restaurant Week Archive | Siena",
     description:
-      "Visit Siena Restaurant & Bar during Alpharetta Restaurant Week, October 10–17, 2026, in Alpharetta, Georgia.",
+      "Archive of Siena’s October 10–17, 2026 Restaurant Week page. The event has ended; see our current menu and dinner reservations.",
     url: "https://sienaatl.com/alpharetta-restaurant-week",
     type: "website",
+    images: [{ url: "/assets/Siena_20.03.26-A-02.webp", width: 1200, height: 630, alt: "Siena Restaurant & Bar in Alpharetta" }],
   },
-};
-
-const eventSchema = {
-  "@context": "https://schema.org",
-  "@type": "Event",
-  name: "Alpharetta Restaurant Week at Siena Restaurant & Bar",
-  startDate: "2026-10-10",
-  endDate: "2026-10-17",
-  eventStatus: "https://schema.org/EventScheduled",
-  eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
-  location: {
-    "@type": "Restaurant",
-    name: "Siena Restaurant & Bar",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "124 Devore Rd",
-      addressLocality: "Alpharetta",
-      addressRegion: "GA",
-      postalCode: "30009",
-      addressCountry: "US",
-    },
+  twitter: {
+    card: "summary_large_image",
+    title: "2026 Restaurant Week Archive | Siena",
+    description:
+      "Archive of Siena’s October 10–17, 2026 Restaurant Week page. The event has ended; see our current menu and dinner reservations.",
+    images: ["/assets/Siena_20.03.26-A-02.webp"],
   },
-  organizer: {
-    "@type": "Organization",
-    name: "Siena Restaurant & Bar",
-    url: "https://sienaatl.com",
-  },
-  url: "https://sienaatl.com/alpharetta-restaurant-week",
-  description:
-    "Siena Restaurant & Bar welcomes guests during Alpharetta Restaurant Week, October 10–17, 2026. The event dates have passed; visit the current menu for dishes and prices.",
 };
 
 export default function AlpharettaRestaurantWeekPage() {
   return (
     <main className="bg-[#f4eedd] text-[#1b312e]">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(eventSchema) }} />
+      <BreadcrumbSchema trail={[{ name: "2026 Restaurant Week Archive", path: "/alpharetta-restaurant-week" }]} />
 
       <section className="bg-[#1b312e] px-5 pb-20 pt-36 text-center text-white md:pb-28 md:pt-44">
         <p className="mb-4 text-sm uppercase tracking-[0.3em] text-[#e0b265]">October 10–17, 2026</p>

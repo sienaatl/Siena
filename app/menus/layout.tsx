@@ -5,11 +5,11 @@ import siteData from "@/lib/site-data.json";
 export const metadata: Metadata = {
   title: { absolute: "Siena Restaurant Menu | Mediterranean & Italian, Alpharetta" },
   description:
-    "Browse the Siena Restaurant menu in Alpharetta: Mediterranean and Italian dinner, pasta, seafood, sharing plates and cocktails. Happy hour Tuesday–Thursday, 4–6 PM.",
+    "Browse the Siena Restaurant menu in Alpharetta: Mediterranean and Italian dinner, pasta, seafood, small plates and cocktails. Happy hour Tue–Thu, 4–6 PM.",
   openGraph: {
     title: "Siena Restaurant Alpharetta Menu | Mediterranean Dinner Menu",
     description:
-      "Browse the Siena Restaurant menu in Alpharetta: Mediterranean and Italian dinner, pasta, seafood, sharing plates and cocktails. Happy hour Tuesday–Thursday, 4–6 PM.",
+      "Browse the Siena Restaurant menu in Alpharetta: Mediterranean and Italian dinner, pasta, seafood, small plates and cocktails. Happy hour Tue–Thu, 4–6 PM.",
     url: "https://sienaatl.com/menus",
     images: [{ url: "/assets/Siena_20.03.26-PS-NarissaChickenLolipapas.webp", alt: "Siena menu dishes" }],
   },
@@ -58,24 +58,31 @@ function buildMenuSchema() {
       ...(sec.subtitle ? { description: sec.subtitle } : {}),
       hasMenuItem: (sec.items ?? [])
         .filter((i) => i.name)
-        .map((i) => ({
-          "@type": "MenuItem",
-          name: i.name,
-          ...(i.description ? { description: i.description } : {}),
-          ...(i.price !== null && i.price !== undefined && i.price !== ""
-            ? {
-                offers: {
-                  "@type": "Offer",
-                  price: String(i.price),
-                  priceCurrency: CURRENCY,
-                },
-              }
-            : {}),
-          ...(i.is_vegan ? { suitableForDiet: "https://schema.org/VeganDiet" } : {}),
-          ...(i.is_gluten_free
-            ? { suitableForDiet: "https://schema.org/GlutenFreeDiet" }
-            : {}),
-        })),
+        .map((i) => {
+          const diets = [
+            ...(i.is_vegan ? ["https://schema.org/VeganDiet"] : []),
+            ...(i.is_gluten_free ? ["https://schema.org/GlutenFreeDiet"] : []),
+          ];
+          return {
+            "@type": "MenuItem",
+            name: i.name,
+            ...(i.description ? { description: i.description } : {}),
+            ...(i.price !== null && i.price !== undefined && i.price !== ""
+              ? {
+                  offers: {
+                    "@type": "Offer",
+                    price: String(i.price),
+                    priceCurrency: CURRENCY,
+                  },
+                }
+              : {}),
+            ...(diets.length === 1
+              ? { suitableForDiet: diets[0] }
+              : diets.length > 1
+                ? { suitableForDiet: diets }
+                : {}),
+          };
+        }),
     }))
   );
 

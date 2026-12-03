@@ -53,7 +53,8 @@ export default function Footer() {
             <div className="siena-view-61">
                 <img width={1512} height={58} loading="lazy"
                     src="/assets/divisor_negro.svg"
-                    alt="divider"
+                    alt=""
+                    aria-hidden="true"
                     className="siena-view-28"
                 />
             </div>
