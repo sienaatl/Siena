@@ -348,6 +348,50 @@ export default function GiftCard() {
         </div>
       </section>
 
+      {/* GIFT CARD GUIDE */}
+      <section className="w-full px-5 py-14" style={{ backgroundColor: "#142117" }}>
+        <div className="mx-auto max-w-4xl text-white/80 leading-7 space-y-4">
+          <h2 className="text-2xl md:text-3xl text-[#e0b265]">How Siena Gift Cards Work in Alpharetta</h2>
+          <p>
+            A Siena Restaurant &amp; Bar gift card gives friends, family, colleagues, and clients an unforgettable Mediterranean and Italian evening at 124 Devore Rd in Alpharetta, GA 30009. Digital e-gift cards can be purchased online in minutes through Toast, personalized with a custom message, and delivered immediately by email or text—or scheduled to arrive on a specific birthday, anniversary, holiday, or thank-you date.
+          </p>
+          <p>
+            Recipients can redeem their Siena gift card toward anything on our dinner, Happy Hour, wine, cocktail, or dessert menus. Whether they prefer Tuesday through Thursday Happy Hour from 4:00 PM to 6:00 PM, Friday Live Music from 7:00 PM to 10:00 PM, a romantic Saturday date night with signature cocktails until midnight, or a celebratory dinner featuring Lavender Whipped Feta, handmade Rigatoni alla Vodka, Mediterranean Branzino, Lamb Chops, and Pistachio Baklava Cheesecake, a Siena gift card fits every taste and dietary preference.
+          </p>
+          <p>
+            Prefer a physical gift card in an envelope? Stop by our host stand at 124 Devore Rd during regular hours (Tuesday–Thursday and Sunday 4:00 PM–10:00 PM; Friday–Saturday 4:00 PM–12:00 AM; closed Mondays) with complimentary on-site parking. Planning corporate gifting or bulk client appreciation cards across Alpharetta, Roswell, Johns Creek, or Milton? Call our hospitality team at (404) 999-0373 or email info@sienaatl.com for assistance.
+          </p>
+          <h3 className="text-xl text-[#e0b265] pt-3">Siena Gift Card Frequently Asked Questions</h3>
+          <p>
+            <strong>How quickly are digital gift cards delivered?</strong> E-gift cards purchased online through Toast can be sent instantly to your recipient&apos;s email address or mobile phone, or scheduled in advance for a future birthday, anniversary, wedding, graduation, or holiday morning.
+          </p>
+          <p>
+            <strong>What can a Siena gift card be used for?</strong> Gift cards can be redeemed toward dine-in dinner service, Tuesday–Thursday Happy Hour (4:00 PM–6:00 PM), Friday Live Music evenings (7:00 PM–10:00 PM), signature cocktails, our thirty-bottle wine list, desserts, and online takeout orders placed through Toast.
+          </p>
+          <p>
+            <strong>Do Siena gift cards expire or carry inactivity fees?</strong> No. Siena Restaurant &amp; Bar gift cards do not expire and have no maintenance or dormancy fees, so recipients can enjoy them whenever it fits their schedule.
+          </p>
+          <p>
+            <strong>Can recipients check their balance or use the card over multiple visits?</strong> Yes. Any remaining balance stays on the gift card for future visits to Siena in Alpharetta, and our staff can check a card&apos;s balance at the restaurant or online through Toast anytime.
+          </p>
+          <p>
+            <strong>Why is Siena a favorite local gift in North Fulton?</strong> Because our Mediterranean and Italian menu offers scratch-made mezze, handmade pasta, fresh seafood, grilled meats, vegetarian and gluten-free friendly choices, and warm hospitality minutes from Downtown Alpharetta and Avalon with free parking, every recipient finds something to love.
+          </p>
+          <p>
+            <strong>Great Occasions for a Siena Gift Card:</strong> Birthdays, wedding and anniversary gifts, Mother&apos;s Day and Father&apos;s Day, teacher and coach appreciation, realtor closing gifts, executive thank-yous, holiday stocking stuffers, and last-minute celebrations where instant digital delivery saves the day.
+          </p>
+          <p>
+            <strong>Easy Redemption &amp; Reservations:</strong> Recipients can book their preferred table online at sienaatl.com/reservations or on OpenTable and present their digital e-gift card barcode or physical card to their server or bartender at 124 Devore Rd, Alpharetta, GA 30009. Dinner is served Tuesday–Thursday and Sunday from 4:00 PM to 10:00 PM and Friday–Saturday from 4:00 PM to 12:00 AM, with Happy Hour Tuesday–Thursday 4:00 PM–6:00 PM and Friday Live Music 7:00 PM–10:00 PM.
+          </p>
+          <p>
+            <strong>Corporate &amp; Client Appreciation Gifting:</strong> Looking for a thoughtful way to thank North Fulton clients, partners, real estate buyers, or team members? Siena Restaurant &amp; Bar gift cards can be ordered online individually or arranged in custom batches directly with our Alpharetta hospitality team at info@sienaatl.com or (404) 999-0373.
+          </p>
+          <p>
+            <strong>Pair a Gift Card with a Memorable Evening:</strong> From shareable mezze and handmade Italian pasta to twelve signature cocktails, a thirty-bottle wine list, and scratch-made desserts like Pistachio Baklava Cheesecake and Tiramisu della Casa, every Siena gift card invites your recipient into warm hospitality with complimentary on-site parking.
+          </p>
+        </div>
+      </section>
+
       {/* CTA BAND */}
       <section className="relative w-full h-[28px] overflow-hidden bg-[#030302]">
         <img src="/assets/divisor_estrella3.svg" alt="decorative divider" className="absolute inset-0 w-full h-full object-cover scale-y-125" />

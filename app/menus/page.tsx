@@ -411,6 +411,16 @@ function MenuContent() {
             ))}
           </div>
         )}
+
+        <section className="mx-auto max-w-5xl px-5 pb-14 pt-6 text-white/80 leading-7">
+          <h2 className="text-2xl text-[#e0b265] mb-3">About the Siena Restaurant &amp; Bar Menu in Alpharetta</h2>
+          <p>
+            Executive Chef Baba Estavillo brings Mediterranean and Italian cooking together in a shareable, scratch-made dinner menu served at 124 Devore Rd in Alpharetta, GA 30009. Start with house-made spreads like Lavender Whipped Feta, Hummus della Casa, and Baba Ghanoush alongside crispy Cavolfiore Croccante and Calamari Fritti Siena, then move into handmade pastas including Rigatoni alla Vodka and Bucatini al Pepe Nero, or fire-grilled mains such as Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops.
+          </p>
+          <p className="mt-3">
+            Our menu is designed to welcome vegetarian, vegan, and gluten-free friendly guests without compromise, and our bar pairs twelve house cocktails with a curated thirty-bottle wine list. Join us Tuesday through Thursday from 4:00 PM to 6:00 PM for Happy Hour, Tuesday through Thursday and Sunday from 4:00 PM to 10:00 PM for dinner, or Friday and Saturday from 4:00 PM to 12:00 AM with Friday live music from 7:00 PM to 10:00 PM. Walk-ins are always welcome, complimentary parking is available on site, and you can reserve online or order takeout directly through Toast.
+          </p>
+        </section>
       </div>
     </main>
   );

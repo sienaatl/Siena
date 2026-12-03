@@ -534,6 +534,40 @@ export default function EventInquiry() {
           <p className="text-[14px] text-white/60 mt-10">
             {info.address}
           </p>
+
+          <div className="mx-auto mt-14 max-w-4xl border-t border-white/15 pt-10 text-left text-white/80 leading-7 space-y-4">
+            <h2 className="text-2xl text-[#e0b265]">How Private Dining &amp; Catering Inquiries Work at Siena</h2>
+            <p>
+              Once you submit your preferred date, estimated headcount, and occasion, co-owner Aida Lemma and our women-led hospitality team review availability and follow up directly with seating options, customized Mediterranean and Italian menu recommendations, and transparent pricing. Submitting this form does not lock in a deposit or confirm a booking until we review every detail together.
+            </p>
+            <p>
+              We host both in-house group dinners at 124 Devore Rd in Alpharetta, GA 30009 (with complimentary on-site parking just minutes from Downtown Alpharetta and Avalon) and off-site{" "}
+              <Link href="/catering-alpharetta" className="text-[#e0b265] underline">Mediterranean &amp; Italian catering</Link> across Alpharetta, Roswell, Johns Creek, Milton, and Cumming. Popular group menus pair shareable mezze—Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, and Calamari Fritti Siena—with handmade Rigatoni alla Vodka, Bucatini al Pepe Nero, Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, Lamb Chops, and house desserts like Pistachio Baklava Cheesecake and Tiramisu della Casa.
+            </p>
+            <p>
+              Vegetarian, vegan, and gluten-free friendly guests are easy to accommodate across both in-house events and catering spreads, and our full bar offers signature cocktails, curated wines, and zero-proof pairings. Have a quick question before submitting? Call us at (404) 999-0373 or explore our{" "}
+              <Link href="/private-dining-alpharetta" className="text-[#e0b265] underline">private dining page</Link>.
+            </p>
+            <h3 className="text-xl text-[#e0b265] pt-3">Event &amp; Catering Inquiry FAQs</h3>
+            <p>
+              <strong>How quickly will the Siena events team respond?</strong> Our hospitality team reviews every inquiry personally and typically replies within one business day with date availability, recommended seating layouts or catering formats, and menu pricing tailored to your guest count.
+            </p>
+            <p>
+              <strong>What group sizes and occasions do you accommodate?</strong> We host intimate milestone dinners for 8 to 20 guests, larger corporate dinners, rehearsal dinners, bridal and baby showers, graduation celebrations, and seasonal holiday parties, as well as off-site catering spreads for offices and private homes across North Fulton.
+            </p>
+            <p>
+              <strong>Can we customize the menu and bar package?</strong> Yes. Every group menu is built around Executive Chef Baba Estavillo&apos;s scratch Mediterranean and Italian dishes—choose from family-style sharing progressions, coursed dinners, or reception-style small plates, paired with consumption bar service, curated wines from our thirty-bottle list, or signature welcome cocktails.
+            </p>
+            <p>
+              <strong>When should we submit an inquiry, and is parking included?</strong> We recommend inquiring 1 to 2 weeks ahead for standard dinners and 3 to 6 weeks ahead for Friday/Saturday evenings, spring showers, and holiday parties. Guests dining at 124 Devore Rd enjoy complimentary on-site parking right outside our front entrance.
+            </p>
+            <p>
+              <strong>What details help us quote your event fastest?</strong> Including your target date (plus any backup date), preferred start time, estimated guest count, whether you want in-house private dining or off-site catering, and any vegetarian, vegan, or gluten-free notes lets our team send an accurate menu proposal and seating plan right away.
+            </p>
+            <p>
+              <strong>Do you host weekday corporate lunches, client receptions, or Happy Hour mixers?</strong> Dinner service opens at 4:00 PM Tuesday through Sunday, making Tuesday–Thursday Happy Hour (4:00 PM–6:00 PM) and early evening seatings ideal for North Fulton client receptions, executive dinners, and team milestones—with off-site catering available for daytime office events by advance request.
+            </p>
+          </div>
         </div>
       </section>
     </main>

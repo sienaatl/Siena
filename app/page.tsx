@@ -1090,6 +1090,20 @@ export default function Home() {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqJsonLd) }}
         />
         <div className="siena-view-51">
+          <div className="mb-12 border-b border-white/15 pb-10 text-white/80 leading-7 space-y-4">
+            <h2 className="text-[#e0b265] text-3xl md:text-4xl font-serif tracking-wide text-center mb-6">
+              Mediterranean &amp; Italian Dining in Alpharetta
+            </h2>
+            <p>
+              Set on Devore Road just minutes from Downtown Alpharetta, Avalon, and the Ameris Bank Amphitheatre, Siena Restaurant &amp; Bar brings the warmth of coastal Mediterranean hospitality together with handmade Italian classics. Led by Executive Chef Baba Estavillo and our women-led hospitality team, our kitchen cooks from scratch every evening—building menus around shareable mezze spreads, hand-cut pasta, fresh seafood, and wood-grilled meats designed for unhurried conversation around the table.
+            </p>
+            <p>
+              Guests often begin with Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, or Calamari Fritti Siena before moving into house favorites such as Rigatoni alla Vodka, Bucatini al Pepe Nero, Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops. Pair dinner with one of twelve signature house cocktails, a curated thirty-bottle wine list, or zero-proof botanical drinks, and finish with Pistachio Baklava Cheesecake or Tiramisu della Casa.
+            </p>
+            <p>
+              Whether you are stopping in for Tuesday through Thursday Happy Hour from 4:00 PM to 6:00 PM, booking a table for Friday Live Music from 7:00 PM to 10:00 PM, unwinding at our cocktail bar until midnight on Fridays and Saturdays, or planning a milestone birthday, corporate dinner, or off-site catering spread across Alpharetta, Roswell, Johns Creek, and Milton, Siena offers complimentary on-site parking, warm service, and an inviting dining room for every occasion.
+            </p>
+          </div>
           <div className="text-center mb-10">
             <h2 id="home-faq-heading" className="text-[#e0b265] text-3xl md:text-4xl font-serif tracking-wide">
               Frequently Asked Questions

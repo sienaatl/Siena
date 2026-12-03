@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import BlogIndexClient from "@/components/BlogIndexClient";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
-import { blogs } from "@/lib/blog-data";
 
 export const metadata: Metadata = {
   title: { absolute: "Siena Restaurant News | Alpharetta Dining Blog" },
@@ -23,14 +22,10 @@ export const metadata: Metadata = {
 };
 
 export default function BlogPage() {
-  // Send only card fields across the client boundary, not full article bodies.
-  const summaries = blogs
-    .filter((blog) => blog.live !== false)
-    .map(({ slug, title, description, image }) => ({ slug, title, description, image }));
   return (
     <>
       <BreadcrumbSchema trail={[{ name: "Blog", path: "/blogs" }]} />
-      <BlogIndexClient blogs={summaries} />
+      <BlogIndexClient />
     </>
   );
 }
