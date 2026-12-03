@@ -129,6 +129,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       "https://www.threads.net/@sienaatl",
       info.maps_url,
       "https://www.opentable.com/r/siena-restaurant-alpharetta",
+      "https://www.awesomealpharetta.com/dine/restaurant/siena-restaurant/",
     ],
     subjectOf: [
       {
@@ -146,18 +147,32 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     ],
     // Restaurant is the most specific LocalBusiness type. Reviews remain visible
     // on the site, but self-serving aggregate ratings do not belong in this node.
-    potentialAction: {
-      "@type": "ReserveAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: "https://sienaatl.com/reservations",
-        actionPlatform: [
-          "https://schema.org/DesktopWebPlatform",
-          "https://schema.org/MobileWebPlatform",
-        ],
+    potentialAction: [
+      {
+        "@type": "ReserveAction",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: "https://sienaatl.com/reservations",
+          actionPlatform: [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform",
+          ],
+        },
+        result: { "@type": "FoodEstablishmentReservation", name: "Reserve a table at Siena" },
       },
-      result: { "@type": "FoodEstablishmentReservation", name: "Reserve a table at Siena" },
-    },
+      {
+        "@type": "OrderAction",
+        target: {
+          "@type": "EntryPoint",
+          urlTemplate: "https://order.toasttab.com/online/sienaatl",
+          actionPlatform: [
+            "https://schema.org/DesktopWebPlatform",
+            "https://schema.org/MobileWebPlatform",
+          ],
+        },
+        deliveryMethod: ["http://purl.org/goodrelations/v1#DeliveryModePickUp"],
+      },
+    ],
   };
 
   const jsonLd = {
