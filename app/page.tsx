@@ -258,10 +258,10 @@ export default function Home() {
               <a href="tel:+14049990373" className="underline underline-offset-4">Call (404) 999-0373 to reserve a table</a>
             </p>
             <nav aria-label="Explore Siena" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white md:justify-end">
-              <Link href="/menus" className="underline underline-offset-4">View the menu</Link>
-              <Link href="https://order.toasttab.com/online/sienaatl" className="underline underline-offset-4">Order online</Link>
-              <Link href="/reservations" className="underline underline-offset-4">Reserve a table</Link>
-              <Link href="/live-music-fridays" className="underline underline-offset-4">Friday live music</Link>
+              <Link href="/menus" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">View the menu</Link>
+              <Link href="https://order.toasttab.com/online/sienaatl" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Order online</Link>
+              <Link href="/reservations" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Reserve a table</Link>
+              <Link href="/live-music-fridays" className="underline underline-offset-4 hover:text-[#e0b265] transition-colors">Friday live music</Link>
             </nav>
           </div>
         </div>

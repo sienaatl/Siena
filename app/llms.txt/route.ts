@@ -88,9 +88,12 @@ ${hours}
 - [Date Night](${SITE_URL}/date-night-alpharetta): dinner for two
 - [Dinner](${SITE_URL}/dinner-alpharetta): evening dining
 - [Happy Hour](${SITE_URL}/happy-hour-alpharetta): menu and specials
+- [Cocktail Bar](${SITE_URL}/cocktail-bar-alpharetta): twelve house cocktails, wine list, and sixty-three spirits
+- [Late-Night Bar](${SITE_URL}/late-night-bar-alpharetta): Friday & Saturday drinks and small plates until midnight
 - [Live Music](${SITE_URL}/live-music-fridays): Friday music series
 - [Brunch](${SITE_URL}/brunch-alpharetta): current brunch availability and dinner hours
 - [Private Dining](${SITE_URL}/private-dining-alpharetta): groups and celebrations
+- [Catering](${SITE_URL}/catering-alpharetta): Mediterranean & Italian catering in Alpharetta and North Fulton
 - [Birthdays](${SITE_URL}/birthday-dinner-alpharetta): birthday dinners
 - [Near Avalon](${SITE_URL}/restaurants-near-avalon-alpharetta): dinner around a visit to Avalon
 - [Near Ameris Bank Amphitheatre](${SITE_URL}/restaurants-near-ameris-bank-amphitheatre): concert-night planning
