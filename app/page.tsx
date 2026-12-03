@@ -169,20 +169,6 @@ export default function Home() {
             className="w-[280px] md:w-[400px] h-auto mb-5 hero-fadein"
           />
 
-          <p className="hero-fadein mb-5 max-w-xl text-base leading-6 text-white md:text-lg">
-            Mediterranean restaurant in downtown Alpharetta
-          </p>
-          <p className="hero-fadein mb-4 max-w-2xl text-sm leading-6 text-white">
-            124 Devore Rd, Alpharetta, GA 30009<br />
-            Tue–Thu &amp; Sun 4–10 PM · Fri–Sat 4 PM–12 AM · Closed Monday<br />
-            <a href="tel:+14049990373" className="underline underline-offset-4">Call (404) 999-0373 to reserve a table</a>
-          </p>
-          <nav aria-label="Explore Siena" className="hero-fadein mb-5 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white">
-            <Link href="/menus" className="underline underline-offset-4">View the menu</Link>
-            <Link href="https://order.toasttab.com/online/sienaatl" className="underline underline-offset-4">Order online</Link>
-            <Link href="/reservations" className="underline underline-offset-4">Reserve a table</Link>
-            <Link href="/live-music-fridays" className="underline underline-offset-4">Friday live music</Link>
-          </nav>
           <form
             onSubmit={handleBookNow}
             className="hero-fadein w-full max-w-[760px] flex flex-col sm:flex-row items-stretch bg-black/35 backdrop-blur-md border border-white/25 divide-y sm:divide-y-0 sm:divide-x divide-white/20"
@@ -259,6 +245,25 @@ export default function Home() {
             </span>
             <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 20 20" fill="none" className="siena-view-64"><use href="/assets/siena-ui-icons.svg#siena-icon-3" className="siena-view-149" /></svg>
           </Link>
+          {/* Restaurant details: bottom-right corner of the hero on tablet and
+              desktop (above the address/phone bar), in normal flow under the
+              booking form on phones so it never covers the logo or the form. */}
+          <div className="hero-fadein mt-6 flex max-w-md flex-col items-center text-center md:absolute md:bottom-20 md:right-8 md:mt-0 md:items-end md:text-right lg:right-12">
+            <p className="mb-2 text-base leading-6 text-white md:text-lg">
+              Mediterranean restaurant in downtown Alpharetta
+            </p>
+            <p className="mb-3 text-sm leading-6 text-white">
+              124 Devore Rd, Alpharetta, GA 30009<br />
+              Tue–Thu &amp; Sun 4–10 PM · Fri–Sat 4 PM–12 AM · Closed Monday<br />
+              <a href="tel:+14049990373" className="underline underline-offset-4">Call (404) 999-0373 to reserve a table</a>
+            </p>
+            <nav aria-label="Explore Siena" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-white md:justify-end">
+              <Link href="/menus" className="underline underline-offset-4">View the menu</Link>
+              <Link href="https://order.toasttab.com/online/sienaatl" className="underline underline-offset-4">Order online</Link>
+              <Link href="/reservations" className="underline underline-offset-4">Reserve a table</Link>
+              <Link href="/live-music-fridays" className="underline underline-offset-4">Friday live music</Link>
+            </nav>
+          </div>
         </div>
 
         {/* Barra inferior — ubicación e Instagram */}
