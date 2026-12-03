@@ -7,23 +7,23 @@ import type { Block, Faq, Reviews } from "@/components/LandingPage";
  * the same file rather than being written into the copy.
  */
 
-export const H1 = "One of the Best Restaurants in Alpharetta GA";
+export const H1 = "Alpharetta Restaurants: Best Dining at Siena";
 export const H1_SCRIPT = "worth booking twice";
 
 export const MARQUEE = [
+  "Alpharetta Restaurants",
   "Medi-Talian Sharing Plates",
-  "House-Made Pasta",
+  "House-Made Pasta & Cocktails",
   "Live Music Fridays",
-  "Alpharetta, Georgia",
 ];
 
 export const INTRO = {
   icon: "/assets/iconoestrellas.svg",
   heading: "More Than a Good Plate",
-  script: "what people come back for",
+  script: "what sets alpharetta restaurants apart",
   paras: [
-    "When people go looking for the best restaurants in Alpharetta GA, they usually want more than good food. They want a dining experience with a welcoming room, a good drink and attentive service.",
-    "Siena Restaurant &amp; Bar sits at 124 Devore Rd, close to Avalon and the Ameris Bank Amphitheatre, and an easy drive from Roswell, Johns Creek, Milton and Cumming. It opened in December 2025, and it is built for coming back to.",
+    "When locals compare Alpharetta restaurants for dinner, they usually want more than a single standout entree. They want a chef-driven menu, a warm dining room, craft cocktails, and attentive service that makes an ordinary evening feel like a night out.",
+    "Siena Restaurant &amp; Bar sits at 124 Devore Rd in <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta</a>, minutes from Avalon and the Ameris Bank Amphitheatre, and an easy drive from Roswell, Johns Creek, Milton, and Cumming. Open Tuesday through Sunday with <a href=\"/late-night-bar-alpharetta\">late-night bar hours until midnight</a> on Friday and Saturday, Siena is built for coming back to.",
   ],
   cta: { label: "SEE THE MENU", href: "/menus" },
 };

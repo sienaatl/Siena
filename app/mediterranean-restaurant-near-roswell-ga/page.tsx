@@ -1,44 +1,32 @@
-import type { Metadata } from "next";
+"use client";
 import Link from "next/link";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
-
-export const metadata: Metadata = {
-  title: "Mediterranean Restaurant Near Roswell, GA",
-  description:
-    "Looking for Mediterranean dining near Roswell? Visit Siena in neighboring Alpharetta for Mediterranean and Italian cuisine, cocktails and date nights.",
-  alternates: { canonical: "https://sienaatl.com/mediterranean-restaurant-near-roswell-ga" },
-  openGraph: {
-    title: "Mediterranean Restaurant Near Roswell, GA | Siena",
-    description:
-      "A Mediterranean and Italian dining destination in neighboring Alpharetta for guests from Roswell and North Atlanta.",
-    url: "https://sienaatl.com/mediterranean-restaurant-near-roswell-ga",
-    type: "website",
-    images: [{ url: "/assets/Siena_20.03.26-A-02.webp", width: 1200, height: 630, alt: "Siena Restaurant & Bar in Alpharetta" }],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Mediterranean Restaurant Near Roswell, GA | Siena",
-    description:
-      "A Mediterranean and Italian dining destination in neighboring Alpharetta for guests from Roswell and North Atlanta.",
-    images: ["/assets/Siena_20.03.26-A-02.webp"],
-  },
-};
 
 const faqs = [
   {
     question: "Is Siena located in Roswell?",
     answer:
-      "No. Siena is located at 124 Devore Rd in neighboring Alpharetta, Georgia. This page is intended for Roswell-area diners looking for a nearby Mediterranean and Italian dining option.",
+      "No. Siena is located at 124 Devore Rd in neighboring Alpharetta, Georgia—just a short drive north from Historic Roswell and Canton Street. This page is intended for Roswell-area diners looking for a nearby Mediterranean and Italian dining option.",
+  },
+  {
+    question: "How far is Siena from Canton Street in Roswell?",
+    answer:
+      "Siena is roughly 10 to 15 minutes from Canton Street and Historic Roswell via Alpharetta Highway (GA-9) or GA-400, with free on-site parking waiting for you right at 124 Devore Rd.",
   },
   {
     question: "What kind of dining experience does Siena offer?",
     answer:
-      "Siena offers full-service Mediterranean and Italian-inspired dining with seafood, pasta, grilled dishes, cocktails and an elevated atmosphere.",
+      "Siena offers full-service Mediterranean and Italian-inspired dinner with shareable hummus and mezze, handmade pasta, fresh seafood, grilled lamb and prime steaks, handcrafted cocktails and curated wines in an elevated, welcoming atmosphere.",
+  },
+  {
+    question: "What are Siena's hours for dinner, happy hour and live music?",
+    answer:
+      "Siena is open for dinner Tuesday through Thursday and Sunday from 4:00 PM to 10:00 PM, and Friday through Saturday from 4:00 PM to 12:00 AM (closed Mondays). Happy hour runs Tuesday–Thursday 4:00 PM to 6:00 PM, and live music plays every Friday from 7:00 PM to 10:00 PM.",
   },
   {
     question: "Is Siena good for special occasions near Roswell?",
     answer:
-      "Yes. Siena is suited to date nights, anniversaries, birthday dinners, business dinners and private events for guests traveling from Roswell and nearby communities.",
+      "Yes. Siena is suited to date nights, anniversaries, birthday dinners, business dinners and private events for guests traveling from Roswell, East Cobb, Milton, Johns Creek and nearby North Atlanta communities.",
   },
 ];
 
@@ -86,10 +74,24 @@ export default function RoswellPage() {
       <section className="mx-auto max-w-5xl px-6 py-16 md:py-24">
         <h2 className="text-4xl uppercase text-[#e0b265] md:text-5xl" style={{ fontFamily: "'Palmore-Light', serif" }}>Worth the Trip From Roswell</h2>
         <p className="mt-6 max-w-3xl leading-8 text-white/85">
-          Siena offers an elevated setting for date nights, anniversaries, birthday dinners, business dinners and evenings with friends. Our restaurant is at 124 Devore Rd in Alpharetta, not Roswell, so guests can plan their visit with accurate location information.
+          Siena offers an elevated setting for date nights, anniversaries, birthday dinners, business dinners and evenings with friends. Our restaurant is at 124 Devore Rd in Alpharetta, not Roswell, so guests can plan their visit with accurate location information. From Historic Roswell and Canton Street, take Alpharetta Highway (GA-9) north or hop on GA-400 to Old Milton Parkway—free on-site parking means you never have to circle for a spot before dinner.
         </p>
-        <p className="mt-6 max-w-3xl leading-8 text-white/85">
-          Discover more about <Link href="/mediterranean-restaurant-alpharetta" className="font-semibold text-[#e0b265] underline">Mediterranean dining at Siena in Alpharetta</Link>, plan a <Link href="/date-night-alpharetta" className="font-semibold text-[#e0b265] underline">date night</Link>, or explore <Link href="/private-dining-alpharetta" className="font-semibold text-[#e0b265] underline">private dining and events</Link>.
+        <div className="mt-10 grid gap-8 md:grid-cols-2">
+          <div className="border border-white/15 bg-white/5 p-6">
+            <h3 className="text-2xl text-[#e0b265]">What to Order at Siena</h3>
+            <p className="mt-3 leading-7 text-white/80">
+              Start the table with house-made Mediterranean dips, warm bread, calamari and shareable mezze before moving to handmade Italian pastas, Mediterranean branzino and grilled seafood, tender lamb dishes or prime steaks. Our bar pairs dinner with signature cocktails like the Monaco and Lady Godiva alongside coastal European and California wines.
+            </p>
+          </div>
+          <div className="border border-white/15 bg-white/5 p-6">
+            <h3 className="text-2xl text-[#e0b265]">Hours, Live Music &amp; Reservations</h3>
+            <p className="mt-3 leading-7 text-white/80">
+              Dinner service begins at 4:00 PM Tuesday through Sunday (closed Mondays), staying open until 10:00 PM Tuesday–Thursday and Sunday, and until midnight on Friday and Saturday. Join us Tuesday–Thursday 4–6 PM for happy hour or Friday 7–10 PM for live music. Reserve online or call (404) 999-0373.
+            </p>
+          </div>
+        </div>
+        <p className="mt-8 max-w-3xl leading-8 text-white/85">
+          Discover more about <Link href="/mediterranean-restaurant-alpharetta" className="font-semibold text-[#e0b265] underline">Mediterranean dining at Siena in Alpharetta</Link>, plan a <Link href="/date-night-alpharetta" className="font-semibold text-[#e0b265] underline">date night</Link>, browse our <Link href="/cocktail-bar-alpharetta" className="font-semibold text-[#e0b265] underline">cocktail bar</Link>, or explore <Link href="/private-dining-alpharetta" className="font-semibold text-[#e0b265] underline">private dining and events</Link>.
         </p>
       </section>
 

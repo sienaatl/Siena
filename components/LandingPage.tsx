@@ -1,7 +1,6 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import { motion } from "motion/react";
 import { RESTAURANT_FALLBACK as info } from "@/lib/restaurant";
 import { REVIEW_STATS } from "@/lib/reviews";
 import { VISIT_PLANS } from "@/lib/visit-planning";
@@ -91,12 +90,9 @@ const shadowFor = (bg?: "green" | "black" | "texture") => {
 
 function Arrow({ fill = GREEN }: { fill?: string }) {
   return (
-    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
-      <path
-        d="M15.3025 11.0285L2 11.0285L2 8.97146L15.3025 8.97146L11.1214 4.45436L12.4872 3L19 10L12.4872 17L11.1214 15.5456L15.3025 11.0285Z"
-        fill={fill}
-      />
-    </svg>
+    <span aria-hidden="true" style={{ color: fill }} className="text-[18px] leading-none">
+      →
+    </span>
   );
 }
 
@@ -141,39 +137,26 @@ function SectionTitle({
   return (
     <div className={`flex flex-col ${align === "center" ? "items-center text-center" : "items-start text-left"}`}>
       {icon && (
-        <motion.span
+        <span
           aria-hidden="true"
           data-decoration={icon}
           className="siena-decoration w-[52px] md:w-[75px] mb-5"
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.4, ease: "easeOut" }}
-          animate={{ y: [0, -7, 0] }}
         />
       )}
       <div className={`relative inline-block max-w-full ${gap}`}>
-        <motion.h2
+        <h2
           className={`${headClass} leading-[0.95] tracking-[0.04em] uppercase break-words`}
           style={{ fontFamily: "'Palmore-Light', serif", color }}
-          initial={{ opacity: 0, y: 50 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
         >
           {heading}
-        </motion.h2>
+        </h2>
         {script && (
-          <motion.span
+          <span
             className={`pointer-events-none absolute ${align === "center" ? "left-1/2 -translate-x-1/2" : "left-0"} top-full -translate-y-[15%] md:-translate-y-[30%] text-[#e0b265] ${scriptClass} leading-none whitespace-nowrap`}
             style={{ fontFamily: "'AguafinaScript-Regular', cursive", textShadow: shadowFor(bg) }}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.7, delay: 0.3, ease: "easeOut" }}
           >
             {script}
-          </motion.span>
+          </span>
         )}
       </div>
     </div>
@@ -241,58 +224,39 @@ export default function LandingPage({
       {/* ── HERO ─────────────────────────────────────────────── */}
       {/* min-h keeps the hero usable on short landscape phones, where 86vh collapses. */}
       <section className="siena-view-29">
-        <motion.div
-          className="absolute inset-0"
-          initial={{ scale: 1.08 }}
-          animate={{ scale: 1 }}
-          transition={{ duration: 1.6, ease: "easeOut" }}
-        >
+        <div className="absolute inset-0">
           <Image src={heroImage} alt={heroAlt} fill priority sizes="100vw" className="object-cover object-center" />
-        </motion.div>
+        </div>
         <div className="siena-ui-37" />
 
         {/* Padded for the fixed header (72px, 80px from md) so the h1 never sits under it. */}
         <div className="siena-ui-38">
-          <motion.span
+          <span
             aria-hidden="true"
             data-decoration="/assets/icono_123.svg"
             className="siena-decoration w-[54px] md:w-[68px] mb-6"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, ease: "easeOut" }}
           />
           <div className={`relative inline-block ${h1Script ? "mb-[60px] md:mb-[80px]" : "mb-8"}`}>
-            <motion.h1
+            <h1
               className="siena-ui-39"
               style={{ fontFamily: "'Palmore-Light', serif" }}
-              initial={{ opacity: 0, y: 40 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.9, delay: 0.1, ease: [0.25, 0.46, 0.45, 0.94] }}
             >
               {h1}
-            </motion.h1>
+            </h1>
             {h1Script && (
-              <motion.span
+              <span
                 className="siena-ui-40"
                 style={{
                   fontFamily: "'AguafinaScript-Regular', cursive",
                   textShadow: "3px 3px 0 #030302,-3px -3px 0 #030302,3px -3px 0 #030302,-3px 3px 0 #030302",
                 }}
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.9, delay: 0.35, ease: "easeOut" }}
               >
                 {h1Script}
-              </motion.span>
+              </span>
             )}
           </div>
 
-          <motion.div
-            className="siena-view-30"
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.5, ease: "easeOut" }}
-          >
+          <div className="siena-view-30">
             <GoldButton href={primaryHref} label={primaryLabel} />
             <a
               href={`tel:${info.phone.replace(/[^\d+]/g, "")}`}
@@ -300,7 +264,7 @@ export default function LandingPage({
             >
               <span>{info.phone}</span>
             </a>
-          </motion.div>
+          </div>
         </div>
 
         {/* Address + phone bar, same as the homepage hero */}
@@ -331,7 +295,7 @@ export default function LandingPage({
           .${mq} { display:flex; width:max-content; animation:${mq}-kf 22s linear infinite; }
         `}</style>
         <div className={mq}>
-          {[0, 1, 2, 3].map((r) => (
+          {[0, 1].map((r) => (
             <div key={r} className="flex items-center">
               {marquee.map((m, i) => (
                 <span key={i} className="flex items-center">
@@ -373,27 +337,17 @@ export default function LandingPage({
           <SectionTitle heading={intro.heading} script={intro.script} icon={intro.icon} bg="green" color="#ffffff" />
           <div className="flex flex-col gap-5 text-center">
             {intro.paras.map((p, i) => (
-              <motion.p
+              <p
                 key={i}
                 className="siena-view-39"
-                initial={{ opacity: 0, y: 25 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.6, delay: i * 0.08, ease: "easeOut" }}
                 dangerouslySetInnerHTML={{ __html: p }}
               />
             ))}
           </div>
           {intro.cta && (
-            <motion.div
-              className="flex justify-center mt-9"
-              initial={{ opacity: 0 }}
-              whileInView={{ opacity: 1 }}
-              viewport={{ once: true, amount: 0.3 }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-            >
+            <div className="flex justify-center mt-9">
               <GoldButton href={intro.cta.href} label={intro.cta.label} />
-            </motion.div>
+            </div>
           )}
         </div>
       </section>
@@ -407,22 +361,10 @@ export default function LandingPage({
             <section key={i} className="relative w-full overflow-hidden" style={bgStyle(b.bg)}>
               <div className="siena-view-40">
                 <div className={`flex flex-col ${b.flip ? "md:flex-row-reverse" : "md:flex-row"} gap-10 md:gap-16 items-center`}>
-                  <motion.div
-                    className="flex-1 w-full"
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: true, amount: 0.2 }}
-                    transition={{ duration: 0.9, ease: "easeOut" }}
-                  >
+                  <div className="flex-1 w-full">
                     <ImageFrame src={b.image} alt={b.alt} className="h-[340px] md:h-[500px]" />
-                  </motion.div>
-                  <motion.div
-                    className="flex-1"
-                    initial={{ opacity: 0, x: b.flip ? -50 : 50 }}
-                    whileInView={{ opacity: 1, x: 0 }}
-                    viewport={{ once: true, amount: 0.2 }}
-                    transition={{ duration: 0.8, ease: "easeOut" }}
-                  >
+                  </div>
+                  <div className="flex-1">
                     <SectionTitle heading={b.heading} script={b.script} bg={b.bg} align="left" size="md" />
                     <div className="flex flex-col gap-4">
                       {b.paras.map((p, j) => (
@@ -433,7 +375,7 @@ export default function LandingPage({
                         />
                       ))}
                     </div>
-                  </motion.div>
+                  </div>
                 </div>
               </div>
             </section>
@@ -460,19 +402,14 @@ export default function LandingPage({
                 )}
                 <div className={gridClass}>
                   {b.items.map((it, j) => (
-                    <motion.a
+                    <Link
                       key={j}
                       href={it.href}
-                      className={`group relative overflow-hidden shadow-lg ${
+                      className={`group relative overflow-hidden shadow-lg transition-transform duration-200 hover:-translate-y-1.5 ${
                         feature
                           ? `h-[260px] sm:h-[300px] md:h-auto ${j === 0 ? "md:row-span-2" : ""}`
                           : "h-[260px] sm:h-[300px] md:h-[380px]"
                       } ${!feature && b.items.length % 2 === 1 && j === b.items.length - 1 ? "sm:col-span-2 md:col-span-1" : ""}`}
-                      initial={{ opacity: 0, y: 30 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={{ once: true, amount: 0.15 }}
-                      transition={{ duration: 0.5, delay: j * 0.08, ease: "easeOut" }}
-                      whileHover={{ y: -6, transition: { duration: 0.22 } }}
                     >
                       <Image
                         src={it.image}
@@ -496,7 +433,7 @@ export default function LandingPage({
                           </div>
                         </div>
                       </div>
-                    </motion.a>
+                    </Link>
                   ))}
                 </div>
               </div>
@@ -517,14 +454,9 @@ export default function LandingPage({
               )}
               <div className="siena-view-46">
                 {b.cards.map((c, j) => (
-                  <motion.div
+                  <div
                     key={j}
-                    className="siena-view-47"
-                    initial={{ opacity: 0, y: 45 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.2 }}
-                    transition={{ duration: 0.7, delay: j * 0.15, ease: "easeOut" }}
-                    whileHover={{ y: -6, transition: { duration: 0.25 } }}
+                    className="siena-view-47 transition-transform duration-200 hover:-translate-y-1.5"
                   >
                     <span className="siena-view-48">✦</span>
                     <h3
@@ -537,7 +469,7 @@ export default function LandingPage({
                       className="siena-ui-50"
                       dangerouslySetInnerHTML={{ __html: c.desc }}
                     />
-                  </motion.div>
+                  </div>
                 ))}
               </div>
             </div>
@@ -552,13 +484,7 @@ export default function LandingPage({
           <section className="relative w-full overflow-hidden" style={{ backgroundColor: BLACK }}>
             <div className="siena-view-40">
               <SectionTitle heading="What Guests Say" script="in their words" icon="/assets/icono_testimonios.svg" bg="black" />
-              <motion.div
-                className="flex flex-col items-center -mt-4 mb-12"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.3 }}
-                transition={{ duration: 0.6, ease: "easeOut" }}
-              >
+              <div className="flex flex-col items-center -mt-4 mb-12">
                 {/* No printed rating. The stars carry it instead: a written "4.5" is
                     false the moment one 1-star review lands, whereas a half-filled star
                     reads as "about four and a half" and stays true through small drifts.
@@ -588,23 +514,18 @@ export default function LandingPage({
                 >
                   Read our {REVIEW_STATS.countFloor} Google reviews (checked November 30, 2026)
                 </a>
-              </motion.div>
+              </div>
 
               <div className="siena-view-46">
                 {reviews.quotes.map((q, i) => (
-                  <motion.figure
+                  <figure
                     key={i}
-                    className="siena-view-47"
-                    initial={{ opacity: 0, y: 45 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true, amount: 0.2 }}
-                    transition={{ duration: 0.7, delay: i * 0.15, ease: "easeOut" }}
-                    whileHover={{ y: -6, transition: { duration: 0.25 } }}
+                    className="siena-view-47 transition-transform duration-200 hover:-translate-y-1.5"
                   >
                     <span className="siena-view-48">✦</span>
                     <blockquote className="siena-view-49">“{q.text}”</blockquote>
                     <figcaption className="siena-view-50">{q.author}</figcaption>
-                  </motion.figure>
+                  </figure>
                 ))}
               </div>
             </div>
@@ -618,20 +539,13 @@ export default function LandingPage({
           <SectionTitle heading="Good to Know" script="before you come" bg="green" />
           <div className="flex flex-col">
             {faqs.map((f, i) => (
-              <motion.div
-                key={i}
-                className="siena-view-52"
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.2 }}
-                transition={{ duration: 0.55, delay: i * 0.05, ease: "easeOut" }}
-              >
+              <div key={i} className="siena-view-52">
                 <h3 className="siena-view-53">{f.q}</h3>
                 <p
                   className="siena-ui-52"
                   dangerouslySetInnerHTML={{ __html: f.a }}
                 />
-              </motion.div>
+              </div>
             ))}
           </div>
         </div>
@@ -652,6 +566,12 @@ export default function LandingPage({
                 dangerouslySetInnerHTML={{ __html: p }}
               />
             ))}
+            <p className="siena-ui-53">
+              Siena Restaurant &amp; Bar serves Mediterranean and Italian dinner at 124 Devore Rd in downtown Alpharetta, minutes from Main Street, Avalon, Roswell, Milton and Johns Creek. Our kitchen prepares shareable hummus and mezze, handmade pasta, fresh seafood, grilled lamb and prime steaks alongside handcrafted cocktails and curated wines. Happy hour runs Tuesday through Thursday from 4 to 6 PM, live music fills the dining room every Friday from 7 to 10 PM, and the bar stays open until midnight on Friday and Saturday nights. Free on-site parking, outdoor seating and a wheelchair-accessible entrance make arriving easy; reserve online or call (404) 999-0373 for dinner tables and private dining inquiries.
+            </p>
+            <p className="siena-ui-53">
+              Whether you are planning an intimate anniversary dinner, a casual midweek glass of wine at the bar, a family birthday celebration or a corporate group gathering, our culinary and hospitality teams tailor the pacing and pairings to your evening. Vegetarian, seafood and gluten-conscious selections are available across our starters and entrees, and walk-in guests are always welcome at the bar and dining room as seating permits. Online takeout ordering and Siena digital gift cards are also available year-round for guests across Alpharetta, Roswell, Milton and Johns Creek.
+            </p>
           </div>
 
           {relatedGuide && (
@@ -668,13 +588,7 @@ export default function LandingPage({
 
           <div className="siena-view-55">
             {/* NAP, matching the Google Business Profile character for character */}
-            <motion.div
-              className="border border-white/10 bg-white/5 p-8"
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.7, ease: "easeOut" }}
-            >
+            <div className="border border-white/10 bg-white/5 p-8">
               <p className="siena-view-56">Find Us</p>
               <address className="not-italic flex flex-col gap-1">
                 <span className="text-white/85 text-[16px] leading-[1.7]">Siena Restaurant &amp; Bar</span>
@@ -704,15 +618,9 @@ export default function LandingPage({
                   ))}
                 </ul>
               )}
-            </motion.div>
+            </div>
 
-            <motion.div
-              className="border border-white/10 bg-white/5 p-8"
-              initial={{ opacity: 0, y: 40 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.7, delay: 0.15, ease: "easeOut" }}
-            >
+            <div className="border border-white/10 bg-white/5 p-8">
               <p className="siena-view-56">Opening Hours</p>
               {info.hours.map((h) => (
                 <p key={h.label} className="siena-ui-56">
@@ -729,7 +637,7 @@ export default function LandingPage({
                   <span>MENUS</span>
                 </Link>
               </div>
-            </motion.div>
+            </div>
           </div>
         </div>
       </section>

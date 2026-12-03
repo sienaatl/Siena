@@ -162,6 +162,10 @@ export default function Footer() {
                         {[
                             { label: "About Us", href: "/about-us" },
                             { label: "Gallery", href: "/gallery" },
+                            { label: "Alpharetta Restaurants", href: "/best-restaurants-alpharetta" },
+                            { label: "Downtown Alpharetta", href: "/downtown-alpharetta-restaurants" },
+                            { label: "Cocktail Bar", href: "/cocktail-bar-alpharetta" },
+                            { label: "Catering", href: "/catering-alpharetta" },
                             { label: "Careers", href: "/careers" },
                             { label: "Contact Us", href: "/contact-us" },
                         ].map(({ label, href }) => {

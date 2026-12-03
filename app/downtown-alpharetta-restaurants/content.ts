@@ -19,11 +19,11 @@ export const MARQUEE = [
 
 export const INTRO = {
   icon: "/assets/icono_findus.svg",
-  heading: "In the Middle of It",
-  script: "downtown alpharetta",
+  heading: "In the Heart of Downtown Alpharetta",
+  script: "dinner & cocktails on devore road",
   paras: [
-    "Comparing downtown Alpharetta restaurants for dinner? Siena Restaurant &amp; Bar is at 124 Devore Rd, Alpharetta, GA 30009. Plan your route from downtown, Avalon or the Ameris Bank Amphitheatre before you visit.",
-    "Our chef-driven dining experience brings Italian and Mediterranean dishes to one table. Choose pasta, seafood or small plates to share. Join us for <a href=\"/happy-hour-alpharetta\">happy hour</a> Tuesday through Thursday, 4–6 PM.",
+    "Comparing downtown Alpharetta restaurants for dinner, drinks, or a weekend night out? Siena Restaurant &amp; Bar is located at 124 Devore Rd, Alpharetta, GA 30009, right in the downtown corridor and minutes from Avalon and the Ameris Bank Amphitheatre.",
+    "Our kitchen brings coastal Mediterranean mezze and house-made Italian pasta to one shareable table, paired with a full <a href=\"/cocktail-bar-alpharetta\">craft cocktail bar</a> and <a href=\"/late-night-bar-alpharetta\">midnight Friday &amp; Saturday hours</a>. Explore why locals rank us among the <a href=\"/best-restaurants-alpharetta\">best Alpharetta restaurants</a> or join us for <a href=\"/happy-hour-alpharetta\">happy hour</a> Tuesday through Thursday, 4–6 PM.",
   ],
   cta: { label: "BOOK A TABLE", href: "/reservations" },
 };

@@ -135,7 +135,11 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Is it easier to park than Avalon?",
-    a: "Yes. Parking is straightforward rather than circling a deck, and there is accessible parking near the door with a step-free entrance.",
+    a: "Yes. Siena has free on-site surface parking right at 124 Devore Rd—straightforward rather than circling a crowded parking deck—with accessible spaces near the door and a step-free entrance.",
+  },
+  {
+    q: "Can we stop by Siena for happy hour or late-night drinks near Avalon?",
+    a: "Yes. Happy hour runs Tuesday through Thursday from 4:00 PM to 6:00 PM with cocktails, wine and shareable Mediterranean small plates, and on Friday and Saturday nights the bar stays open until midnight.",
   },
   {
     q: "Do we need to book?",
