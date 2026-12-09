@@ -38,7 +38,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-A-01.webp",
     alt: "The front of Siena Restaurant & Bar on Devore Road, a short drive from Avalon in Alpharetta",
     paras: [
-      "Siena is a dinner and bar room. The kitchen opens at 4pm Tuesday to Sunday and closes Monday. Call to confirm any current daytime or brunch service.",
+      "Siena is a dinner and bar room. The kitchen opens at 4pm Tuesday to Sunday and closes Monday. Siena does not currently serve lunch or brunch.",
       "That is worth knowing before you drive over after an afternoon at Avalon. If it is 2pm and you are hungry, this is not the answer. If it is 4pm and you have finished shopping, it is a good one.",
       "One service done properly rather than two rushed ones is also why the evening room feels the way it does.",
     ],
@@ -113,13 +113,13 @@ export const BLOCKS: Block[] = [
   {
     kind: "split",
     bg: "green",
-    heading: "Ask About Brunch",
-    script: "confirm before visiting",
-    image: "/assets/Siena_20.03.26-LS-LimoncelloRicottaPancakes-01.webp",
-    alt: "Limoncello ricotta pancakes from the brunch menu near Avalon in Alpharetta",
+    heading: "After a Day at Avalon",
+    script: "dinner from four",
+    image: "/assets/Siena_20.03.26-A-03.webp",
+    alt: "Tables set along the windows in the dining room at Siena, a short drive from Avalon in Alpharetta",
     paras: [
-      "Call to confirm current brunch days and hours. The online menu lists Limoncello ricotta pancakes, a truffle and pecorino frittata, baked eggs in San Marzano.",
-      "Confirm service with Siena before planning a daytime visit around a shopping trip. <a href=\"/brunch-alpharetta\">More on brunch</a>.",
+      "Siena is an evening restaurant: doors open at 4pm Tuesday through Sunday, so it suits the end of a shopping day rather than the middle of it. Siena does not currently serve lunch or brunch.",
+      "Arrive Tuesday through Thursday between 4 and 6pm for <a href=\"/happy-hour-alpharetta\">happy hour</a>, or <a href=\"/reservations\">book a dinner table</a> for later in the evening.",
     ],
   },
 ];
@@ -131,7 +131,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Can we come for lunch after shopping?",
-    a: "No. The kitchen opens at 4pm Tuesday to Sunday and there is no lunch service. Call to confirm any current daytime or brunch service.",
+    a: "No. The kitchen opens at 4pm Tuesday to Sunday and there is no lunch service. Siena does not currently serve brunch.",
   },
   {
     q: "Is it easier to park than Avalon?",
@@ -151,7 +151,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What are the hours?",
-    a: "Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Call to confirm current brunch availability.",
+    a: "Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Siena does not currently serve brunch.",
   },
 ];
 
