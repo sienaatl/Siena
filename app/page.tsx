@@ -468,7 +468,7 @@ export default function Home() {
             </article>
             <article className="border border-white/20 p-6">
               <h3 className="text-xl text-[#e0b265]">Live Music Fridays &amp; Date Nights</h3>
-              <p className="my-4 leading-7">Friday live music runs 7–10 PM. Join us for Saturday date night, 4 PM–12 AM, with dinner, drinks and time together. Reserve your preferred time online.</p>
+              <p className="my-4 leading-7">Friday live music runs 7–10 PM. Join us for Saturday date night, 4–11 PM, with dinner, drinks and time together. Reserve your preferred time online.</p>
               <Link href="/date-night-alpharetta" className="underline underline-offset-4">Plan a date night</Link>
             </article>
             <article className="border border-white/20 p-6">
