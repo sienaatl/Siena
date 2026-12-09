@@ -106,31 +106,31 @@ export const BLOCKS: Block[] = [
     kind: "gallery",
     bg: "green",
     icon: "/assets/icon_menus.svg",
-    heading: "Weekend Brunch",
-    script: "confirm availability",
+    heading: "Italian Desserts",
+    script: "save room",
     intro:
-      "The online brunch menu includes Italian and Mediterranean-inspired dishes. Call Siena to confirm current brunch days, hours and availability before planning a visit.",
+      "Finish an Italian dinner in Alpharetta the classic way, with tiramisu made in house or one of the pistachio desserts that regulars order on repeat. <a href=\"/menus\">See the full menu</a>.",
     items: [
       {
-        image: "/assets/Siena_20.03.26-LS-LimoncelloRicottaPancakes-01.webp",
-        alt: "Limoncello ricotta pancakes from the weekend brunch menu at Siena, Alpharetta",
-        title: "PANCAKES",
-        sub: "Limoncello ricotta, macerated berries",
-        href: "/menus?tab=weekend-brunch",
+        image: "/assets/menu/tiramisu-della-casa.webp",
+        alt: "Tiramisu della casa with espresso-soaked ladyfingers and mascarpone at Siena, Alpharetta",
+        title: "TIRAMISU",
+        sub: "Espresso, mascarpone, cocoa",
+        href: "/menus",
       },
       {
-        image: "/assets/Siena_20.03.26-LS-BakedEggsInSanMarzano.webp",
-        alt: "Baked eggs in San Marzano tomato sauce with grilled focaccia at Siena, Alpharetta",
-        title: "BAKED EGGS",
-        sub: "San Marzano, basil, focaccia",
-        href: "/menus?tab=weekend-brunch",
+        image: "/assets/menu/pistachio-baklava-cheesecake.webp",
+        alt: "Pistachio baklava cheesecake at Siena, an Italian restaurant in Alpharetta",
+        title: "CHEESECAKE",
+        sub: "Pistachio knafeh butter, baklava",
+        href: "/menus",
       },
       {
-        image: "/assets/Siena_20.03.26-LS-OctopusCarpaccio.webp",
-        alt: "Octopus carpaccio with fennel slaw served at brunch at Siena, Alpharetta",
-        title: "CARPACCIO",
-        sub: "Octopus, fennel, Castelvetrano olives",
-        href: "/menus?tab=weekend-brunch",
+        image: "/assets/menu/pistachio-creme-brulee.webp",
+        alt: "Pistachio creme brulee with a caramelized sugar crust at Siena, Alpharetta",
+        title: "CREME BRULEE",
+        sub: "Vanilla bean, pistachio",
+        href: "/menus",
       },
     ],
   },
@@ -172,7 +172,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Does Siena serve brunch?",
-    a: "A brunch menu is listed online, with limoncello ricotta pancakes, truffle and pecorino frittata, baked eggs in San Marzano and steak and eggs Mediterraneo. Call (404) 999-0373 to confirm current brunch availability and hours.",
+    a: "Not currently. Siena serves dinner from 4pm Tuesday through Sunday, with happy hour Tuesday through Thursday from 4 to 6pm. Call (404) 999-0373 with any questions.",
   },
   {
     q: "Is Siena good for groups?",
@@ -202,7 +202,7 @@ export const REVIEWS: Reviews = {
 export const PRACTICAL = [
   "Step-free entrance and accessible parking near the door",
   "Minutes from Avalon and the Ameris Bank Amphitheatre",
-  "Dinner and bar service; call about brunch availability",
+  "Dinner and bar service; no brunch currently",
 ];
 
 export const CLOSING = {

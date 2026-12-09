@@ -148,7 +148,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What are the hours?",
-    a: "Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Call to confirm current brunch availability.",
+    a: "Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Siena does not currently serve brunch.",
   },
 ];
 
