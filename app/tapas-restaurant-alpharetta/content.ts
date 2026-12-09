@@ -81,7 +81,7 @@ export const BLOCKS: Block[] = [
     heading: "Why Sharing Suits Groups",
     script: "nobody loses",
     image: "/assets/hero5.webp",
-    alt: "A table covered in shared plates from the brunch menu at Siena in Alpharetta",
+    alt: "A table covered in shared plates at Siena in Alpharetta",
     paras: [
       "The argument about where to eat is usually an argument about cuisine. One person wants pasta, another wants something lighter, someone else does not eat meat.",
       "Sharing plates end that. The menu covers Italian and Mediterranean at once, there is plenty without meat, and nobody is stuck watching someone else eat the better dish.",
@@ -146,7 +146,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Where is it and what are the hours?",
-    a: "124 Devore Rd, Alpharetta, GA 30009. Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Call to confirm current brunch availability.",
+    a: "124 Devore Rd, Alpharetta, GA 30009. Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Siena does not currently serve brunch.",
   },
 ];
 
