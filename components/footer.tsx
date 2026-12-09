@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import Script from "next/script";
 import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import NewsletterForm from "../components/newsletterform";
@@ -243,6 +244,14 @@ export default function Footer() {
                     </div>
                 </div>
 
+            </div>
+
+            {/* Google "Add to favorites" (preferred sources) button. Lets visitors pick
+                sienaatl.com as a favorite source in Google Search. See
+                developers.google.com/search/docs/appearance/preferred-sources */}
+            <Script src="https://news.google.com/swg/js/v1/publisher.js" strategy="lazyOnload" />
+            <div className="relative z-10 flex justify-center px-6 pb-4">
+                <div google-favorites-btn="" data-theme="dark" />
             </div>
 
             {/* Legal */}
