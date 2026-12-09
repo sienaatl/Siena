@@ -27,6 +27,7 @@ const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   { path: "/seafood-restaurant-alpharetta", priority: 0.8 },
   { path: "/wine-bar-alpharetta", priority: 0.8, lastModified: "2026-10-25" },
   { path: "/holiday-parties-alpharetta", priority: 0.9, lastModified: "2026-10-25" },
+  { path: "/new-years-eve-alpharetta", priority: 0.9, lastModified: "2026-12-09" },
   { path: "/cocktail-bar-alpharetta", priority: 0.8, lastModified: "2026-10-25" },
   { path: "/late-night-bar-alpharetta", priority: 0.8, lastModified: "2026-12-03" },
   { path: "/restaurants-near-ameris-bank-amphitheatre", priority: 0.7, lastModified: "2026-09-24" },
