@@ -459,25 +459,25 @@ export default function Home() {
         </div>
 
         <section aria-labelledby="plan-your-evening" className="mx-auto max-w-6xl px-5 py-12 text-white">
-          <h2 id="plan-your-evening" className="mb-7 text-center text-3xl text-[#e0b265]">Mediterranean Restaurant in Alpharetta, GA</h2>
+          <h2 id="plan-your-evening" className="mb-7 text-center text-3xl text-[#e0b265]">Private Events, Group Dining &amp; Live Music in Alpharetta</h2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             <article className="border border-white/20 p-6">
-              <h3 className="text-xl text-[#e0b265]">Happy hour</h3>
+              <h3 className="text-xl text-[#e0b265]">Happy Hour</h3>
               <p className="my-4 leading-7">Meet after work Tuesday through Thursday, 4–6 PM. Check the current food and drinks menu before you visit, then stay for dinner.</p>
               <Link href="/happy-hour-alpharetta" className="underline underline-offset-4">Explore happy hour</Link>
             </article>
             <article className="border border-white/20 p-6">
-              <h3 className="text-xl text-[#e0b265]">Music and date nights</h3>
+              <h3 className="text-xl text-[#e0b265]">Live Music Fridays &amp; Date Nights</h3>
               <p className="my-4 leading-7">Friday live music runs 7–10 PM. Join us for Saturday date night, 4 PM–12 AM, with dinner, drinks and time together. Reserve your preferred time online.</p>
               <Link href="/date-night-alpharetta" className="underline underline-offset-4">Plan a date night</Link>
             </article>
             <article className="border border-white/20 p-6">
-              <h3 className="text-xl text-[#e0b265]">Groups and private dining</h3>
+              <h3 className="text-xl text-[#e0b265]">Private Events &amp; Corporate Dinners</h3>
               <p className="my-4 leading-7">Planning a birthday, business dinner or social gathering? Send your date and guest count. Our team will discuss the menu, space and availability.</p>
               <Link href="/private-dining-alpharetta" className="underline underline-offset-4">Explore private dining</Link>
             </article>
             <article className="border border-white/20 p-6">
-              <h3 className="text-xl text-[#e0b265]">Catering in Alpharetta</h3>
+              <h3 className="text-xl text-[#e0b265]">Corporate Catering in Alpharetta</h3>
               <p className="my-4 leading-7">Bring Siena&apos;s scratch-made mezze spreads, handmade pasta, grilled entrées, and desserts to your office, home, or venue across Alpharetta and North Fulton.</p>
               <Link href="/catering-alpharetta" className="underline underline-offset-4">Explore catering in Alpharetta</Link>
             </article>
@@ -1106,7 +1106,7 @@ export default function Home() {
           </div>
           <div className="text-center mb-10">
             <h2 id="home-faq-heading" className="text-[#e0b265] text-3xl md:text-4xl font-serif tracking-wide">
-              Mediterranean Restaurant FAQs
+              Mediterranean Restaurant in Alpharetta: FAQs
             </h2>
           </div>
           <div className="flex flex-col">
