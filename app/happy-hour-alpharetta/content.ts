@@ -23,7 +23,7 @@ export const INTRO = {
   script: "before the evening turns",
   paras: [
     "Happy hour at Siena Restaurant &amp; Bar runs Tuesday through Thursday from 4 to 6pm at 124 Devore Rd in downtown Alpharetta, five minutes from Avalon. It has its own menu: seven starters, three salads, a pasta, two skewers and classic cocktails.",
-    "The pricing is the point. Dips start at eight dollars, calamari is twelve, and a classic cocktail is nine when the same drink is sixteen or seventeen on the regular list. For anyone leaving an office park at five, that is the cheapest way into a proper kitchen in this town.",
+    "The pricing is the point. Dips start at eight dollars, calamari is twelve, and a classic cocktail is nine when the same drink is sixteen or seventeen on the regular list. It is an easy way to enjoy an early evening of Mediterranean small plates and drinks in Alpharetta.",
   ],
   cta: { label: "SEE THE HAPPY HOUR MENU", href: "/menus?tab=happy-hour" },
 };

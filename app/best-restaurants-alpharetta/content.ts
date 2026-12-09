@@ -178,7 +178,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "What are the opening hours?",
-    a: "Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Dinner and bar service. Call to confirm current brunch availability.",
+    a: "Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Dinner and bar service. Siena does not currently serve brunch. Dinner begins at 4pm Tuesday through Sunday.",
   },
 ];
 
@@ -200,7 +200,7 @@ export const REVIEWS: Reviews = {
 export const PRACTICAL = [
   "Step-free entrance and accessible parking near the door",
   "Minutes from Avalon and the Ameris Bank Amphitheatre",
-  "Dinner and bar service; call about brunch availability",
+  "Dinner and bar service; no brunch currently",
 ];
 
 export const CLOSING = {

@@ -32,7 +32,7 @@ export const VISIT_PLANS: Record<string, VisitPlan> = {
   },
   "happy-hour-alpharetta": {
     heading: "Start with the current menu",
-    text: "Explore the happy-hour food and drinks menu. Call to confirm eligible days and current specials before planning around an offer, then stay for dinner if you wish.",
+    text: "Happy hour runs Tuesday through Thursday, 4–6 PM. Explore the current food and drinks menu, then stay for dinner if you wish. Menu items and prices are subject to change.",
     links: [link("Happy-hour menu", "/menus?tab=happy-hour"), link("Dinner at Siena", "/dinner-alpharetta"), music],
   },
   "brunch-alpharetta": {

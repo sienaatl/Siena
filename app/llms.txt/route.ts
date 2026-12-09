@@ -23,7 +23,7 @@ export async function GET() {
 
 > An upscale Mediterranean and Italian restaurant in Alpharetta, Georgia. The kitchen
 > calls its food "Medi-talian" — Mediterranean and Italian cooking on one menu, served
-> as tapas-style sharing plates. Dinner, drinks and group celebrations. Women-led team.
+> as tapas-style sharing plates. Dinner, drinks and group celebrations.
 
 ## Location & Official Contact (Canonical NAP)
 
@@ -43,8 +43,7 @@ ${hours}
 
 ## Dining, Parking & Accessibility
 
-- Opened December 2025; women-led restaurant team
-- Co-owner and manager: Aida Lemma
+- Opened December 2025
 - Executive chef: Baba Estavillo
 - Cuisine: Mediterranean and Italian ("Medi-talian")
 - Service: Dinner and bar service (no current lunch or weekend brunch service)
@@ -56,6 +55,7 @@ ${hours}
 - Seating & atmosphere: Upscale, inviting dining room with outdoor seating, full cocktail bar, and private dining availability
 - Happy hour: Tuesday–Thursday, 4:00 PM–6:00 PM ($8–$10 small plates, $9 classic cocktails)
 - Live music: Fridays, 7:00 PM–10:00 PM (details at ${SITE_URL}/live-music-fridays)
+- Saturday date nights: Every Saturday, 4:00 PM–11:00 PM (details at ${SITE_URL}/date-night-alpharetta)
 - Dietary options: Vegetarian, vegan, and gluten-free friendly options available; guests with allergies should inform their server
 - Family dining: Kids menu (Bambini) available for dinner
 
