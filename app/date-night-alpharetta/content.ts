@@ -12,7 +12,7 @@ export const H1_SCRIPT = "where the night slows down";
 
 export const MARQUEE = [
   "Live Music Fridays",
-  "Cocktails for Two",
+  "Saturday Date Nights",
   "Open Until Midnight",
   "Alpharetta, Georgia",
 ];
@@ -51,8 +51,8 @@ export const BLOCKS: Block[] = [
     image: "/assets/hero3.webp",
     alt: "Cocktails on a table beneath the lit Siena sign in the dining room at Siena, Alpharetta",
     paras: [
-      "This is the detail that makes Siena stand out. On Friday live music plays in the room from 7 to 10pm, with a different act each week, and it turns a regular dinner into a night you remember.",
-      "You order a cocktail, the music starts, and suddenly it is a real date rather than just dinner. On Friday and Saturday the kitchen and bar stay open until midnight, so there is no rush. Take your time over dessert and order one more drink.",
+      "This is the detail that makes Siena stand out. On Friday live music plays in the room from 7 to 10pm, and it turns a regular dinner into a night you remember.",
+      "You order a cocktail, the music starts, and suddenly it is a real date rather than just dinner. For a Saturday date night, join us from 4 to 11pm for dinner, drinks and time together. Check the reservation calendar for available tables.",
       "Tables fill fast on live music nights, so plan a little ahead. <a href=\"/live-music-fridays\">See what Friday looks like</a>.",
     ],
   },
@@ -146,13 +146,13 @@ export const BLOCKS: Block[] = [
   {
     kind: "split",
     bg: "black",
-    heading: "A Daytime Date Works Too",
-    script: "saturday morning",
-    image: "/assets/Siena_20.03.26-LS-LimoncelloRicottaPancakes-02.webp",
-    alt: "Limoncello ricotta pancakes from the brunch menu at Siena, Alpharetta",
+    heading: "Saturday Date Night in Alpharetta",
+    script: "every Saturday, 4–11pm",
+    image: "/assets/Siena_20.03.26-A-02.webp",
+    alt: "Warm lighting and teal seating for a Saturday date night at Siena in Alpharetta",
     paras: [
-      "A separate brunch menu is listed online, with limoncello ricotta pancakes, a truffle and pecorino frittata, baked eggs in San Marzano and steak and eggs Mediterraneo.",
-      "The same sharing idea, earlier in the day and in much better light.",
+      "Make Saturday your dinner date at Siena, every Saturday from 4 to 11pm. Start with Mediterranean sharing plates, choose pasta or seafood, and enjoy cocktails together at 124 Devore Rd in downtown Alpharetta.",
+      "Coming from Roswell or Johns Creek? Check directions and reserve a table before you set out. <a href=\"/reservations\">Book your Saturday date night</a>.",
     ],
   },
 ];
@@ -160,11 +160,11 @@ export const BLOCKS: Block[] = [
 export const FAQS: Faq[] = [
   {
     q: "What makes Siena good for a date night?",
-    a: "Warm low lighting, booths with room to talk, a menu built for sharing, a proper cocktail list and live music on Friday nights. The kitchen and bar stay open until midnight on Friday and Saturday, so there is no rush to leave.",
+    a: "Warm low lighting, booths with room to talk, a menu built for sharing, a proper cocktail list and live music on Friday nights. Saturday date nights run from 4 to 11pm. Reserve ahead for your preferred evening.",
   },
   {
     q: "Which night should we book?",
-    a: "Friday if you want live music, from 7 to 10pm. Those tables fill up fastest, so book ahead. Midweek is quieter if you would rather have a calm room. <a href=\"/reservations\">Book a table here</a>.",
+    a: "Friday if you want live music, from 7 to 10pm. Those tables fill up fastest, so book ahead. Choose Saturday date night from 4 to 11pm for dinner and drinks together, or happy hour Tuesday through Thursday from 4 to 6pm for an earlier start. <a href=\"/reservations\">Book a table here</a>.",
   },
   {
     q: "Can you help with an anniversary or a proposal?",
@@ -176,7 +176,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Where is Siena and how late is it open?",
-    a: "124 Devore Rd, Alpharetta, GA 30009, near Avalon and the Ameris Bank Amphitheatre. Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Call to confirm current brunch availability.",
+    a: "124 Devore Rd, Alpharetta, GA 30009, near Avalon and the Ameris Bank Amphitheatre. Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Siena does not currently serve brunch. Dinner begins at 4pm Tuesday through Sunday.",
   },
   {
     q: "What should we order?",
