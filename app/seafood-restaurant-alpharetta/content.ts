@@ -5,8 +5,8 @@ import type { Block, Faq, Reviews } from "@/components/LandingPage";
  *
  * Every dish named here appears in lib/site-data.json: Mediterranean Branzino,
  * Salmon Limone, Polpo alla Griglia and Calamari Fritti Siena on the main menu,
- * Octopus Carpaccio, Shrimp Al Ajillo Skillet and Spanish Shrimp Bruschetta at
- * Saturday brunch, Calamari Fritti and Shrimp Kabob Skewer at happy hour.
+ * and Calamari Fritti and Shrimp Kabob Skewer at happy hour. Brunch is not
+ * currently served, so brunch dishes are not mentioned.
  */
 
 export const H1 = "Seafood in Alpharetta";
@@ -24,7 +24,7 @@ export const INTRO = {
   heading: "A Mediterranean Kitchen With a Seafood Side",
   script: "cooked, not chilled",
   paras: [
-    "Siena Restaurant &amp; Bar sits at 124 Devore Rd in downtown Alpharetta, five minutes from Avalon, and seafood runs through the menu rather than sitting in one corner of it. Branzino and salmon at dinner, octopus grilled over flame or sliced cold at brunch, calamari to start and shrimp on the shorter lists.",
+    "Siena Restaurant &amp; Bar sits at 124 Devore Rd in downtown Alpharetta, five minutes from Avalon, and seafood runs through the menu rather than sitting in one corner of it. Branzino and salmon at dinner, octopus grilled over flame, calamari to start and shrimp on the shorter lists.",
     "It is worth being straight about what this is. Siena is not a fish house. There is no raw bar, no oysters, no crab legs. What there is: a short run of seafood plates cooked the way the Mediterranean coast cooks them, with lemon, olive oil, herbs and flame, and not much else getting in the way.",
   ],
   cta: { label: "SEE THE MENU", href: "/menus" },
@@ -38,7 +38,7 @@ export const BLOCKS: Block[] = [
     heading: "What Comes From the Sea",
     script: "three at dinner",
     intro:
-      "These three sit on the dinner menu every night the kitchen is open. The online brunch and happy-hour menus list other seafood dishes. Confirm current availability with the team. <a href=\"/menus\">See the full menu</a>.",
+      "These three sit on the dinner menu every night the kitchen is open. The happy-hour menu adds calamari and a shrimp skewer. Confirm current availability with the team. <a href=\"/menus\">See the full menu</a>.",
     items: [
       {
         image: "/assets/menu/salmon-limone.webp",
@@ -80,14 +80,13 @@ export const BLOCKS: Block[] = [
     kind: "split",
     bg: "green",
     flip: true,
-    heading: "Octopus, Two Ways",
-    script: "hot and cold",
-    image: "/assets/Siena_20.03.26-LS-OctopusCarpaccio.webp",
-    alt: "Octopus carpaccio sliced thin with olives and herbs on a plate at Siena, Alpharetta",
+    heading: "Octopus Over the Flame",
+    script: "braised, then grilled",
+    image: "/assets/menu/polpo-alla-griglia.webp",
+    alt: "Polpo alla griglia, flame-finished octopus over potato puree with romesco at Siena, Alpharetta",
     paras: [
       "Polpo alla Griglia is slow-braised octopus finished over an open flame, served over potato puree with romesco, charred lemon and seasonal greens. The braise is what makes octopus tender and the flame at the end is what makes it worth ordering.",
-      "The online brunch menu also lists a cold preparation; call to confirm current brunch service. Octopus Carpaccio is sliced thin with fennel slaw, citrus oil, fresh herbs and Castelvetrano olives, and it is the one raw-looking plate on any Siena menu.",
-      "Between them they cover most of what anyone wants from octopus. <a href=\"/brunch-alpharetta\">Brunch menu and availability</a>.",
+      "It sits on the dinner menu every night the kitchen is open, and it shares well: order it for the table alongside the calamari and a pasta. <a href=\"/menus\">See the full menu</a>.",
     ],
   },
   {
@@ -100,7 +99,6 @@ export const BLOCKS: Block[] = [
     paras: [
       "Calamari Fritti Siena is rings and tentacles in a house batter, fried, then finished in roasted garlic butter with mixed pickled peppers and served with sweet chili aioli and charred lemon. Most tables order it before they have decided on anything else.",
       "Happy hour carries a shorter calamari with lemon, herbs and a dipping sauce, and a grilled shrimp kabob skewer next to it. <a href=\"/happy-hour-alpharetta\">See what happy hour covers</a>.",
-      "The online brunch menu also lists shrimp dishes; confirm current availability before visiting: a shrimp al ajillo skillet with garlic, white wine and chili flakes served with grilled bread, and Spanish shrimp bruschetta with romesco spread, lemon zest and chili oil.",
     ],
   },
   {
@@ -130,7 +128,7 @@ export const BLOCKS: Block[] = [
       },
       {
         title: "No Raw Bar",
-        desc: "No oysters, no sushi, no shellfish tower. The online brunch menu lists octopus carpaccio; call to confirm current brunch service.",
+        desc: "No oysters, no sushi, no shellfish tower. The seafood is cooked: branzino, salmon, grilled octopus, calamari and shrimp.",
       },
       {
         title: "Not Only Fish",
@@ -155,7 +153,7 @@ export const BLOCKS: Block[] = [
 export const FAQS: Faq[] = [
   {
     q: "Does Siena serve seafood?",
-    a: "Yes. Mediterranean branzino, salmon limone, flame-grilled octopus and calamari fritti sit on the dinner menu. The online brunch menu lists octopus carpaccio, a shrimp al ajillo skillet and Spanish shrimp bruschetta, and happy hour carries calamari and a shrimp kabob skewer.",
+    a: "Yes. Mediterranean branzino, salmon limone, flame-grilled octopus and calamari fritti sit on the dinner menu. Happy hour carries calamari and a shrimp kabob skewer.",
   },
   {
     q: "Is Siena a seafood restaurant?",
@@ -163,7 +161,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Do you have oysters or a raw bar?",
-    a: "No. There are no oysters, no sushi and no shellfish platters. The online brunch menu lists octopus carpaccio. Call to confirm current brunch service.",
+    a: "No. There are no oysters, no sushi and no shellfish platters.",
   },
   {
     q: "What is the best seafood dish to order?",
@@ -171,7 +169,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "When is the kitchen open?",
-    a: "Dinner from 4pm Tuesday to Sunday, until 10pm most nights and until midnight on Friday and Saturday. Closed Monday. Call to confirm current brunch availability.",
+    a: "Dinner from 4pm Tuesday to Sunday, until 10pm most nights and until midnight on Friday and Saturday. Closed Monday. Siena does not currently serve brunch.",
   },
   {
     q: "Where is Siena?",
