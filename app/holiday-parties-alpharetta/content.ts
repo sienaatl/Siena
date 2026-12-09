@@ -160,7 +160,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Are you open on Christmas Day or New Year's Eve?",
-    a: "Ask us when you enquire. Holiday opening is confirmed closer to the time, so it is worth checking rather than assuming.",
+    a: "Ask us about Christmas Day when you enquire. On New Year's Eve we are open 4 PM to 1 AM with live entertainment and a champagne toast at midnight; reservations are required. <a href=\"/new-years-eve-alpharetta\">See New Year's Eve at Siena</a>.",
   },
   {
     q: "Where are you and what are the normal hours?",
