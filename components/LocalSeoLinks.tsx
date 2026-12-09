@@ -23,7 +23,6 @@ const links = [
   ["Private Dining Alpharetta", "/private-dining-alpharetta"],
   ["Catering Alpharetta", "/catering-alpharetta"],
   ["Birthday Dinner Alpharetta", "/birthday-dinner-alpharetta"],
-  ["Brunch Alpharetta", "/brunch-alpharetta"],
   ["Happy Hour Alpharetta", "/happy-hour-alpharetta"],
   ["Live Music in Alpharetta", "/live-music-fridays"],
   ["Mediterranean Restaurant Near Roswell", "/mediterranean-restaurant-near-roswell-ga"],
