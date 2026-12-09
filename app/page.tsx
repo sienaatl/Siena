@@ -378,10 +378,10 @@ export default function Home() {
               animate={{ y: [0, -7, 0] }}
             />
 
-            <div className="relative inline-block">
-              {/* The homepage heading identifies Siena and its location. */}
-              <motion.h1
-                className="siena-view-154"
+            {/* Single H1: brand + "Restaurant", "Mediterranean Restaurant", "Italian Restaurant" in Alpharetta. */}
+            <h1 className="relative inline-block">
+              <motion.span
+                className="siena-view-154 block"
                 style={{ fontFamily: "'Palmore-Light', serif" }}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
@@ -389,7 +389,7 @@ export default function Home() {
                 transition={{ duration: 0.38, delay: 0.08, ease: "easeOut" }}
               >
                 Siena Restaurant, Alpharetta
-              </motion.h1>
+              </motion.span>{" "}
 
               {/* Cuisine subtitle stays in normal flow so it cannot overlap the copy. */}
               <motion.span
@@ -403,9 +403,9 @@ export default function Home() {
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.38, delay: 0.16, ease: "easeOut" }}
               >
-                Mediterranean &amp; Italian
+                Mediterranean &amp; Italian Restaurant
               </motion.span>
-            </div>
+            </h1>
 
             <motion.div
               className="siena-view-156"
@@ -459,7 +459,7 @@ export default function Home() {
         </div>
 
         <section aria-labelledby="plan-your-evening" className="mx-auto max-w-6xl px-5 py-12 text-white">
-          <h2 id="plan-your-evening" className="mb-7 text-center text-3xl text-[#e0b265]">Plan your evening at Siena</h2>
+          <h2 id="plan-your-evening" className="mb-7 text-center text-3xl text-[#e0b265]">Mediterranean Restaurant in Alpharetta, GA</h2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
             <article className="border border-white/20 p-6">
               <h3 className="text-xl text-[#e0b265]">Happy hour</h3>
@@ -534,7 +534,7 @@ export default function Home() {
                 viewport={{ once: true, amount: 0.3 }}
                 transition={{ duration: 0.38, delay: 0.08, ease: "easeOut" }}
               >
-                Enjoy the Flavors
+                Mediterranean Menu
               </motion.h2>
 
               <motion.span
@@ -611,7 +611,7 @@ export default function Home() {
                 <div className="siena-view-43">
                   <div className="flex items-end justify-between gap-3">
                     <div className="min-w-0 flex-1">
-                      <h3 className="siena-view-169">DINNER</h3>
+                      <h3 className="siena-view-169 uppercase">Dinner Menu</h3>
                       <p className="siena-view-170">
                         Chef-crafted Mediterranean plates
                       </p>
@@ -641,7 +641,7 @@ export default function Home() {
                 <div className="siena-view-43">
                   <div className="flex items-end justify-between gap-3">
                     <div className="min-w-0 flex-1">
-                      <h3 className="siena-view-173">HAPPY HOUR</h3>
+                      <h3 className="siena-view-173 uppercase">Happy Hour Menu</h3>
                       <p className="siena-view-170">Tuesday–Thursday, 4–6pm · Drinks and small plates</p>
                     </div>
                     <div className="siena-view-171">
@@ -669,7 +669,7 @@ export default function Home() {
                 <div className="siena-view-43">
                   <div className="flex items-end justify-between gap-3">
                     <div className="min-w-0 flex-1">
-                      <h3 className="siena-view-169">BEVERAGES</h3>
+                      <h3 className="siena-view-169 uppercase">Cocktails &amp; Wine</h3>
                       <p className="siena-view-170">Cocktails, wines and craft drinks</p>
                     </div>
                     <div className="siena-view-171">
@@ -719,7 +719,7 @@ export default function Home() {
             <div className="relative inline-block">
 
               {/* Título */}
-              <motion.h2
+              <motion.p
                 className="siena-view-177"
                 style={{ fontFamily: "'Palmore-Light', serif" }}
                 initial={{ opacity: 0, y: 30 }}
@@ -728,7 +728,7 @@ export default function Home() {
                 transition={{ duration: 0.38, delay: 0.08, ease: "easeOut" }}
               >
                 Something Special
-              </motion.h2>
+              </motion.p>
 
               {/* "every day" superpuesto */}
               <motion.span
@@ -803,7 +803,7 @@ export default function Home() {
               transition={{ duration: 0.3, ease: "easeOut" }}
             />
             <div className="relative inline-block">
-              <motion.h2
+              <motion.p
                 className="siena-view-162"
                 style={{ fontFamily: "'Palmore-Light', serif" }}
                 initial={{ opacity: 0, y: 30 }}
@@ -812,7 +812,7 @@ export default function Home() {
                 transition={{ duration: 0.38, delay: 0.08, ease: "easeOut" }}
               >
                 Follow Us
-              </motion.h2>
+              </motion.p>
               <motion.span
                 className="siena-view-163"
                 style={{
@@ -929,7 +929,7 @@ export default function Home() {
             <div className="relative inline-block mb-[30px]">
 
               {/* Título */}
-              <motion.h2
+              <motion.p
                 className="siena-view-188"
                 style={{ fontFamily: "'Palmore-Light', serif" }}
                 initial={{ opacity: 0, y: 30 }}
@@ -938,7 +938,7 @@ export default function Home() {
                 transition={{ duration: 0.38, delay: 0.08, ease: "easeOut" }}
               >
                 From the food to the atmosphere, <br></br>
-              </motion.h2>
+              </motion.p>
 
               <motion.span
                 className="siena-view-189"
@@ -992,12 +992,12 @@ export default function Home() {
             <div className="siena-view-196">
               <img width={61} height={51} loading="lazy" src="/assets/icono_findus.svg" alt="Find Us" className="w-[55px] md:w-[68px] h-auto" />
 
-              <h2
+              <p
                 className="siena-view-197"
                 style={{ fontFamily: "'Palmore-Light', serif" }}
               >
                 FIND US
-              </h2>
+              </p>
 
               <a
                 href={info.maps_url}
@@ -1092,7 +1092,7 @@ export default function Home() {
         <div className="siena-view-51">
           <div className="mb-12 border-b border-white/15 pb-10 text-white/80 leading-7 space-y-4">
             <h2 className="text-[#e0b265] text-3xl md:text-4xl font-serif tracking-wide text-center mb-6">
-              Mediterranean &amp; Italian Dining in Alpharetta
+              Mediterranean Food in Alpharetta: Mezze, Pasta &amp; Halal Beef and Lamb
             </h2>
             <p>
               Set on Devore Road just minutes from Downtown Alpharetta, Avalon, and the Ameris Bank Amphitheatre, Siena Restaurant &amp; Bar brings the warmth of coastal Mediterranean hospitality together with handmade Italian classics. Led by Executive Chef Baba Estavillo and our women-led hospitality team, our kitchen cooks from scratch every evening—building menus around shareable mezze spreads, hand-cut pasta, fresh seafood, and wood-grilled meats designed for unhurried conversation around the table.
@@ -1106,7 +1106,7 @@ export default function Home() {
           </div>
           <div className="text-center mb-10">
             <h2 id="home-faq-heading" className="text-[#e0b265] text-3xl md:text-4xl font-serif tracking-wide">
-              Frequently Asked Questions
+              Mediterranean Restaurant FAQs
             </h2>
           </div>
           <div className="flex flex-col">
