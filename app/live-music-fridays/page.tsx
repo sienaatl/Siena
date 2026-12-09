@@ -204,22 +204,22 @@ export default function LiveMusicFridays() {
               </div>
               <div className="grid grid-cols-2 gap-8 md:gap-10">
                 <div>
-                  <h4 className="text-[#e0b265] text-[12px] font-semibold tracking-[0.3em] uppercase mb-3">When</h4>
+                  <p className="text-[#e0b265] text-[12px] font-semibold tracking-[0.3em] uppercase mb-3">When</p>
                   <div className="w-8 h-[2px] bg-[#e0b265]/40 mb-3" />
                   <p className="text-white text-[16px] leading-[1.7]" style={{ fontFamily: "'Palmore-Light', serif" }}>Every Friday<br />7:00 PM – 10:00 PM</p>
                 </div>
                 <div>
-                  <h4 className="text-[#e0b265] text-[12px] font-semibold tracking-[0.3em] uppercase mb-3">Where</h4>
+                  <p className="text-[#e0b265] text-[12px] font-semibold tracking-[0.3em] uppercase mb-3">Where</p>
                   <div className="w-8 h-[2px] bg-[#e0b265]/40 mb-3" />
                   <p className="text-white text-[16px] leading-[1.7]" style={{ fontFamily: "'Palmore-Light', serif" }}>{info.address}</p>
                 </div>
                 <div>
-                  <h4 className="text-[#e0b265] text-[12px] font-semibold tracking-[0.3em] uppercase mb-3">Dining</h4>
+                  <p className="text-[#e0b265] text-[12px] font-semibold tracking-[0.3em] uppercase mb-3">Dining</p>
                   <div className="w-8 h-[2px] bg-[#e0b265]/40 mb-3" />
                   <p className="text-white text-[16px] leading-[1.7]" style={{ fontFamily: "'Palmore-Light', serif" }}>Mediterranean-Italian cuisine and handcrafted cocktails.</p>
                 </div>
                 <div>
-                  <h4 className="text-[#e0b265] text-[12px] font-semibold tracking-[0.3em] uppercase mb-3">Reservations</h4>
+                  <p className="text-[#e0b265] text-[12px] font-semibold tracking-[0.3em] uppercase mb-3">Reservations</p>
                   <div className="w-8 h-[2px] bg-[#e0b265]/40 mb-3" />
                   <p className="text-white text-[16px] leading-[1.7]" style={{ fontFamily: "'Palmore-Light', serif" }}>Recommended. Walk-ins welcomed based on availability.</p>
                 </div>

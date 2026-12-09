@@ -1,6 +1,6 @@
 import type { Block, Faq, Reviews } from "@/components/LandingPage";
 
-export const H1 = "Brunch Is Not Currently Available";
+export const H1 = "Brunch in Alpharetta? Try Early Weekend Dinner";
 export const H1_SCRIPT = "join us for dinner";
 export const MARQUEE = ["Dinner from 4 PM", "Tuesday through Sunday", "Mediterranean & Italian", "Alpharetta, Georgia"];
 export const INTRO = {

@@ -459,9 +459,9 @@ export default function EventInquiry() {
                 )}
 
                 <div className="mt-1 border-t border-white/15 pt-5">
-                  <h4 className="text-[#e0b265] text-[22px] md:text-[24px] leading-tight mb-5">
+                  <p className="text-[#e0b265] text-[22px] md:text-[24px] leading-tight mb-5">
                     Event Inquiry Form Consent
-                  </h4>
+                  </p>
                   <div className="grid grid-cols-1 gap-5">
                     <label className="flex items-start gap-3 cursor-pointer select-none">
                       <input

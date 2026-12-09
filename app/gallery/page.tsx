@@ -111,7 +111,7 @@ export default function Gallery() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, ease: [0.25, 0.46, 0.45, 0.94] }}
           >
-            SIENA RESTAURANT PHOTOS IN ALPHARETTA
+            Siena Restaurant Photos in Alpharetta
           </motion.h1>
           <motion.div
             className="flex items-center gap-3 mt-2"
