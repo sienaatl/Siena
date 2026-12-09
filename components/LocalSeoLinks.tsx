@@ -11,6 +11,7 @@ const links = [
   ["Fine Dining Alpharetta", "/fine-dining-restaurant-alpharetta"],
   ["Seafood Alpharetta", "/seafood-restaurant-alpharetta"],
   ["Holiday Parties Alpharetta", "/holiday-parties-alpharetta"],
+  ["New Year's Eve Alpharetta", "/new-years-eve-alpharetta"],
   ["Cocktail Bar Alpharetta", "/cocktail-bar-alpharetta"],
   ["Late-Night Bar Alpharetta", "/late-night-bar-alpharetta"],
   ["Wine Bar Alpharetta", "/wine-bar-alpharetta"],
