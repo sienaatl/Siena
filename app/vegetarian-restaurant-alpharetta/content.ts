@@ -79,14 +79,14 @@ export const BLOCKS: Block[] = [
     kind: "split",
     bg: "green",
     flip: true,
-    heading: "Brunch Works Too",
-    script: "saturday morning",
-    image: "/assets/Siena_20.03.26-LS-LimoncelloRicottaPancakes-02.webp",
-    alt: "Limoncello ricotta pancakes with berries, a meat-free brunch dish in Alpharetta",
+    heading: "Meat-Free Mezze",
+    script: "start the table here",
+    image: "/assets/menu/moussaka-fredda.webp",
+    alt: "Moussaka fredda with fried eggplant and roasted peppers, a meat-free starter in Alpharetta",
     paras: [
-      "The online brunch menu also lists dishes without meat. Call to confirm current brunch availability. The Truffle and Pecorino Frittata with caramelised onion. The Mediterranean Omelette with tomato, red onion, spinach, olives and feta. Wild Mushroom and Pecorino Toast.",
-      "On the sweeter side there are Limoncello Ricotta Pancakes and the Spiced Date Waffle, and a Roasted Cauliflower and Olive Salad if you want something lighter.",
-      "<a href=\"/brunch-alpharetta\">Explore the brunch menu</a> and confirm current service days and hours with Siena.",
+      "The mezze end of the dinner menu is where meat-free eating is easiest. Hummus della Casa with crispy chickpeas, Baba Ghanoush della Casa made with fire-roasted eggplant, and Moussaka Fredda: fried eggplant and roasted peppers in slow-simmered tomato sauce, served chilled.",
+      "Add the Mediterranean Garden Salad or the Watermelon and Feta Salad, and a plate of Cavolfiore Croccante, and the table has a full meal before anyone looks at the mains.",
+      "Happy hour, Tuesday through Thursday from 4 to 6pm, carries hummus, baba ganoush, whipped feta and crispy cauliflower at smaller prices. <a href=\"/happy-hour-alpharetta\">See happy hour</a>.",
     ],
   },
   {
@@ -140,8 +140,8 @@ export const FAQS: Faq[] = [
     a: "Ask the team directly. The kitchen can talk you through what is possible on the night.",
   },
   {
-    q: "Is brunch vegetarian friendly?",
-    a: "Yes. The Truffle and Pecorino Frittata, Mediterranean Omelette, Wild Mushroom and Pecorino Toast, Roasted Cauliflower and Olive Salad, Limoncello Ricotta Pancakes and the Spiced Date Waffle are all meat-free. <a href=\"/brunch-alpharetta\">More on brunch</a>.",
+    q: "Is happy hour vegetarian friendly?",
+    a: "Yes. Hummus, baba ganoush, whipped feta, crispy cauliflower, Siena fries and the salads on the happy hour menu are meat-free. Happy hour runs Tuesday through Thursday from 4 to 6pm. <a href=\"/happy-hour-alpharetta\">See happy hour</a>.",
   },
   {
     q: "Will I be stuck eating separately from my table?",
@@ -149,7 +149,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Where are you and what are the hours?",
-    a: "124 Devore Rd, Alpharetta, GA 30009. Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Call to confirm current brunch availability.",
+    a: "124 Devore Rd, Alpharetta, GA 30009. Closed Monday. Tuesday to Thursday 4pm to 10pm, Friday and Saturday 4pm to midnight, Sunday 4pm to 10pm. Siena does not currently serve brunch.",
   },
 ];
 
