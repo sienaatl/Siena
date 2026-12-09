@@ -521,9 +521,9 @@ export default function ReservationsFormClient({
                 </div>
 
                 <div className="mt-7 border-t border-white/15 pt-6">
-                  <h4 className="siena-view-127">
+                  <p className="siena-view-127">
                     Reservation Form Consent
-                  </h4>
+                  </p>
                   <div className="grid grid-cols-1 gap-5">
                     <label className="siena-view-128">
                       <input
