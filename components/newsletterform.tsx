@@ -62,12 +62,12 @@ export default function NewsletterForm() {
 
             <div className="siena-view-13">
 
-                <h2
+                <p
                     className="siena-view-14"
                     style={{ fontFamily: "'Palmore-Light', serif" }}
                 >
                     Join our newsletter
-                </h2>
+                </p>
 
                 <p className="siena-view-15">
                     Be the first to know about events, menus, and specials
