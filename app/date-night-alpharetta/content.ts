@@ -23,7 +23,7 @@ export const INTRO = {
   script: "for two",
   paras: [
     "Looking for a date night restaurant in Alpharetta that actually feels like a date? Warm lighting, cocktails worth talking about, sharing plates made for two, and live music on Friday nights.",
-    "Siena Restaurant &amp; Bar sits at 124 Devore Rd, close to Avalon and the Ameris Bank Amphitheatre, an easy drive from Roswell, Johns Creek, Milton and Cumming. First date or tenth anniversary, this is the kind of room where the night slows down and you actually talk to each other.",
+    "Siena Restaurant &amp; Bar sits at 124 Devore Rd, close to <a href=\"/restaurants-near-avalon-alpharetta\">Avalon</a> and the <a href=\"/restaurants-near-ameris-bank-amphitheatre\">Ameris Bank Amphitheatre</a>, an easy drive from Roswell, Johns Creek, Milton and Cumming. First date or tenth anniversary, this is the kind of room where the night slows down and you actually talk to each other.",
   ],
   cta: { label: "BOOK A TABLE", href: "/reservations" },
 };
@@ -151,7 +151,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-A-02.webp",
     alt: "Warm lighting and teal seating for a Saturday date night at Siena in Alpharetta",
     paras: [
-      "Make Saturday your dinner date at Siena, every Saturday from 4 to 11pm. Start with Mediterranean sharing plates, choose pasta or seafood, and enjoy cocktails together at 124 Devore Rd in downtown Alpharetta.",
+      "Make Saturday your dinner date at Siena, every Saturday from 4 to 11pm. Start with Mediterranean sharing plates, choose pasta or <a href=\"/seafood-restaurant-alpharetta\">seafood</a>, and enjoy cocktails together at 124 Devore Rd in downtown Alpharetta.",
       "Coming from Roswell or Johns Creek? Check directions and reserve a table before you set out. <a href=\"/reservations\">Book your Saturday date night</a>.",
     ],
   },
