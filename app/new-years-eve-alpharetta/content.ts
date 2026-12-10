@@ -51,7 +51,7 @@ export const BLOCKS: Block[] = [
     heading: "What to Order",
     script: "the full menu is on",
     intro:
-      "Tapas-style sharing plates make New Year's Eve easy for couples and groups alike. Start with mezze, share a pasta or two, then move to the grill. <a href=\"/menus\">See the full menu</a>.",
+      "<a href=\"/tapas-restaurant-alpharetta\">Tapas-style sharing plates</a> make New Year's Eve easy for couples and groups alike. Start with mezze, share a pasta or two, then move to the grill. <a href=\"/menus\">See the full menu</a>.",
     items: [
       {
         image: "/assets/Siena_20.03.26-D-Feta.webp",
