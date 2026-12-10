@@ -22,7 +22,7 @@ export const INTRO = {
   heading: "Not Your Usual Red Sauce",
   script: "medi-talian",
   paras: [
-    "Looking for an Italian restaurant in Alpharetta that feels a little different? Siena Restaurant &amp; Bar sits at 124 Devore Rd, a few minutes from Avalon and the Ameris Bank Amphitheatre, <a href=\"/downtown-alpharetta-restaurants\">in the heart of downtown Alpharetta's dining scene</a>. It is an Italian kitchen with a Mediterranean heart. The team calls it <em>Medi-talian</em>.",
+    "Looking for an Italian restaurant in Alpharetta that feels a little different? Siena Restaurant &amp; Bar sits at 124 Devore Rd, a few minutes from <a href=\"/restaurants-near-avalon-alpharetta\">Avalon</a> and the <a href=\"/restaurants-near-ameris-bank-amphitheatre\">Ameris Bank Amphitheatre</a>, <a href=\"/downtown-alpharetta-restaurants\">in the heart of downtown Alpharetta's dining scene</a>. It is an Italian kitchen with a Mediterranean heart. The team calls it <em>Medi-talian</em>.",
     "House-made pastas and Italian classics sit happily next to hummus, lamb chops and bright Mediterranean plates. Come hungry, bring people you like, and plan to share a lot of food.",
   ],
   cta: { label: "SEE THE MENU", href: "/menus" },
@@ -98,7 +98,7 @@ export const BLOCKS: Block[] = [
     alt: "The dining room and bar at Siena Restaurant & Bar in Alpharetta, with teal booths and a stocked back bar",
     paras: [
       "Siena is warm and upscale without ever feeling stiff. The lighting is bold and a little moody, the kind that makes everyone at the table look good and every plate look better. Relaxed enough for a Tuesday, dressy enough for a big one.",
-      "The bar pulls its weight: twelve house cocktails, a thirty-bottle wine list and a deep spirits shelf. The Italian Job is a house favourite and a good place to start. There is a happy hour menu Tuesday through Thursday from 4 to 6pm when you want to keep it casual after work.",
+      "The bar pulls its weight: twelve house cocktails, a <a href=\"/wine-bar-alpharetta\">thirty-bottle wine list</a> and a deep spirits shelf. The Italian Job is a house favourite and a good place to start. There is a happy hour menu Tuesday through Thursday from 4 to 6pm when you want to keep it casual after work.",
       "Then there is Friday. Live music plays from 7 to 10pm, with a different act each week, and the whole room shifts up a gear. Music, low lighting, a cocktail in your hand. <a href=\"/live-music-fridays\">If you want a Friday that actually feels like a night out, this is the room for it</a>.",
     ],
   },
