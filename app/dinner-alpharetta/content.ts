@@ -24,7 +24,7 @@ export const INTRO = {
   script: "plan to stay a while",
   paras: [
     "Siena Restaurant &amp; Bar is dinner and bar service, which means the whole room is built around the evening rather than turning tables at lunchtime. Doors open at 4pm and Friday and Saturday run to midnight.",
-    "It is at 124 Devore Rd in downtown Alpharetta, minutes from Avalon. The food is Italian and Mediterranean on one menu, served as sharing plates, so dinner tends to stretch out rather than arrive and finish.",
+    "It is at 124 Devore Rd in downtown Alpharetta, minutes from <a href=\"/restaurants-near-avalon-alpharetta\">Avalon</a>. The food is Italian and Mediterranean on one menu, served as sharing plates, so dinner tends to stretch out rather than arrive and finish.",
   ],
   cta: { label: "BOOK A TABLE", href: "/reservations" },
 };
@@ -85,7 +85,7 @@ export const BLOCKS: Block[] = [
     alt: "The dining room and bar at Siena during evening service in Alpharetta",
     paras: [
       "Two hours is a comfortable dinner here. Three is common, especially on a Friday when the music is on and nobody is in a hurry to leave.",
-      "If you are heading to a show at the Ameris Bank Amphitheatre, book early in the evening and say so when you arrive, and the kitchen will pace it accordingly.",
+      "If you are heading to a show at the <a href=\"/restaurants-near-ameris-bank-amphitheatre\">Ameris Bank Amphitheatre</a>, book early in the evening and say so when you arrive, and the kitchen will pace it accordingly.",
       "If you only want a drink and a couple of small plates, the bar takes walk-ins when there is room, and there is a <a href=\"/happy-hour-alpharetta\">happy hour menu</a> Tuesday through Thursday from 4 to 6pm.",
     ],
   },
