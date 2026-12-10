@@ -85,7 +85,7 @@ export const BLOCKS: Block[] = [
     alt: "The bar at Siena, open until midnight on Friday and Saturday in Alpharetta",
     paras: [
       "Siena’s published closing time is midnight on Friday and Saturday. Call before coming after a concert to confirm kitchen service and seating availability.",
-      "Twelve house cocktails, a thirty-bottle wine list and small plates that suit a late table. Walk-ins are welcome at the bar when there is room. <a href=\"/cocktail-bar-alpharetta\">More on the bar</a>.",
+      "Twelve house cocktails, a <a href=\"/wine-bar-alpharetta\">thirty-bottle wine list</a> and small plates that suit a late table. Walk-ins are welcome at the bar when there is room. <a href=\"/cocktail-bar-alpharetta\">More on the bar</a>.",
       "The published closing time is 10pm Tuesday through Thursday and Sunday. Plan an earlier dinner when your concert ends late.",
     ],
   },
