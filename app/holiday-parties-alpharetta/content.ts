@@ -24,7 +24,7 @@ export const INTRO = {
   script: "we will take it",
   paras: [
     "Somebody always ends up organising the company dinner, and it is usually in November when everywhere good has gone. Siena Restaurant &amp; Bar takes group bookings through the festive season at 124 Devore Rd in downtown Alpharetta, minutes from Avalon.",
-    "The food comes as tapas-style sharing plates, which solves the usual problem of twenty people and twenty different dietary opinions. Send us the date and a rough headcount and we will do the rest.",
+    "The food comes as <a href=\"/tapas-restaurant-alpharetta\">tapas-style sharing plates</a>, which solves the usual problem of twenty people and twenty different dietary opinions. Send us the date and a rough headcount and we will do the rest.",
   ],
   cta: { label: "ENQUIRE NOW", href: "/event-inquiry" },
 };
@@ -120,7 +120,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-LS-SienaMargarita-01.webp",
     alt: "A bartender finishing a cocktail at the bar at Siena in Alpharetta",
     paras: [
-      "Twelve house cocktails, a thirty-bottle wine list and a deep spirits shelf. A few bottles for the table works better with sharing plates than everyone queuing at the bar.",
+      "Twelve house cocktails, a <a href=\"/wine-bar-alpharetta\">thirty-bottle wine list</a> and a deep spirits shelf. A few bottles for the table works better with sharing plates than everyone queuing at the bar.",
       "There is a <a href=\"/happy-hour-alpharetta\">happy hour menu</a> Tuesday through Thursday from 4 to 6pm if the group is arriving from work in stages.",
       "On Friday live music plays from 7 to 10pm. If your date is flexible, booking a Friday gets you music without organising any. <a href=\"/live-music-fridays\">See what Friday looks like</a>.",
     ],
