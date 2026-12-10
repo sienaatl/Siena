@@ -23,7 +23,7 @@ export const INTRO = {
   script: "what sets alpharetta restaurants apart",
   paras: [
     "When locals ask where to eat in Alpharetta, they usually want more than a single standout entree. They want a chef-driven menu, a warm dining room, craft cocktails, and attentive service that makes an ordinary evening feel like a night out.",
-    "Siena Restaurant &amp; Bar sits at 124 Devore Rd in <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta</a>, minutes from Avalon and the Ameris Bank Amphitheatre, and an easy drive from Roswell, Johns Creek, Milton, and Cumming. Open Tuesday through Sunday with <a href=\"/late-night-bar-alpharetta\">late-night bar hours until midnight</a> on Friday and Saturday, Siena is built for coming back to.",
+    "Siena Restaurant &amp; Bar sits at 124 Devore Rd in <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta</a>, minutes from <a href=\"/restaurants-near-avalon-alpharetta\">Avalon</a> and the <a href=\"/restaurants-near-ameris-bank-amphitheatre\">Ameris Bank Amphitheatre</a>, and an easy drive from Roswell, Johns Creek, Milton, and Cumming. Open Tuesday through Sunday with <a href=\"/late-night-bar-alpharetta\">late-night bar hours until midnight</a> on Friday and Saturday, Siena is built for coming back to.",
   ],
   cta: { label: "SEE THE MENU", href: "/menus" },
 };
@@ -38,7 +38,7 @@ export const BLOCKS: Block[] = [
     alt: "The dining room at Siena Restaurant & Bar in Alpharetta, with tables set along the windows",
     paras: [
       "Alpharetta has plenty of good places to eat, so what pushes one to the top? The food has to be fresh and made with care. The room has to feel warm without feeling stiff. The drinks need to be worth ordering. The service has to make you feel looked after. And there has to be a reason to come back that goes past one good dish.",
-      "Siena serves chef-driven Mediterranean and <a href=\"/italian-restaurant-alpharetta\">Italian</a> mash-up the team calls Medi-talian. Tapas-style sharing plates, house-made pasta, proper cocktails and live music on Friday nights.",
+      "Siena serves chef-driven Mediterranean and <a href=\"/italian-restaurant-alpharetta\">Italian</a> mash-up the team calls Medi-talian. <a href=\"/tapas-restaurant-alpharetta\">Tapas-style sharing plates</a>, house-made pasta, proper cocktails and live music on Friday nights.",
       "It is upscale but comfortable. You can arrive in a nice shirt or your best dress and feel right either way. That balance is hard to pull off, and Siena makes it look easy.",
     ],
   },
