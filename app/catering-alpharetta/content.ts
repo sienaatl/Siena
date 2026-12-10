@@ -94,7 +94,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-A-02.webp",
     alt: "Warm dining room at Siena Restaurant & Bar in Alpharetta, Georgia",
     paras: [
-      "Mediterranean and Italian cooking makes it simple to feed a mixed crowd without making anyone feel like an afterthought. House-made Hummus della Casa, Baba Ghanoush, Moussaka Fredda, Cavolfiore Croccante, and fresh salads cover vegetarian, vegan, and gluten-free friendly guests naturally.",
+      "Mediterranean and Italian cooking makes it simple to feed a mixed crowd without making anyone feel like an afterthought. House-made Hummus della Casa, Baba Ghanoush, Moussaka Fredda, Cavolfiore Croccante, and fresh salads cover <a href=\"/vegetarian-restaurant-alpharetta\">vegetarian</a>, vegan, and gluten-free friendly guests naturally.",
       "Pair those starters with hearty mains—Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, Lamb Chops, or handmade pastas—and finish with Pistachio Baklava Cheesecake or Tiramisu della Casa.",
       "Prefer to host your group at the restaurant instead? See our <a href=\"/private-dining-alpharetta\">private dining and group events page</a>.",
     ],
