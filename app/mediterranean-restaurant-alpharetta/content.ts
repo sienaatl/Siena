@@ -21,7 +21,7 @@ export const INTRO = {
   heading: "Mediterranean Dinner, Made for Sharing",
   script: "medi-talian",
   paras: [
-    "Siena Restaurant &amp; Bar serves Mediterranean and Italian dinner at 124 Devore Rd in Alpharetta. Start with hummus or whipped feta, share lamb chops or seafood, and add handmade pasta and signature cocktails to the table.",
+    "Siena Restaurant &amp; Bar serves Mediterranean and Italian dinner at 124 Devore Rd in Alpharetta. Start with hummus or whipped feta, share lamb chops or <a href=\"/seafood-restaurant-alpharetta\">seafood</a>, and add handmade pasta and signature cocktails to the table.",
     "Explore our <a href=\"/menus\">dinner and drinks menu</a>, plan a <a href=\"/date-night-alpharetta\">date night</a> or book dinner with friends. Friday live music runs 7–10 PM; happy hour is Tuesday–Thursday, 4–6 PM. Free parking and walk-ins welcome.",
     "See the <a href=\"/gallery\">dining room and food photos</a> before you visit. Our gallery shows the room, dishes and cocktails; check the current menu for what is available on your date.",
   ],
@@ -195,7 +195,7 @@ export const CLOSING = {
   heading: "Come and See Us",
   script: "the table is set",
   paras: [
-    "Ready for a Mediterranean restaurant in Alpharetta where the plates go in the middle and the night runs long? Siena is a few minutes from Avalon.",
+    "Ready for a Mediterranean restaurant in Alpharetta where the plates go in the middle and the night runs long? Siena is a few minutes from <a href=\"/restaurants-near-avalon-alpharetta\">Avalon</a>.",
     "<a href=\"/reservations\">Book your table</a> and come share a spread of mezze, skewers and something from the bar.",
   ],
 };
