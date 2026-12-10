@@ -84,7 +84,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-LS-TiramisuEspressoMartini.webp",
     alt: "A cocktail being poured into a coupe at the bar at a fine dining restaurant in Alpharetta",
     paras: [
-      "A thirty-bottle wine list running from Provence rosé and Burgundy chardonnay to California cabernet, with Moët &amp; Chandon Brut Imperial by the glass or the bottle for the nights that call for it.",
+      "A <a href=\"/wine-bar-alpharetta\">thirty-bottle wine list</a> running from Provence rosé and Burgundy chardonnay to California cabernet, with Moët &amp; Chandon Brut Imperial by the glass or the bottle for the nights that call for it.",
       "The spirits shelf runs deep too: Macallan 12, Woodford Reserve, a proper mezcal selection and twelve house cocktails. Ask the team what suits what you have ordered rather than guessing from the list.",
       "There is a <a href=\"/happy-hour-alpharetta\">happy hour menu</a> Tuesday through Thursday from 4 to 6pm if you want to start at the bar.",
     ],
@@ -134,9 +134,9 @@ export const BLOCKS: Block[] = [
     image: "/assets/events/1779117506791_jvttbu.webp",
     alt: "Guests raising glasses at a celebration at an upscale restaurant in Alpharetta",
     paras: [
-      "Anniversaries, milestone birthdays, a promotion worth marking. Mention it when you book and the team will handle the timing rather than improvise on the night.",
+      "Anniversaries, <a href=\"/birthday-dinner-alpharetta\">milestone birthdays</a>, a promotion worth marking. Mention it when you book and the team will handle the timing rather than improvise on the night.",
       "For something larger there is <a href=\"/private-dining-alpharetta\">private dining</a>, and for two there is <a href=\"/date-night-alpharetta\">date night</a>. Both use the same room and the same kitchen.",
-      "Siena sits minutes from Avalon and the Ameris Bank Amphitheatre, which makes it a natural stop either side of a show.",
+      "Siena sits minutes from Avalon and the <a href=\"/restaurants-near-ameris-bank-amphitheatre\">Ameris Bank Amphitheatre</a>, which makes it a natural stop either side of a show.",
     ],
   },
 ];
