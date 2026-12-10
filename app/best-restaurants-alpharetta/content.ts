@@ -7,7 +7,7 @@ import type { Block, Faq, Reviews } from "@/components/LandingPage";
  * the same file rather than being written into the copy.
  */
 
-export const H1 = "Alpharetta Restaurants: Best Dining at Siena";
+export const H1 = "Where to Eat in Alpharetta: Best Dining at Siena";
 export const H1_SCRIPT = "worth booking twice";
 
 export const MARQUEE = [
@@ -22,7 +22,7 @@ export const INTRO = {
   heading: "More Than a Good Plate",
   script: "what sets alpharetta restaurants apart",
   paras: [
-    "When locals compare Alpharetta restaurants for dinner, they usually want more than a single standout entree. They want a chef-driven menu, a warm dining room, craft cocktails, and attentive service that makes an ordinary evening feel like a night out.",
+    "When locals ask where to eat in Alpharetta, they usually want more than a single standout entree. They want a chef-driven menu, a warm dining room, craft cocktails, and attentive service that makes an ordinary evening feel like a night out.",
     "Siena Restaurant &amp; Bar sits at 124 Devore Rd in <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta</a>, minutes from Avalon and the Ameris Bank Amphitheatre, and an easy drive from Roswell, Johns Creek, Milton, and Cumming. Open Tuesday through Sunday with <a href=\"/late-night-bar-alpharetta\">late-night bar hours until midnight</a> on Friday and Saturday, Siena is built for coming back to.",
   ],
   cta: { label: "SEE THE MENU", href: "/menus" },
@@ -156,6 +156,10 @@ export const BLOCKS: Block[] = [
 ];
 
 export const FAQS: Faq[] = [
+  {
+    q: "Where should I eat in Alpharetta?",
+    a: "For dinner, Siena Restaurant & Bar at 124 Devore Rd is a local favourite: Mediterranean and Italian sharing plates, house-made pasta, craft cocktails, and live music on Fridays, minutes from Avalon and downtown Alpharetta. Open for dinner Tuesday through Sunday from 4pm, with free parking. <a href=\"/reservations\">Reserve a table</a>.",
+  },
   {
     q: "What makes Siena one of the best restaurants in Alpharetta?",
     a: "Fresh Medi-talian food, house-made pasta, proper cocktails, a warm room, live music on Fridays and friendly service. The sharing-plate menu makes it fun for groups and easy for dates. Add a women-led team that cares about the details and you get a place people book again.",
