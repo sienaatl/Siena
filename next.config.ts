@@ -3,6 +3,41 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
+      // blog.sienaatl.com was the GrandRanker blog (cancelled Dec 2026). The subdomain
+      // now points at this project, so send its old posts to the matching landing
+      // page on sienaatl.com. These must stay first: rules below have no host check.
+      // Post list taken from Search Console (all blog.sienaatl.com pages, 16 months).
+      { source: "/7-sophisticated-happy-hour-spots-in-downtown-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/happy-hour-alpharetta", permanent: true },
+      { source: "/best-mediterranean-food-in-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/mediterranean-restaurant-alpharetta", permanent: true },
+      { source: "/pairing-artisanal-cocktails-with-italian-food", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/cocktail-bar-alpharetta", permanent: true },
+      { source: "/best-italian-restaurants-near-ameris-bank-amphitheatre", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/restaurants-near-ameris-bank-amphitheatre", permanent: true },
+      { source: "/private-dining-rooms-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/private-dining-alpharetta", permanent: true },
+      { source: "/best-places-for-client-dinners-in-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/private-dining-alpharetta", permanent: true },
+      { source: "/italian-restaurant-wine-pairing-guide-2026", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/wine-bar-alpharetta", permanent: true },
+      { source: "/what-makes-chef-driven-restaurants-different", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/fine-dining-restaurant-alpharetta", permanent: true },
+      { source: "/best-romantic-date-night-restaurants-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/date-night-alpharetta", permanent: true },
+      { source: "/farm-to-table-restaurant-dining-benefits", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/fine-dining-restaurant-alpharetta", permanent: true },
+      { source: "/why-seasonal-menus-matter-fine-dining", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/fine-dining-restaurant-alpharetta", permanent: true },
+      { source: "/is-fine-dining-worth-the-price-increase", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/fine-dining-restaurant-alpharetta", permanent: true },
+      { source: "/where-to-find-fresh-pasta-in-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/italian-restaurant-alpharetta", permanent: true },
+      { source: "/quiet-restaurants-how-do-you-find-a-quiet-restaurant-for-conversation", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/date-night-alpharetta", permanent: true },
+      { source: "/new-restaurants-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/new-restaurants-alpharetta", permanent: true },
+      { source: "/modern-mediterranean-cuisine-trends-2026", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/mediterranean-restaurant-alpharetta", permanent: true },
+      { source: "/alternatives-to-chain-restaurants-in-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/best-restaurants-alpharetta", permanent: true },
+      { source: "/best-mediterranean-fusion-food-north-atlanta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/mediterranean-restaurant-alpharetta", permanent: true },
+      { source: "/private-event-venues-60-guests-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/private-dining-alpharetta", permanent: true },
+      { source: "/7-signs-authentic-mediterranean-dining-experience", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/mediterranean-restaurant-alpharetta", permanent: true },
+      { source: "/7-signs-fine-dining-restaurant-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/fine-dining-restaurant-alpharetta", permanent: true },
+      { source: "/how-to-choose-a-venue-for-corporate-dinners", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/private-dining-alpharetta", permanent: true },
+      { source: "/what-defines-high-quality-restaurant-service", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/fine-dining-restaurant-alpharetta", permanent: true },
+      { source: "/best-weekend-brunch-spots-north-atlanta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/dinner-alpharetta", permanent: true },
+      { source: "/mozaika-alternative-for-group-dining", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/best-restaurants-alpharetta", permanent: true },
+      { source: "/del-bar-alternative-for-mediterranean-food", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/mediterranean-restaurant-alpharetta", permanent: true },
+      { source: "/how-to-choose-colletta-vs-delbar-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/best-restaurants-alpharetta", permanent: true },
+      { source: "/colletta-vs-hart-alpharetta", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/best-restaurants-alpharetta", permanent: true },
+      { source: "/", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/", permanent: true },
+      { source: "/:path*", has: [{ type: "host" as const, value: "blog.sienaatl.com" }], destination: "https://sienaatl.com/blogs", permanent: true },
+
       {
         source: "/kitchen-menu",
         destination: "/kitchen-menu/index.html",
