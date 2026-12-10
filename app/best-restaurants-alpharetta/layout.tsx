@@ -3,12 +3,12 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { FAQS } from "./content";
 
 export const metadata: Metadata = {
-  title: "Alpharetta Restaurants: Best Dining in Alpharetta GA",
+  title: "Where to Eat in Alpharetta, GA: Best Restaurants",
   description:
-    "Comparing Alpharetta restaurants for dinner? Siena Restaurant & Bar serves Mediterranean and Italian sharing plates, house-made pasta, craft cocktails, and Friday live music on Devore Rd. Reserve your table.",
+    "Wondering where to eat in Alpharetta? Siena Restaurant & Bar serves Mediterranean and Italian sharing plates, house-made pasta, craft cocktails, and Friday live music on Devore Rd. Reserve your table.",
   alternates: { canonical: "/best-restaurants-alpharetta" },
   openGraph: {
-    title: "Alpharetta Restaurants: Best Dining in Alpharetta GA | Siena",
+    title: "Where to Eat in Alpharetta, GA: Best Restaurants | Siena",
     description:
       "One of the best Alpharetta restaurants for Mediterranean and Italian sharing plates, house-made pasta, craft cocktails, and Friday live music minutes from Avalon.",
     url: "https://sienaatl.com/best-restaurants-alpharetta",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alpharetta Restaurants: Best Dining in Alpharetta GA | Siena",
+    title: "Where to Eat in Alpharetta, GA: Best Restaurants | Siena",
     description: "One of the best Alpharetta restaurants for Mediterranean and Italian sharing plates, house-made pasta, craft cocktails, and Friday live music minutes from Avalon.",
   },
 };
