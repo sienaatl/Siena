@@ -64,7 +64,7 @@ export const BLOCKS: Block[] = [
     heading: "What You Are Coming For",
     script: "medi-talian",
     intro:
-      "Italian and Mediterranean on one menu, all tapas-style, so a group orders a spread instead of arguing about cuisine. That is the bit Avalon does not really do. <a href=\"/menus\">See the full menu</a>.",
+      "Italian and Mediterranean on one menu, all <a href=\"/tapas-restaurant-alpharetta\">tapas-style</a>, so a group orders a spread instead of arguing about cuisine. That is the bit Avalon does not really do. <a href=\"/menus\">See the full menu</a>.",
     items: [
       {
         image: "/assets/Siena_20.03.26-D-Feta.webp",
