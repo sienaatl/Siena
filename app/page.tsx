@@ -62,6 +62,34 @@ const HOME_FAQS = [
     q: "When is live music, and do you host private dining or group events?",
     a: "Live Music Fridays take place every Friday from 7:00 PM to 10:00 PM. We also host birthdays, anniversaries, corporate dinners, and private celebrations—submit an inquiry at sienaatl.com/event-inquiry.",
   },
+  {
+    q: "Is Siena's food halal?",
+    a: "Yes, our beef and lamb are halal. If you have questions about a specific dish, just ask your server.",
+  },
+  {
+    q: "Do you serve lunch or brunch?",
+    a: "No. Siena is open for dinner only, starting at 4:00 PM Tuesday through Sunday. We are closed on Mondays.",
+  },
+  {
+    q: "Is there Happy Hour on Sundays?",
+    a: "No. Happy Hour runs Tuesday through Thursday, 4:00 PM to 6:00 PM, with drink and small-plate specials.",
+  },
+  {
+    q: "Is gratuity added for large parties?",
+    a: "A 20% gratuity is automatically added for parties of more than 5 guests or any bill over $250.",
+  },
+  {
+    q: "Is there a dress code?",
+    a: "No, there's no dress code. Come as you are.",
+  },
+  {
+    q: "Do you have hookah?",
+    a: "No, Siena does not offer hookah.",
+  },
+  {
+    q: "Are you open on Thanksgiving and Christmas?",
+    a: "No. Siena is closed on Thanksgiving Day and Christmas Day.",
+  },
 ];
 
 const homeFaqJsonLd = {
