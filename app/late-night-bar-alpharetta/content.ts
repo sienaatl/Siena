@@ -24,7 +24,7 @@ export const INTRO = {
   heading: "Alpharetta After Ten",
   script: "no rush to leave",
   paras: [
-    "Most kitchens and lounges in North Fulton start stacking chairs by 9:30 PM. Siena Restaurant &amp; Bar stays open until midnight every Friday and Saturday at 124 Devore Rd—minutes from Avalon and the Ameris Bank Amphitheatre.",
+    "Most kitchens and lounges in North Fulton start stacking chairs by 9:30 PM. Siena Restaurant &amp; Bar stays open until midnight every Friday and Saturday at 124 Devore Rd—minutes from <a href=\"/restaurants-near-avalon-alpharetta\">Avalon</a> and the Ameris Bank Amphitheatre.",
     "Whether you are looking for a nightcap after a show, a second round after dinner, or an upscale spot where you can actually hear your table, pull up a seat at the bar. Walk-ins are welcome as space allows.",
   ],
   cta: { label: "VIEW LIBATIONS", href: "/menus?tab=libations" },
