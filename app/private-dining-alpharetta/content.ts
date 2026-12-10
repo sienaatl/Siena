@@ -22,8 +22,8 @@ export const INTRO = {
   heading: "Special Without the Fuss",
   script: "we handle the rest",
   paras: [
-    "Planning a night out for a group and want somewhere that feels like an occasion without the hassle? We host birthdays, anniversaries, corporate dinners, showers and big group nights in a warm room near Avalon and the Ameris Bank Amphitheatre.",
-    "Our food comes as tapas-style sharing plates, so groups eat together and pass everything around. Add cocktails, live music and a team that makes booking easy, and you have somewhere people remember long after the last toast.",
+    "Planning a night out for a group and want somewhere that feels like an occasion without the hassle? We host <a href=\"/birthday-dinner-alpharetta\">birthdays</a>, anniversaries, corporate dinners, showers and big group nights in a warm room near Avalon and the Ameris Bank Amphitheatre.",
+    "Our food comes as <a href=\"/tapas-restaurant-alpharetta\">tapas-style sharing plates</a>, so groups eat together and pass everything around. Add cocktails, live music and a team that makes booking easy, and you have somewhere people remember long after the last toast.",
   ],
   cta: { label: "ENQUIRE NOW", href: "/event-inquiry" },
 };
@@ -119,7 +119,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-LS-SienaMargarita-01.webp",
     alt: "A bartender finishing a cocktail at the bar at Siena Restaurant & Bar in Alpharetta",
     paras: [
-      "The bar is a real part of the night. Twelve house cocktails, a thirty-bottle wine list and a deep spirits shelf. The Italian Job and the espresso martini are the usual openers.",
+      "The bar is a real part of the night. Twelve house cocktails, a <a href=\"/wine-bar-alpharetta\">thirty-bottle wine list</a> and a deep spirits shelf. The Italian Job and the espresso martini are the usual openers.",
       "There is a happy hour menu Tuesday through Thursday from 4 to 6pm if your group wants to start early and keep it casual, which works well for after-work bookings.",
       "On Friday live music plays from 7 to 10pm, and the whole room lifts. If your date is flexible, a Friday booking gives you music without arranging anything yourself. <a href=\"/live-music-fridays\">See what Friday looks like</a>.",
     ],
