@@ -23,7 +23,7 @@ export const INTRO = {
   script: "still finding its regulars",
   paras: [
     "Alpharetta gets new restaurants often, and most of them are a version of something already here. Siena Restaurant &amp; Bar opened in December 2025 at 124 Devore Rd, a few minutes from Avalon, and it is not.",
-    "The kitchen puts Italian and Mediterranean cooking on one menu and calls it Medi-talian. House-made pasta next to hummus. Lamb chops next to rigatoni. All of it tapas-style, so a table orders a spread and passes it around.",
+    "The kitchen puts Italian and Mediterranean cooking on one menu and calls it Medi-talian. House-made pasta next to hummus. Lamb chops next to rigatoni. All of it <a href=\"/tapas-restaurant-alpharetta\">tapas-style</a>, so a table orders a spread and passes it around.",
   ],
   cta: { label: "SEE THE MENU", href: "/menus" },
 };
@@ -117,7 +117,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-A-05.webp",
     alt: "The entrance and host stand at Siena Restaurant & Bar on Devore Rd in Alpharetta",
     paras: [
-      "124 Devore Rd places Siena right alongside the top <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta restaurants</a>, minutes from Avalon and the Ameris Bank Amphitheatre. It works as a stop before a show or after an afternoon out.",
+      "124 Devore Rd places Siena right alongside the top <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta restaurants</a>, minutes from Avalon and the <a href=\"/restaurants-near-ameris-bank-amphitheatre\">Ameris Bank Amphitheatre</a>. It works as a stop before a show or after an afternoon out.",
       "It is a short drive from Roswell, Johns Creek, Milton and Cumming, which is part of why people comparing <a href=\"/best-restaurants-alpharetta\">Alpharetta restaurants</a> across North Atlanta already have Siena on their list.",
       "Parking is straightforward and the entrance is step-free.",
     ],
