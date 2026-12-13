@@ -152,7 +152,11 @@ function MenuDeepLink({
 
 /* ─── MenuContent ────────────────────────────────────────── */
 function MenuContent() {
-  const [tabs] = useState<TabData[]>(siteData.menuTabs as TabData[]);
+  // Brunch is not served yet. Set SHOW_BRUNCH to true to show the Weekend Brunch menu again.
+  const SHOW_BRUNCH = false;
+  const [tabs] = useState<TabData[]>(
+    (siteData.menuTabs as TabData[]).filter((tab) => SHOW_BRUNCH || tab.id !== "weekend-brunch")
+  );
   const [activeTab, setActiveTab] = useState<string>(tabs[0]?.id ?? "");
   const [headerHeight, setHeaderHeight] = useState(80);
   const loading = false;
