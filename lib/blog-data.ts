@@ -1183,9 +1183,9 @@ export const blogs: Blog[] = [
     No. Brunch is not currently available at Siena. Join us for Mediterranean and Italian dinner from 4 PM Tuesday through Sunday.
     </p>
 
-    <h2 class="text-white font-semi-bold text-xl mt-3">4. Does the restaurant have happy hour on a daily basis?</h2>
+    <h2 class="text-white font-semi-bold text-xl mt-3">4. Does the restaurant have happy hour every day?</h2>
     <p class="mt-2">
-    Of course, during specific times of the day, guests enjoy drink selections at a discount during happy hour. Friends enjoy taking time to relax in a comfortable setting. All visits are comfortable and enjoyable.
+    No. Happy hour runs Tuesday through Thursday from 4 to 6pm, with discounted drinks and smaller plates. Siena is closed on Mondays.
     </p>
 
     <h2 class="text-white font-semi-bold text-xl mt-3">5. Why do guests go to Siena to dine?</h2>
