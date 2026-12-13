@@ -1123,7 +1123,7 @@ export default function Home() {
               Mediterranean Food in Alpharetta: Mezze, Pasta &amp; Halal Beef and Lamb
             </h2>
             <p>
-              Set on Devore Road just minutes from Downtown Alpharetta, Avalon, and the Ameris Bank Amphitheatre, Siena Restaurant &amp; Bar brings the warmth of coastal Mediterranean hospitality together with handmade Italian classics. Led by Executive Chef Baba Estavillo and our women-led hospitality team, our kitchen cooks from scratch every evening—building menus around shareable mezze spreads, hand-cut pasta, fresh seafood, and wood-grilled meats designed for unhurried conversation around the table.
+              Set on Devore Road just minutes from Downtown Alpharetta, Avalon, and the Ameris Bank Amphitheatre, Siena Restaurant &amp; Bar brings the warmth of coastal Mediterranean hospitality together with handmade Italian classics. Led by our women-led hospitality team, our kitchen cooks from scratch every evening—building menus around shareable mezze spreads, hand-cut pasta, fresh seafood, and wood-grilled meats designed for unhurried conversation around the table.
             </p>
             <p>
               Guests often begin with Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, or Calamari Fritti Siena before moving into house favorites such as Rigatoni alla Vodka, Bucatini al Pepe Nero, Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops. Pair dinner with one of twelve signature house cocktails, a curated thirty-bottle wine list, or zero-proof botanical drinks, and finish with Pistachio Baklava Cheesecake or Tiramisu della Casa.

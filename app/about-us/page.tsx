@@ -373,7 +373,7 @@ export default function AboutUs() {
         <div className="mx-auto max-w-4xl text-white/80 leading-7 space-y-4">
           <h2 className="text-2xl md:text-3xl text-[#e0b265]">Our Kitchen, Hospitality &amp; Alpharetta Roots</h2>
           <p>
-            Siena Restaurant &amp; Bar was created to bring the unhurried rhythm of Mediterranean and Italian dining to North Fulton. Located at 124 Devore Rd in Alpharetta, GA 30009, our women-led hospitality team and Executive Chef Baba Estavillo built Siena around a simple conviction: great restaurants feel both refined and deeply welcoming, where every plate is cooked from scratch and every guest is greeted like a regular.
+            Siena Restaurant &amp; Bar was created to bring the unhurried rhythm of Mediterranean and Italian dining to North Fulton. Located at 124 Devore Rd in Alpharetta, GA 30009, our women-led hospitality team built Siena around a simple conviction: great restaurants feel both refined and deeply welcoming, where every plate is cooked from scratch and every guest is greeted like a regular.
           </p>
           <p>
             Our kitchen bridges coastal Mediterranean brightness with comforting Italian technique. Meals naturally start with shareable spreads and tapas—Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, and Calamari Fritti Siena—before moving into handmade pastas like Rigatoni alla Vodka and Bucatini al Pepe Nero, alongside wood-grilled Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops. Our menu welcomes vegetarian, vegan, and gluten-free friendly diners, and finishes with house-made desserts like Pistachio Baklava Cheesecake and Tiramisu della Casa.
@@ -386,7 +386,7 @@ export default function AboutUs() {
             <strong>What kind of cuisine does Siena serve?</strong> Siena pairs coastal Mediterranean flavors—fresh herbs, roasted eggplant, whipped feta, grilled meats, and whole Mediterranean seafood—with handmade Italian pastas and classic sauces, all prepared from scratch for sharing or multi-course dining.
           </p>
           <p>
-            <strong>Who leads Siena&apos;s kitchen and hospitality team?</strong> Siena is proudly women-led in the heart of Alpharetta, with Executive Chef Baba Estavillo guiding our scratch culinary program and co-owner Aida Lemma overseeing guest hospitality, private dining, and custom event menus.
+            <strong>Who leads Siena&apos;s kitchen and hospitality team?</strong> Siena is proudly women-led in the heart of Alpharetta, with a scratch Mediterranean and Italian kitchen and co-owner Aida Lemma overseeing guest hospitality, private dining, and custom event menus.
           </p>
           <p>
             <strong>Is Siena good for date nights, families, and groups?</strong> Yes. Couples love our candlelit tables, cocktail bar, and Friday live music; families appreciate our welcoming staff, shareable plates, and Bambini kids menu; and groups of eight or more can coordinate custom sharing menus for birthdays, anniversaries, showers, and corporate dinners.

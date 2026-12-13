@@ -37,7 +37,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-A-06.webp",
     alt: "The dining room and bar at Siena Restaurant & Bar, a new restaurant in Alpharetta, Georgia",
     paras: [
-      "Siena is a women-led restaurant. Co-owner and manager Aida Lemma runs the floor and executive chef Baba Estavillo runs the kitchen. That is not a detail on a wall somewhere, it shows up in how the room feels and how the food arrives.",
+      "Siena is a women-led restaurant. Co-owner and manager Aida Lemma runs the floor. That is not a detail on a wall somewhere, it shows up in how the room feels and how the food arrives.",
       "The space is warm and a little dramatic. Bold lighting, room to talk, upscale without anyone being stiff about it. Nice jeans or your best outfit, both work.",
       "It opened in December 2025, and the kitchen is the reason to go rather than the novelty. <a href=\"/about-us\">More about how it started</a>.",
     ],

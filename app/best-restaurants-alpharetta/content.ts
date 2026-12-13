@@ -49,7 +49,7 @@ export const BLOCKS: Block[] = [
     heading: "The Food",
     script: "built for sharing",
     intro:
-      "You order a few plates, pass them round, and everyone gets a little of everything. It takes the pressure off picking one thing. Executive chef Baba Estavillo runs the kitchen, and her cooking is the reason to come. <a href=\"/menus\">See the full menu</a>.",
+      "You order a few plates, pass them round, and everyone gets a little of everything. It takes the pressure off picking one thing. The Mediterranean and Italian cooking is the reason to come. <a href=\"/menus\">See the full menu</a>.",
     items: [
       {
         image: "/assets/Siena_20.03.26-PS-Feta-01.webp",
@@ -149,7 +149,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-A-05.webp",
     alt: "The host stand at the entrance to Siena Restaurant & Bar, a women-led restaurant in Alpharetta",
     paras: [
-      "One more thing sets Siena apart. It is a women-led team. Co-owner and manager Aida Lemma runs the floor, and executive chef Baba Estavillo runs the kitchen.",
+      "One more thing sets Siena apart. It is a women-led team. Co-owner and manager Aida Lemma runs the floor.",
       "You can feel that leadership in the details, from the welcome at the door to the food coming out of the kitchen. It shows up on the plate and in the service. <a href=\"/about-us\">More about how Siena started</a>.",
     ],
   },

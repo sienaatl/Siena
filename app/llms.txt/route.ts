@@ -44,7 +44,6 @@ ${hours}
 ## Dining, Parking & Accessibility
 
 - Opened December 2025
-- Executive chef: Baba Estavillo
 - Cuisine: Mediterranean and Italian ("Medi-talian")
 - Service: Dinner and bar service (no current lunch or weekend brunch service)
 - Price range: $$$ (antipasti $11–$17, handmade pastas $25, entrées $28–$42)

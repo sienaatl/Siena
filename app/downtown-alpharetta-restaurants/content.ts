@@ -117,7 +117,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/events/1779117470689_4tnk9t.webp",
     alt: "Two members of the Siena team in chef coats at the restaurant in downtown Alpharetta",
     paras: [
-      "Siena opened in December 2025 and is women-led. Co-owner and manager Aida Lemma runs the floor, executive chef Baba Estavillo runs the kitchen.",
+      "Siena opened in December 2025 and is women-led. Co-owner and manager Aida Lemma runs the floor.",
       "You notice it in the details, from the welcome at the door to how plates arrive. <a href=\"/about-us\">More about how Siena started</a>, or see why it is one of the <a href=\"/new-restaurants-alpharetta\">newer rooms downtown</a>.",
     ],
   },

@@ -39,7 +39,7 @@ export const BLOCKS: Block[] = [
     paras: [
       "Some restaurants feel too formal for a celebration. Others are too loud to hear your own table. We sit in the middle. The room is warm and a little dramatic, with bold lighting that makes any group feel like the main event.",
       "We opened in December 2025 with a simple idea: bring Mediterranean and Italian food together, serve it in a way that gets people talking, and treat every table like it matters.",
-      "We are a women-led team. Co-owner and manager Aida Lemma runs the floor and executive chef Baba Estavillo runs the kitchen, so when you book with us you are working with people who care about the details. <a href=\"/about-us\">More about us</a>.",
+      "We are a women-led team. Co-owner and manager Aida Lemma runs the floor, so when you book with us you are working with people who care about the details. <a href=\"/about-us\">More about us</a>.",
     ],
   },
   {

@@ -25,7 +25,7 @@ export const INTRO = {
   script: "medi-talian catering",
   paras: [
     "Looking for Mediterranean or Italian catering in Alpharetta? Siena Restaurant &amp; Bar brings the same scratch-made spreads, handmade pasta, wood-fired meats, and desserts served in our Devore Road dining room to your office, home, or venue.",
-    "Because our kitchen cooks in a generous sharing-plate style under Executive Chef Baba Estavillo, the menu translates naturally to events—easy to serve, crowd-pleasing across dietary preferences, and built to look as good on a buffet or dining table as it tastes.",
+    "Because our kitchen cooks in a generous sharing-plate style, the menu translates naturally to events—easy to serve, crowd-pleasing across dietary preferences, and built to look as good on a buffet or dining table as it tastes.",
   ],
   cta: { label: "REQUEST A CATERING QUOTE", href: "/event-inquiry" },
 };

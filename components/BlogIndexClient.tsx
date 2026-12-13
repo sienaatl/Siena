@@ -128,7 +128,7 @@ export default function BlogIndexClient() {
           <section className="mx-auto mt-14 max-w-4xl border-t border-white/15 pt-10 text-white/80 leading-7 space-y-4">
             <h2 className="text-2xl text-[#e0b265]">What You Will Find in the Siena Dining Journal</h2>
             <p>
-              Our Alpharetta dining blog shares behind-the-scenes stories from Executive Chef Baba Estavillo&apos;s kitchen, seasonal menu spotlights, wine and cocktail pairing tips, and practical local guides for nights out across North Fulton. Whether you are comparing Mediterranean tapas spots near Avalon, planning an anniversary dinner near Downtown Alpharetta, or looking for a late-night cocktail bar after a show at Ameris Bank Amphitheatre, these articles highlight what makes Siena a neighborhood favorite on Devore Road.
+              Our Alpharetta dining blog shares behind-the-scenes stories from our kitchen, seasonal menu spotlights, wine and cocktail pairing tips, and practical local guides for nights out across North Fulton. Whether you are comparing Mediterranean tapas spots near Avalon, planning an anniversary dinner near Downtown Alpharetta, or looking for a late-night cocktail bar after a show at Ameris Bank Amphitheatre, these articles highlight what makes Siena a neighborhood favorite on Devore Road.
             </p>
             <p>
               Highlights include our guide to Mediterranean and Italian flavors in Alpharetta, creative ways to enjoy Tuesday–Thursday Happy Hour from 4:00 PM to 6:00 PM, how our shareable mezze and handmade pasta menu works for group dinners, and tips for booking Friday nights when live music plays from 7:00 PM to 10:00 PM. We also cover private dining, milestone celebrations, and off-site <Link className="text-[#e0b265] underline" href="/catering-alpharetta">Mediterranean and Italian catering in Alpharetta</Link>.
@@ -138,7 +138,7 @@ export default function BlogIndexClient() {
             </p>
             <h3 className="text-xl text-[#e0b265] pt-3">Popular Alpharetta Dining Topics We Cover</h3>
             <p>
-              <strong>Mediterranean &amp; Italian Culinary Craft:</strong> Explore how Executive Chef Baba Estavillo pairs handmade pastas such as Rigatoni alla Vodka and Bucatini al Pepe Nero with coastal Mediterranean mezze—Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, and Calamari Fritti Siena—plus grilled specialties including Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops.
+              <strong>Mediterranean &amp; Italian Culinary Craft:</strong> Explore how our kitchen pairs handmade pastas such as Rigatoni alla Vodka and Bucatini al Pepe Nero with coastal Mediterranean mezze—Lavender Whipped Feta, Hummus della Casa, Baba Ghanoush, Cavolfiore Croccante, and Calamari Fritti Siena—plus grilled specialties including Chicken Tawook, Salmon Limone, Mediterranean Branzino, Braised Lamb Shank, and Lamb Chops.
             </p>
             <p>
               <strong>Happy Hour, Cocktails &amp; Live Music Nights:</strong> Learn what makes Tuesday–Thursday Happy Hour (4:00 PM–6:00 PM) a favorite for North Fulton professionals, discover our twelve signature house cocktails and thirty-bottle wine list, and plan ahead for Live Music Fridays from 7:00 PM to 10:00 PM or late-night drinks until midnight on Fridays and Saturdays.

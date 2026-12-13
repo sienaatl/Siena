@@ -556,7 +556,7 @@ export default function EventInquiry() {
               <strong>What group sizes and occasions do you accommodate?</strong> We host intimate milestone dinners for 8 to 20 guests, larger corporate dinners, rehearsal dinners, bridal and baby showers, graduation celebrations, and seasonal holiday parties, as well as off-site catering spreads for offices and private homes across North Fulton.
             </p>
             <p>
-              <strong>Can we customize the menu and bar package?</strong> Yes. Every group menu is built around Executive Chef Baba Estavillo&apos;s scratch Mediterranean and Italian dishes—choose from family-style sharing progressions, coursed dinners, or reception-style small plates, paired with consumption bar service, curated wines from our thirty-bottle list, or signature welcome cocktails.
+              <strong>Can we customize the menu and bar package?</strong> Yes. Every group menu is built around our scratch Mediterranean and Italian dishes—choose from family-style sharing progressions, coursed dinners, or reception-style small plates, paired with consumption bar service, curated wines from our thirty-bottle list, or signature welcome cocktails.
             </p>
             <p>
               <strong>When should we submit an inquiry, and is parking included?</strong> We recommend inquiring 1 to 2 weeks ahead for standard dinners and 3 to 6 weeks ahead for Friday/Saturday evenings, spring showers, and holiday parties. Guests dining at 124 Devore Rd enjoy complimentary on-site parking right outside our front entrance.

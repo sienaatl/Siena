@@ -38,7 +38,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/events/1779117470689_4tnk9t.webp",
     alt: "Two members of the kitchen team in chef coats at Siena, a fine dining restaurant in Alpharetta",
     paras: [
-      "Executive chef Baba Estavillo runs the kitchen and co-owner Aida Lemma runs the floor. It is a women-led restaurant.",
+      "Co-owner Aida Lemma runs the floor. It is a women-led restaurant.",
       "The cooking is Italian technique with Mediterranean brightness. Pasta is made in house rather than bought in. The chicken, filet and lamb chops marinate for 48 hours before they go over an open flame, and the lamb shank braises for four hours.",
       "That is where the money goes here: into the kitchen rather than into the tablecloths. <a href=\"/about-us\">More about how Siena started</a>.",
     ],

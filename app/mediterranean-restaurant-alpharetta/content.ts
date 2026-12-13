@@ -38,7 +38,7 @@ export const BLOCKS: Block[] = [
     alt: "Hummus della Casa with chickpeas and grilled pita at Siena, a Mediterranean restaurant in Alpharetta",
     paras: [
       "Mediterranean food is built on fresh, simple things: olive oil, lemon, herbs, grilled meat and a lot of vegetables. The kitchen at Siena takes that idea and runs with it.",
-      "Executive chef Baba Estavillo builds plates around bold, clean flavour, and co-owner and manager Aida Lemma keeps the room warm. Together they lead a women-led team that opened Siena in December 2025.",
+      "The kitchen builds plates around bold, clean flavour, and co-owner and manager Aida Lemma keeps the room warm, leading the women-led team that opened Siena in December 2025.",
       "You get the best of two food cultures that already share a coastline, a love of olive oil and a habit of long, happy meals with good company. <a href=\"/about-us\">More about how Siena started</a>.",
     ],
   },
