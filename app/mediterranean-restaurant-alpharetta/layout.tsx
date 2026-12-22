@@ -2,7 +2,7 @@ import { diningMetadata } from "@/lib/page-metadata";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { FAQS } from "./content";
 
-export const metadata = diningMetadata("mediterranean-restaurant-alpharetta", "Mediterranean Restaurant in Alpharetta", "Siena is a Mediterranean restaurant in Alpharetta serving hummus, lamb chops and handmade pasta. Friday live music, free parking and reservations.");
+export const metadata = diningMetadata("mediterranean-restaurant-alpharetta", "Mediterranean Restaurant in Downtown Alpharetta", "Share hummus, whipped feta and flame-grilled lamb chops at Siena in downtown Alpharetta. Dinner Tue–Sun from 4 PM, free parking. Reserve a table.");
 
 /**
  * The title is deliberately short. The root layout appends " | Siena" through its
@@ -31,7 +31,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 
   return (
     <>
-      <BreadcrumbSchema trail={[{ name: "Mediterranean Restaurant in Alpharetta", path: "/mediterranean-restaurant-alpharetta" }]} />
+      <BreadcrumbSchema trail={[{ name: "Mediterranean Restaurant in Downtown Alpharetta", path: "/mediterranean-restaurant-alpharetta" }]} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       {children}
     </>

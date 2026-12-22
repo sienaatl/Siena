@@ -6,7 +6,7 @@ import type { Block, Faq, Reviews } from "@/components/LandingPage";
  * Dishes, drinks and hours follow lib/site-data.json.
  */
 
-export const H1 = "Mediterranean Restaurant in Alpharetta";
+export const H1 = "Mediterranean Restaurant in Downtown Alpharetta";
 export const H1_SCRIPT = "built for sharing";
 
 export const MARQUEE = [
@@ -21,9 +21,8 @@ export const INTRO = {
   heading: "Mediterranean Dinner, Made for Sharing",
   script: "medi-talian",
   paras: [
-    "Siena Restaurant &amp; Bar serves Mediterranean and Italian dinner at 124 Devore Rd in Alpharetta. Start with hummus or whipped feta, share lamb chops or <a href=\"/seafood-restaurant-alpharetta\">seafood</a>, and add handmade pasta and signature cocktails to the table.",
-    "Explore our <a href=\"/menus\">dinner and drinks menu</a>, plan a <a href=\"/date-night-alpharetta\">date night</a> or book dinner with friends. Friday live music runs 7–10 PM; happy hour is Tuesday–Thursday, 4–6 PM. Free parking and walk-ins welcome.",
-    "See the <a href=\"/gallery\">dining room and food photos</a> before you visit. Our gallery shows the room, dishes and cocktails; check the current menu for what is available on your date.",
+    "Siena serves Mediterranean food made for sharing: house-made dips, flame-grilled lamb and chicken, fresh <a href=\"/seafood-restaurant-alpharetta\">branzino</a> and handmade pasta. Join us for dinner Tuesday through Sunday from 4 PM at 124 Devore Rd, with free parking on site.",
+    "Explore our <a href=\"/menus\">dinner and drinks menu</a>, plan a <a href=\"/date-night-alpharetta\">date night</a> or see the <a href=\"/gallery\">dining room and food photos</a> before you visit.",
   ],
   cta: { label: "SEE THE MENU", href: "/menus" },
 };
@@ -38,7 +37,7 @@ export const BLOCKS: Block[] = [
     alt: "Hummus della Casa with chickpeas and grilled pita at Siena, a Mediterranean restaurant in Alpharetta",
     paras: [
       "Mediterranean food is built on fresh, simple things: olive oil, lemon, herbs, grilled meat and a lot of vegetables. The kitchen at Siena takes that idea and runs with it.",
-      "The kitchen builds plates around bold, clean flavour, and co-owner and manager Aida Lemma keeps the room warm, leading the women-led team that opened Siena in December 2025.",
+      "The kitchen builds plates around bold, clean flavor, and co-owner and manager Aida Lemma keeps the room warm, leading the women-led team that opened Siena in December 2025.",
       "You get the best of two food cultures that already share a coastline, a love of olive oil and a habit of long, happy meals with good company. <a href=\"/about-us\">More about how Siena started</a>.",
     ],
   },
@@ -46,44 +45,57 @@ export const BLOCKS: Block[] = [
     kind: "split",
     bg: "black",
     flip: true,
-    heading: "Mezze Is Where It Starts",
+    heading: "Start With Mezze",
     script: "put it in the middle",
     image: "/assets/Siena_20.03.26-D-Feta.webp",
     alt: "Whipped feta with edible flowers and char-grilled bread at a Mediterranean restaurant in Alpharetta",
     paras: [
-      "Mezze is the heart of any good Mediterranean meal. A run of small plates you order together and share, and at Siena it is where the table comes alive.",
-      "Start with Hummus della Casa, chickpea purée with tahini and lemon, finished with crispy chickpeas. Add the Lavender Whipped Feta, whipped with honey and lavender and served with char-grilled focaccia, for sweet and salty at once. Then the Cavolfiore Croccante, house-battered crispy cauliflower with sweet chili aioli.",
-      "Order a few, set them in the middle, and let everyone reach in. Nobody is stuck with one choice, and you taste a little of everything.",
+      "Put a few plates in the middle of the table. Try Hummus della Casa with crispy chickpeas, fire-roasted Baba Ghanoush, or Lavender Whipped Feta with honey and char-grilled focaccia.",
+      "Add Polpo alla Griglia, our slow-braised octopus finished over an open flame.",
     ],
   },
   {
     kind: "gallery",
     bg: "green",
     icon: "/assets/icon_menu.svg",
-    heading: "Dishes Worth Ordering",
-    script: "on a first visit",
+    heading: "From the Grill and the Sea",
+    script: "save room for dessert",
     intro:
-      "Some plates keep people coming back. Order one pasta for the table alongside your mezze and you get both halves of the menu in one meal. <a href=\"/menus\">See the full menu</a>.",
+      "Finish with Pistachio Baklava Cheesecake or Tiramisu della Casa. <a href=\"/menus\">See the full menu</a>.",
     items: [
-      {
-        image: "/assets/menu/chicken-tawook.webp",
-        alt: "Chicken tawook with basmati rice pilaf at Siena, a Mediterranean restaurant in Alpharetta",
-        title: "CHICKEN TAWOOK",
-        sub: "48-hour marinade, open flame",
-        href: "/menus?tab=main-menu",
-      },
       {
         image: "/assets/Siena_20.03.26-D-LambChop-01.webp",
         alt: "Lamb chops on the Mediterranean menu at Siena in Alpharetta",
         title: "LAMB CHOPS",
-        sub: "Tender, meaty, cooked with care",
+        sub: "48-hour marinade, flame-grilled, rice pilaf and tahini aioli",
+        href: "/menus?tab=main-menu",
+      },
+      {
+        image: "/assets/menu/chicken-tawook.webp",
+        alt: "Chicken tawook with basmati rice pilaf at Siena, a Mediterranean restaurant in Alpharetta",
+        title: "CHICKEN TAWOOK",
+        sub: "48-hour yogurt marinade, open flame",
         href: "/menus?tab=main-menu",
       },
       {
         image: "/assets/menu/braised-lamb-shank.webp",
         alt: "Braised lamb shank with crispy onions at Siena Restaurant & Bar, Alpharetta",
-        title: "LAMB SHANK",
-        sub: "Braised four hours, potato purée",
+        title: "BRAISED LAMB SHANK",
+        sub: "Slow-braised four hours, creamy potato purée",
+        href: "/menus?tab=main-menu",
+      },
+      {
+        image: "/assets/menu/mediterranean-branzino-v2.webp",
+        alt: "Mediterranean branzino at Siena in downtown Alpharetta",
+        title: "MEDITERRANEAN BRANZINO",
+        sub: "Roasted red pepper sauce, seasonal potatoes and greens",
+        href: "/menus?tab=main-menu",
+      },
+      {
+        image: "/assets/menu/pistachio-baklava-cheesecake.webp",
+        alt: "Pistachio baklava cheesecake at Siena in downtown Alpharetta",
+        title: "BAKLAVA CHEESECAKE",
+        sub: "Pistachio knafeh butter and crushed pistachios",
         href: "/menus?tab=main-menu",
       },
     ],
@@ -91,7 +103,7 @@ export const BLOCKS: Block[] = [
   {
     kind: "split",
     bg: "black",
-    heading: "Eating Lighter, Without Losing Flavour",
+    heading: "Eating Lighter, Without Losing Flavor",
     script: "and plenty meat-free",
     image: "/assets/menu/watermelon-feta-salad.webp",
     alt: "Watermelon and feta salad with arugula and pistachios at Siena in Alpharetta",
@@ -105,15 +117,14 @@ export const BLOCKS: Block[] = [
     kind: "split",
     bg: "green",
     flip: true,
-    heading: "The Room, the Bar, Friday Music",
+    heading: "Plan Your Evening",
     script: "upscale, not stiff",
     image: "/assets/Siena_20.03.26-A-04.webp",
     alt: "The bar at Siena Restaurant & Bar in Alpharetta, with orange leather stools and a stocked back bar",
     paras: [
-      "Siena is upscale but comfortable. The room is warm, with bold lighting that makes it feel special without being stiff. Nice shirt or date-night outfit, you fit either way.",
-      "Pair dinner with a Monaco or Lady Godiva from our <a href=\"/cocktail-bar-alpharetta\">signature cocktail list</a>. There is a happy hour menu Tuesday through Thursday from 4 to 6pm for starting the evening. On Friday live music plays from 7 to 10pm, so dinner comes with a soundtrack. <a href=\"/live-music-fridays\">See what Friday looks like</a>.",
-      "Siena opens at 4 PM Tuesday–Sunday and closes on Mondays. Hours are 4–10 PM Tuesday–Thursday and Sunday, and 4 PM–midnight Friday and Saturday. <a href=\"/reservations\">Check the reservation calendar</a> for your evening.",
-      "Coming from further out? Visit Siena for <a href=\"/mediterranean-restaurant-near-roswell-ga\">Mediterranean dining near Roswell</a>, a short drive away.",
+      "Happy hour runs <a href=\"/happy-hour-alpharetta\">Tuesday–Thursday, 4–6 PM</a>. Live music plays <a href=\"/live-music-fridays\">Fridays, 7–10 PM</a>. Pair dinner with a Monaco or Lady Godiva from our <a href=\"/cocktail-bar-alpharetta\">signature cocktail list</a>.",
+      "We're minutes from Avalon and Ameris Bank Amphitheatre, and a short drive from Milton, <a href=\"/mediterranean-restaurant-near-roswell-ga\">Roswell</a>, Johns Creek and Cumming.",
+      "<a href=\"/reservations\">Reserve a table</a> for your evening.",
     ],
   },
   {

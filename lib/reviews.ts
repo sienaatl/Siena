@@ -11,7 +11,7 @@ export type ReviewStats = {
 
 export const REVIEW_STATS: ReviewStats = {
   rating: 4.5,
-  countFloor: 335,
-  checked: "2026-11-30",
+  countFloor: 364,
+  checked: "2026-12-22",
   url: "https://maps.app.goo.gl/9rkP14kjw5Dhmrsy5",
 };

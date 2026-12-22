@@ -7,7 +7,7 @@ const SITE_URL = "https://sienaatl.com";
 // marked noindex and a post-submission page has no business in search results.
 const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   { path: "", priority: 1.0, lastModified: "2026-12-09" },
-  { path: "/mediterranean-restaurant-alpharetta", priority: 0.95, lastModified: "2026-10-25" },
+  { path: "/mediterranean-restaurant-alpharetta", priority: 0.95, lastModified: "2026-12-22" },
   { path: "/menus", priority: 0.9, lastModified: "2026-12-03" },
   { path: "/reservations", priority: 0.9, lastModified: "2026-09-24" },
 

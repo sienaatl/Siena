@@ -512,7 +512,7 @@ export default function LandingPage({
                   rel="noopener noreferrer"
                   className="siena-ui-51"
                 >
-                  Read our {REVIEW_STATS.countFloor} Google reviews (checked November 30, 2026)
+                  Read our {REVIEW_STATS.countFloor} Google reviews (checked December 22, 2026)
                 </a>
               </div>
 
@@ -566,6 +566,8 @@ export default function LandingPage({
                 dangerouslySetInnerHTML={{ __html: p }}
               />
             ))}
+            {/* The Mediterranean page carries its own copy, so it skips this shared text. */}
+            {slug !== "mediterranean-restaurant-alpharetta" && (<>
             <p className="siena-ui-53">
               Siena Restaurant &amp; Bar serves Mediterranean and Italian dinner at 124 Devore Rd in downtown Alpharetta, minutes from Main Street, Avalon, Roswell, Milton and Johns Creek. Our kitchen prepares shareable hummus and mezze, handmade pasta, fresh seafood, grilled lamb and prime steaks alongside handcrafted cocktails and curated wines. Happy hour runs Tuesday through Thursday from 4 to 6 PM, live music fills the dining room every Friday from 7 to 10 PM, and the bar stays open until midnight on Friday and Saturday nights. Free on-site parking, outdoor seating and a wheelchair-accessible entrance make arriving easy; reserve online or call (404) 999-0373 for dinner tables and private dining inquiries.
             </p>
@@ -581,6 +583,7 @@ export default function LandingPage({
             <p className="siena-ui-53">
               Located just off Old Milton Parkway and Alpharetta Highway at 124 Devore Rd, Siena sits minutes from downtown Alpharetta&apos;s Main Street, Avalon shopping and Ameris Bank Amphitheatre—with free on-site surface parking so you never have to circle a garage before dinner. For parties of six or more, birthday celebrations, rehearsal dinners or corporate events, submit an inquiry online or call (404) 999-0373 so our team can coordinate seating and menu options in advance.
             </p>
+            </>)}
           </div>
 
           {relatedGuide && (
