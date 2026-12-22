@@ -34,7 +34,7 @@ export default function AlpharettaRestaurantWeekPage() {
               Siena brings together Mediterranean inspiration and Italian favorites at 124 Devore Rd in Alpharetta. Restaurant Week has ended, but you can still plan dinner, a date night or a celebration using the current menu and reservation calendar.
             </p>
             <p className="mt-4 text-base leading-8 text-[#1b312e]/85">
-              Every evening Tuesday through Sunday starting at 4 PM, our kitchen serves warm shareable starters, house-made hummus and mezze, handmade pastas, Mediterranean seafood, grilled lamb chops and steaks. Pair dinner with handcrafted signature cocktails, Mediterranean and Italian wines, or zero-proof mocktails at our full bar.
+              Every evening Tuesday through Sunday starting at 4 PM, our kitchen serves warm shareable starters, house-made hummus and mezze, handmade pastas, Mediterranean seafood, grilled lamb chops and filet mignon kabobs. Pair dinner with handcrafted signature cocktails, Mediterranean and Italian wines, or zero-proof mocktails at our full bar.
             </p>
           </div>
           <div className="border border-[#1b312e]/20 p-7">
@@ -88,7 +88,7 @@ export default function AlpharettaRestaurantWeekPage() {
             </div>
             <div>
               <h3 className="text-xl font-semibold text-[#1b312e]">What makes Siena a favorite for Alpharetta diners year-round?</h3>
-              <p className="mt-1">Even outside of Restaurant Week, guests visit Siena for a complete multi-course Mediterranean and Italian experience—starting with shareable hummus, warm pita, calamari and mezze before moving to handmade pastas, grilled branzino, lamb chops, chicken tawook and steaks. Pair dinner with house cocktails like the Monaco and Lady Godiva, coastal Mediterranean wines, tiramisu and warm baklava in an upscale yet welcoming dining room.</p>
+              <p className="mt-1">Even outside of Restaurant Week, guests visit Siena for a complete multi-course Mediterranean and Italian experience—starting with shareable hummus, warm pita, calamari and mezze before moving to handmade pastas, grilled branzino, lamb chops, chicken tawook and filet mignon kabobs. Pair dinner with house cocktails like the Monaco and Lady Godiva, coastal Mediterranean wines, tiramisu and pistachio baklava cheesecake in an upscale yet welcoming dining room.</p>
             </div>
           </div>
         </div>

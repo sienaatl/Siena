@@ -24,7 +24,7 @@ export default function BirthdayDinnerPage() {
           </section>
           <section>
             <h2 className="text-3xl text-[#e0b265] mb-4">Choose the Food and Atmosphere</h2>
-            <p>Explore the <Link className="underline text-[#e0b265]" href="/menus">current dinner and drinks menus</Link> before inviting your guests. Start the celebration with shareable Mediterranean mezze, house-made hummus, warm bread and appetizers that get the whole table talking, then move into handmade Italian pastas, fresh Mediterranean seafood, grilled lamb and prime steaks. Tell the team about dietary needs—including vegetarian or gluten-conscious guests—before you arrive so we can recommend suitable dishes.</p>
+            <p>Explore the <Link className="underline text-[#e0b265]" href="/menus">current dinner and drinks menus</Link> before inviting your guests. Start the celebration with shareable Mediterranean mezze, house-made hummus, warm bread and appetizers that get the whole table talking, then move into handmade Italian pastas, fresh Mediterranean seafood, grilled lamb and filet mignon kabobs. Tell the team about dietary needs—including vegetarian or gluten-conscious guests—before you arrive so we can recommend suitable dishes.</p>
             <p className="mt-4">Our full bar crafts signature cocktails, celebratory martinis, curated wines by the glass or bottle, and zero-proof mocktails. Planning a Friday celebration? See our <Link className="underline text-[#e0b265]" href="/live-music-fridays">Live Music Fridays</Link> page for live performances from 7–10 PM, and on Friday and Saturday nights our <Link className="underline text-[#e0b265]" href="/late-night-bar-alpharetta">late-night bar</Link> stays open until midnight so your birthday toast never feels rushed. For a birthday dinner for two, explore our <Link className="underline text-[#e0b265]" href="/date-night-alpharetta">date-night dining</Link> page and choose the evening that suits you.</p>
           </section>
           <section>
@@ -40,7 +40,7 @@ export default function BirthdayDinnerPage() {
             <h3 className="text-xl text-white mt-5 mb-2">What is the dress code for a birthday dinner at Siena?</h3>
             <p>Smart casual to upscale evening attire fits right in. Guests dress comfortably for weeknight dinners and step it up for Friday live music, Saturday nights and milestone birthday celebrations.</p>
             <h3 className="text-xl text-white mt-5 mb-2">What are the best dishes and drinks for a birthday toast?</h3>
-            <p>For groups and couples alike, we recommend opening with shareable hummus, warm pita, crispy calamari and mezze platters so everyone can sample multiple flavors, followed by handmade Italian pastas, Mediterranean branzino, lamb chops or prime steaks. Finish the evening with classic tiramisu, warm baklava, espresso martinis or a celebratory bottle of wine from our Mediterranean and Italian cellar.</p>
+            <p>For groups and couples alike, we recommend opening with shareable hummus, warm pita, crispy calamari and mezze plates so everyone can sample multiple flavors, followed by handmade Italian pastas, Mediterranean branzino, lamb chops or filet mignon kabobs. Finish the evening with classic tiramisu, pistachio baklava cheesecake, espresso martinis or a celebratory bottle of wine from our Mediterranean and Italian cellar.</p>
           </section>
         </div>
         <div className="flex flex-wrap justify-center gap-4">

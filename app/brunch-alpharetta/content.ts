@@ -24,7 +24,7 @@ export const BLOCKS: Block[] = [{
 export const FAQS: Faq[] = [
   { q: "Does Siena serve brunch or lunch?", a: "No. Siena Restaurant &amp; Bar does not currently serve lunch or brunch. Regular dinner service starts at 4 PM Tuesday through Sunday, with our full Mediterranean and Italian menu available as soon as doors open." },
   { q: "What are Siena’s dinner and bar hours?", a: "Tuesday, Wednesday, Thursday and Sunday: 4:00 PM – 10:00 PM. Friday and Saturday: 4:00 PM – 12:00 AM. Closed Mondays. Weekday happy hour runs Tuesday through Thursday from 4:00 PM to 6:00 PM." },
-  { q: "What can we order for an early weekend dinner?", a: "Guests love starting with warm pita, house-made hummus and shareable Mediterranean appetizers before moving to handmade Italian pastas, grilled branzino and seafood, lamb chops, chicken tawook and prime steaks, paired with signature cocktails or wine." },
+  { q: "What can we order for an early weekend dinner?", a: "Guests love starting with warm pita, house-made hummus and shareable Mediterranean appetizers before moving to handmade Italian pastas, grilled branzino and seafood, lamb chops, chicken tawook and filet mignon kabobs, paired with signature cocktails or wine." },
   { q: "How can I reserve dinner or a group table?", a: "<a href=\"/reservations\">Reserve online</a> or call <a href=\"tel:+14049990373\">(404) 999-0373</a>. For a group celebration or private dining event, send a request through our <a href=\"/event-inquiry\">event inquiry form</a>." },
   { q: "Where is Siena Restaurant & Bar and is parking free?", a: "124 Devore Rd, Alpharetta, GA 30009, right in downtown Alpharetta with free on-site parking for all guests—minutes from Main Street, Avalon, Roswell, Milton and Johns Creek." },
 ];

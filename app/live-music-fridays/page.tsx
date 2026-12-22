@@ -133,7 +133,7 @@ export default function LiveMusicFridays() {
               </p>
               <p className="text-white/75 text-[15px] md:text-[17px] leading-[1.8] max-w-[520px] mt-4">
                 Start with shareable Mediterranean mezze, house-made hummus and warm bread, then explore handmade
-                Italian pastas, fresh grilled seafood, tender lamb and prime steaks. After the last set wraps at 10 PM,
+                Italian pastas, fresh grilled seafood, tender lamb and filet mignon kabobs. After the last set wraps at 10 PM,
                 our <Link href="/late-night-bar-alpharetta" className="text-[#e0b265] underline underline-offset-4">bar stays open until midnight</Link> so you can linger over an espresso martini, dessert or nightcap without rushing out the door.
               </p>
             </div>
@@ -256,7 +256,7 @@ export default function LiveMusicFridays() {
               <div>
                 <h3 className="text-white font-semibold text-lg mb-2">What dishes pair best with Live Music Fridays?</h3>
                 <p>
-                  Guests love opening the table with warm pita, house-made hummus, crispy calamari and shareable Mediterranean mezze before moving to handmade Italian pastas, grilled branzino, tender lamb chops, chicken tawook or prime steaks. Everything on our full dinner menu is served throughout the evening.
+                  Guests love opening the table with warm pita, house-made hummus, crispy calamari and shareable Mediterranean mezze before moving to handmade Italian pastas, grilled branzino, tender lamb chops, chicken tawook or filet mignon kabobs. Everything on our full dinner menu is served throughout the evening.
                 </p>
                 <h3 className="text-white font-semibold text-lg mt-6 mb-2">Can we come just for drinks and appetizers at the bar?</h3>
                 <p>

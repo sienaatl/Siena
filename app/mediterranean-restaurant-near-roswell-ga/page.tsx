@@ -16,7 +16,7 @@ const faqs = [
   {
     question: "What kind of dining experience does Siena offer?",
     answer:
-      "Siena offers full-service Mediterranean and Italian-inspired dinner with shareable hummus and mezze, handmade pasta, fresh seafood, grilled lamb and prime steaks, handcrafted cocktails and curated wines in an elevated, welcoming atmosphere.",
+      "Siena offers full-service Mediterranean and Italian-inspired dinner with shareable hummus and mezze, handmade pasta, fresh seafood, grilled lamb and filet mignon kabobs, handcrafted cocktails and curated wines in an elevated, welcoming atmosphere.",
   },
   {
     question: "What are Siena's hours for dinner, happy hour and live music?",
@@ -80,7 +80,7 @@ export default function RoswellPage() {
           <div className="border border-white/15 bg-white/5 p-6">
             <h3 className="text-2xl text-[#e0b265]">What to Order at Siena</h3>
             <p className="mt-3 leading-7 text-white/80">
-              Start the table with house-made Mediterranean dips, warm bread, calamari and shareable mezze before moving to handmade Italian pastas, Mediterranean branzino and grilled seafood, tender lamb dishes or prime steaks. Our bar pairs dinner with signature cocktails like the Monaco and Lady Godiva alongside coastal European and California wines.
+              Start the table with house-made Mediterranean dips, warm bread, calamari and shareable mezze before moving to handmade Italian pastas, Mediterranean branzino and grilled seafood, tender lamb dishes or filet mignon kabobs. Our bar pairs dinner with signature cocktails like the Monaco and Lady Godiva alongside coastal European and California wines.
             </p>
           </div>
           <div className="border border-white/15 bg-white/5 p-6">
