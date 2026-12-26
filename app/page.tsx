@@ -60,7 +60,7 @@ const HOME_FAQS = [
   },
   {
     q: "When is live music, and do you host private dining or group events?",
-    a: "Live Music Fridays take place every Friday from 7:00 PM to 10:00 PM. We also host birthdays, anniversaries, corporate dinners, and private celebrations—submit an inquiry at sienaatl.com/event-inquiry.",
+    a: "Siena has live music every Friday from 7:00 PM to 10:00 PM and every Saturday from 6:00 PM to 9:00 PM, during Siena Saturday Social. We also host birthdays, anniversaries, corporate dinners, and private celebrations—submit an inquiry at sienaatl.com/event-inquiry.",
   },
   {
     q: "Is Siena's food halal?",
@@ -449,7 +449,8 @@ export default function Home() {
                 for your next night out.
               </p>
               <p>
-                Join us for Friday live music from 7 to 10 PM. Happy hour runs Tuesday
+                Live music every Friday, 7–10 PM, and Siena Saturday Social every Saturday,
+                6–9 PM, with live guitar, dinner and cocktails. Happy hour runs Tuesday
                 through Thursday from 4 to 6 PM. Free parking is available, and walk-ins
                 are welcome when space allows. For special occasions, ask our team about
                 group dining and your preferred date.
@@ -497,6 +498,7 @@ export default function Home() {
             <article className="border border-white/20 p-6">
               <h3 className="text-xl text-[#e0b265]">Live Music Fridays &amp; Date Nights</h3>
               <p className="my-4 leading-7">Friday live music runs 7–10 PM. Join us for Saturday date night, 4–11 PM, with dinner, drinks and time together. Reserve your preferred time online.</p>
+              <p className="my-4 leading-7"><strong className="text-[#e0b265]">Siena Saturday Social</strong><br />Saturdays, 6–9 PM. Settle in for live guitar, Mediterranean-Italian dinner and cocktails in Alpharetta. Bring your date or gather your friends, and <Link href="/reservations" className="underline underline-offset-4">reserve your table</Link> or call <a href="tel:+14049990373" className="underline underline-offset-4">(404) 999-0373</a>.</p>
               <Link href="/date-night-alpharetta" className="underline underline-offset-4">Plan a date night</Link>
             </article>
             <article className="border border-white/20 p-6">
