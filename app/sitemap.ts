@@ -6,7 +6,7 @@ const SITE_URL = "https://sienaatl.com";
 // Every indexable page. /event-inquiry/thank-you is deliberately absent, since it is
 // marked noindex and a post-submission page has no business in search results.
 const PAGES: { path: string; priority: number; lastModified?: string }[] = [
-  { path: "", priority: 1.0, lastModified: "2026-12-09" },
+  { path: "", priority: 1.0, lastModified: "2026-12-27" },
   { path: "/mediterranean-restaurant-alpharetta", priority: 0.95, lastModified: "2026-12-22" },
   { path: "/menus", priority: 0.9, lastModified: "2026-12-03" },
   { path: "/reservations", priority: 0.9, lastModified: "2026-09-24" },
@@ -20,8 +20,8 @@ const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   // Second batch, chosen from Search Console rather than guessed. "new restaurants"
   // and "downtown alpharetta" carry the most demand of anything the site does not
   // already cover, so they lead.
-  { path: "/new-restaurants-alpharetta", priority: 0.9, lastModified: "2026-10-25" },
-  { path: "/downtown-alpharetta-restaurants", priority: 0.9, lastModified: "2026-12-09" },
+  { path: "/new-restaurants-alpharetta", priority: 0.9, lastModified: "2026-12-27" },
+  { path: "/downtown-alpharetta-restaurants", priority: 0.9, lastModified: "2026-12-27" },
   { path: "/tapas-restaurant-alpharetta", priority: 0.8, lastModified: "2026-12-09" },
   { path: "/fine-dining-restaurant-alpharetta", priority: 0.8, lastModified: "2026-10-25" },
   { path: "/seafood-restaurant-alpharetta", priority: 0.8, lastModified: "2026-12-09" },
@@ -45,7 +45,7 @@ const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   { path: "/mediterranean-restaurant-near-roswell-ga", priority: 0.8, lastModified: "2026-12-03" },
   { path: "/events", priority: 0.8 },
   { path: "/event-inquiry", priority: 0.8 },
-  { path: "/live-music-fridays", priority: 0.7, lastModified: "2026-09-24" },
+  { path: "/live-music-fridays", priority: 0.7, lastModified: "2026-12-27" },
   { path: "/about-us", priority: 0.7 },
   { path: "/contact-us", priority: 0.7 },
   { path: "/gallery", priority: 0.6 },

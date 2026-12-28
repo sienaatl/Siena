@@ -3,9 +3,9 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import { FAQS } from "./content";
 
 export const metadata: Metadata = {
-  title: "New Restaurants in Alpharetta",
+  title: "New Restaurants in Alpharetta: Mediterranean & Italian",
   description:
-    "Siena is one of the new restaurants in Alpharetta, open since December 2025. House-made pasta, Mediterranean mezze and sharing plates. Book a table.",
+    "Siena opened in Alpharetta in December 2025. Try house-made pasta, Mediterranean mezze, cocktails and weekend live music. Free parking. Book a table.",
   alternates: { canonical: "/new-restaurants-alpharetta" },
   openGraph: {
     title: "New Restaurants in Alpharetta | Siena Restaurant & Bar",

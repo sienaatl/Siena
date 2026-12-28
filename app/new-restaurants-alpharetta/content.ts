@@ -22,7 +22,7 @@ export const INTRO = {
   heading: "Worth Being First To",
   script: "still finding its regulars",
   paras: [
-    "Alpharetta gets new restaurants often, and most of them are a version of something already here. Siena Restaurant &amp; Bar opened in December 2025 at 124 Devore Rd, a few minutes from Avalon, and it is not.",
+    "Alpharetta gets new restaurants often, and most of them are a version of something already here. Siena Restaurant &amp; Bar opened in December 2025 at 124 Devore Rd, a few minutes from Avalon, and it is not. It is a Mediterranean and Italian dinner restaurant with a full cocktail bar, free on-site parking and live music on Fridays and Saturdays.",
     "The kitchen puts Italian and Mediterranean cooking on one menu and calls it Medi-talian. House-made pasta next to hummus. Lamb chops next to rigatoni. All of it <a href=\"/tapas-restaurant-alpharetta\">tapas-style</a>, so a table orders a spread and passes it around.",
   ],
   cta: { label: "SEE THE MENU", href: "/menus" },
@@ -96,8 +96,8 @@ export const BLOCKS: Block[] = [
     script: "three useful things",
     cards: [
       {
-        title: "Book Friday for Music",
-        desc: "Live music plays on Friday nights from 7 to 10pm, and those tables go first. <a href=\"/live-music-fridays\">See what Friday looks like</a>.",
+        title: "Book the Weekend for Music",
+        desc: "Live music plays on Fridays from 7 to 10pm, with live guitar at Siena Saturday Social from 6 to 9pm. <a href=\"/live-music-fridays\">See the live music nights</a>.",
       },
       {
         title: "It Is Evenings",
@@ -119,7 +119,7 @@ export const BLOCKS: Block[] = [
     paras: [
       "124 Devore Rd places Siena right alongside the top <a href=\"/downtown-alpharetta-restaurants\">downtown Alpharetta restaurants</a>, minutes from Avalon and the <a href=\"/restaurants-near-ameris-bank-amphitheatre\">Ameris Bank Amphitheatre</a>. It works as a stop before a show or after an afternoon out.",
       "It is a short drive from Roswell, Johns Creek, Milton and Cumming, which is part of why people comparing <a href=\"/best-restaurants-alpharetta\">Alpharetta restaurants</a> across North Atlanta already have Siena on their list.",
-      "Parking is straightforward and the entrance is step-free.",
+      "Parking is free and on site, and the entrance is step-free.",
     ],
   },
 ];
@@ -128,6 +128,10 @@ export const FAQS: Faq[] = [
   {
     q: "When did Siena open?",
     a: "December 2025, at 124 Devore Rd in Alpharetta, GA 30009.",
+  },
+  {
+    q: "Is there a new Mediterranean restaurant in Alpharetta?",
+    a: "Yes. Siena Restaurant & Bar opened in December 2025 at 124 Devore Rd, serving Mediterranean and Italian dinner Tuesday through Sunday from 4pm. <a href=\"/mediterranean-restaurant-alpharetta\">See the Mediterranean dishes</a>.",
   },
   {
     q: "What kind of food is it?",

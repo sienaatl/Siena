@@ -1,7 +1,7 @@
 import { diningMetadata } from "@/lib/page-metadata";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
-export const metadata = diningMetadata("live-music-fridays", "Friday Live Music in Downtown Alpharetta", "Live music Fridays, 7–10 PM, at Siena in downtown Alpharetta. Mediterranean-Italian dinner, Monaco and Lady Godiva cocktails, free parking. Reserve a table.");
+export const metadata = diningMetadata("live-music-fridays", "Live Music & Dinner in Alpharetta: Fri & Sat", "Live music in downtown Alpharetta: Fridays 7–10 PM and Saturdays 6–9 PM at Siena. Mediterranean-Italian dinner, cocktails and free parking. Reserve a table.");
 
 // This is an evergreen series, not confirmation of any individual performance.
 // Add MusicEvent markup only to a dated page with confirmed, visible event details.
@@ -42,10 +42,19 @@ export default function LiveMusicFridaysLayout({ children }: { children: React.R
     image: "https://sienaatl.com/assets/Siena_20.03.26-A-05.webp",
   };
 
+  const saturdayJsonLd = {
+    ...jsonLd,
+    "@id": "https://sienaatl.com/live-music-fridays#saturday-social",
+    name: "Siena Saturday Social",
+    description:
+      "Live guitar, Mediterranean-Italian dinner and cocktails every Saturday from 6 to 9 PM at Siena Restaurant & Bar, 124 Devore Rd in downtown Alpharetta.",
+    eventSchedule: { ...jsonLd.eventSchedule, byDay: "https://schema.org/Saturday", startTime: "18:00", endTime: "21:00" },
+  };
+
   return (
     <>
       <BreadcrumbSchema trail={[{ name: "Live Music Fridays", path: "/live-music-fridays" }]} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([jsonLd, saturdayJsonLd]) }} />
       {children}
     </>
   );

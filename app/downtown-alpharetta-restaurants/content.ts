@@ -37,7 +37,7 @@ export const BLOCKS: Block[] = [
     image: "/assets/Siena_20.03.26-A-05.webp",
     alt: "The entrance and host stand at Siena Restaurant & Bar on Devore Road in downtown Alpharetta",
     paras: [
-      "124 Devore Rd, Alpharetta, GA 30009. The address drops you at the door, and parking is straightforward rather than the usual downtown hunt.",
+      "124 Devore Rd, Alpharetta, GA 30009. The address drops you at the door, and parking is free and on site rather than the usual downtown hunt.",
       "Avalon is minutes away, and so is the Ameris Bank Amphitheatre, which makes Siena a natural stop before a show or after an afternoon of shopping. Plenty of tables on a concert night are people doing exactly that.",
       "From further out it is a short drive from Roswell, Johns Creek, Milton and Cumming. The entrance is step-free and there is accessible parking near the door.",
     ],
@@ -52,7 +52,7 @@ export const BLOCKS: Block[] = [
     alt: "The dining room and bar at Siena, a downtown Alpharetta restaurant",
     paras: [
       "The room is warm and a little dramatic, with bold lighting that makes a Tuesday feel like an occasion. Upscale, but nobody is being formal about it.",
-      "Midweek is calmer and easier to get into. Friday and Saturday run later, to midnight, and Friday has live music from 7 to 10pm, which changes the room completely. <a href=\"/live-music-fridays\">See what Friday looks like</a>.",
+      "Midweek is calmer and easier to get into. Friday and Saturday run later, to midnight, with live music both nights: Fridays from 7 to 10pm, and live guitar at Siena Saturday Social from 6 to 9pm. <a href=\"/live-music-fridays\">See the live music nights</a>.",
       "Siena does not currently serve brunch. Dinner begins at 4pm Tuesday through Sunday, and <a href=\"/happy-hour-alpharetta\">happy hour</a> runs Tuesday through Thursday from 4 to 6pm.",
     ],
   },
@@ -105,7 +105,7 @@ export const BLOCKS: Block[] = [
       },
       {
         title: "A Night Out",
-        desc: "Low lighting, a proper cocktail list and live music on Fridays. <a href=\"/date-night-alpharetta\">More on date night</a>.",
+        desc: "Low lighting, a proper cocktail list and live music on Fridays and Saturdays. <a href=\"/date-night-alpharetta\">More on date night</a>.",
       },
     ],
   },
@@ -130,7 +130,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Is there parking?",
-    a: "Yes, and it is straightforward rather than the usual downtown search. There is accessible parking near the entrance and the door is step-free.",
+    a: "Yes. On-site parking is free, so there is no downtown garage search. There is accessible parking near the entrance and the door is step-free.",
   },
   {
     q: "Can I walk from Avalon?",
@@ -175,7 +175,7 @@ export const CLOSING = {
   heading: "Find Us Downtown",
   script: "devore road",
   paras: [
-    "If you are standing in downtown Alpharetta deciding where to eat, this is the one with two kitchens on one menu and live music on Fridays.",
+    "If you are standing in downtown Alpharetta deciding where to eat, this is the one with two kitchens on one menu and live music on Fridays and Saturdays.",
     "<a href=\"/reservations\">Book your table</a>, or come and take a seat at the bar.",
   ],
 };

@@ -5,7 +5,7 @@ import { FAQS } from "./content";
 export const metadata = diningMetadata(
   "downtown-alpharetta-restaurants",
   "Downtown Alpharetta Restaurants: Dinner & Cocktails",
-  "Looking for downtown Alpharetta restaurants? Visit Siena Restaurant & Bar at 124 Devore Rd for Mediterranean & Italian dinner, craft cocktails, easy parking, and Friday live music. Reserve your table."
+  "Looking for downtown Alpharetta restaurants? Visit Siena Restaurant & Bar at 124 Devore Rd for Mediterranean & Italian dinner, cocktails, free parking and weekend live music."
 );
 
 /**

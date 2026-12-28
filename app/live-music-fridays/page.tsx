@@ -9,7 +9,7 @@ const marqueePhrases = [
   "NEW ARTIST EVERY WEEK",
   "MEDITERRANEAN-ITALIAN DINING",
   "HANDCRAFTED COCKTAILS",
-  "7–10 PM · ALPHARETTA, GA",
+  "SIENA SATURDAY SOCIAL",
 ];
 
 export default function LiveMusicFridays() {
@@ -21,7 +21,7 @@ export default function LiveMusicFridays() {
   return (
     <main>
       {/* HERO */}
-      <section className="relative w-full h-[560px] md:h-[86vh] overflow-hidden">
+      <section className="relative w-full h-[600px] md:h-[86vh] overflow-hidden">
         <div className="absolute inset-0">
           <Image
             src="/assets/Siena_20.03.26-A-05.webp"
@@ -52,8 +52,8 @@ export default function LiveMusicFridays() {
           </h1>
 
           <p className="text-white/80 text-[16px] md:text-[19px] leading-[1.7] max-w-[640px] mt-6">
-            Set the tone for your weekend with an elevated night of live music, Mediterranean-Italian flavors and
-            signature cocktails at Siena, 124 Devore Rd in downtown Alpharetta.
+            Dinner with live music in downtown Alpharetta: Fridays 7–10 PM, plus live guitar at Siena Saturday Social,
+            Saturdays 6–9 PM.
           </p>
 
           <div className="flex flex-wrap justify-center gap-x-8 gap-y-2 mt-7 text-white/70 text-[12px] tracking-[0.2em] uppercase">
@@ -159,6 +159,20 @@ export default function LiveMusicFridays() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* SATURDAY SOCIAL */}
+      <section id="saturday-social" className="w-full bg-[#030302] px-4 py-[70px] text-center md:py-[90px]">
+        <div className="mx-auto max-w-[760px]">
+          <h2 className="text-[#e0b265] text-[34px] md:text-[46px] leading-[1.1] tracking-[0.03em] uppercase" style={{ fontFamily: "'Palmore-Light', serif" }}>
+            Siena Saturday Social
+          </h2>
+          <p className="mt-3 text-[13px] uppercase tracking-[0.2em] text-white/75">Every Saturday · 6 PM – 9 PM</p>
+          <p className="mt-6 text-[15px] leading-[1.8] text-white/80 md:text-[17px]">
+            Settle in for live guitar, Mediterranean-Italian dinner and cocktails in Alpharetta. Bring your date or
+            gather your friends, and <Link href="/reservations" className="text-[#e0b265] underline underline-offset-4">reserve your Saturday table</Link>.
+          </p>
         </div>
       </section>
 
