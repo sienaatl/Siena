@@ -92,14 +92,14 @@ export const BLOCKS: Block[] = [
   {
     kind: "split",
     bg: "black",
-    heading: "The Room, and Friday Music",
+    heading: "The Room, and Live Music",
     script: "after dark",
     image: "/assets/Siena_20.03.26-A-06.webp",
     alt: "The dining room and bar at Siena Restaurant & Bar in Alpharetta, with teal booths and a stocked back bar",
     paras: [
       "Siena is warm and upscale without ever feeling stiff. The lighting is bold and a little moody, the kind that makes everyone at the table look good and every plate look better. Relaxed enough for a Tuesday, dressy enough for a big one.",
       "The bar pulls its weight: twelve house cocktails, a <a href=\"/wine-bar-alpharetta\">thirty-bottle wine list</a> and a deep spirits shelf. The Italian Job is a house favourite and a good place to start. There is a happy hour menu Tuesday through Thursday from 4 to 6pm when you want to keep it casual after work.",
-      "Then there is Friday. Live music plays from 7 to 10pm, with a different act each week, and the whole room shifts up a gear. Music, low lighting, a cocktail in your hand. <a href=\"/live-music-fridays\">If you want a Friday that actually feels like a night out, this is the room for it</a>.",
+      "Then there is Friday. Live music plays from 7 to 10pm, with a different act each week, and the whole room shifts up a gear. Music, low lighting, a cocktail in your hand. <a href=\"/live-music-fridays\">If you want a Friday that actually feels like a night out, this is the room for it</a>. On Saturday, Siena Saturday Social brings live guitar from 6 to 9pm.",
     ],
   },
   {
@@ -180,7 +180,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Does Siena have live music?",
-    a: "Live music plays on <a href=\"/live-music-fridays\">Friday nights</a> from 7 to 10pm, with a different act each week, alongside the full cocktail, wine and spirits list.",
+    a: "Live music plays on <a href=\"/live-music-fridays\">Friday nights</a> from 7 to 10pm, with a different act each week, and there is live guitar on Saturdays from 6 to 9pm at Siena Saturday Social, alongside the full cocktail, wine and spirits list.",
   },
 ];
 

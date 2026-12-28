@@ -9,7 +9,7 @@ const restaurantJsonLd = {
   name: "Siena Restaurant & Bar",
   alternateName: ["Siena Restaurant", "Siena ATL"],
   description:
-    "A chef-driven Mediterranean and Italian restaurant at 124 Devore Rd in downtown Alpharetta, serving handmade pasta, seafood, shareable plates and signature cocktails. Friday live music runs 7–10 PM; happy hour is Tuesday–Thursday, 4–6 PM. Reservations and walk-ins welcome.",
+    "A chef-driven Mediterranean and Italian restaurant at 124 Devore Rd in downtown Alpharetta, serving handmade pasta, seafood, shareable plates and signature cocktails. Live music plays Fridays 7–10 PM and Saturdays 6–9 PM (Siena Saturday Social); happy hour is Tuesday–Thursday, 4–6 PM. Reservations and walk-ins welcome.",
   image: "https://sienaatl.com/assets/Siena_20.03.26-A-02.webp",
   logo: "https://sienaatl.com/assets/logo_beige.png",
   "@id": "https://sienaatl.com/#restaurant",
@@ -26,14 +26,14 @@ const restaurantJsonLd = {
     { "@type": "LocationFeatureSpecification", name: "Wheelchair accessible entrance", value: true },
     { "@type": "LocationFeatureSpecification", name: "Outdoor seating", value: true },
     { "@type": "LocationFeatureSpecification", name: "Private dining", value: true },
-    { "@type": "LocationFeatureSpecification", name: "Live music on Fridays", value: true },
+    { "@type": "LocationFeatureSpecification", name: "Live music on Fridays and Saturdays", value: true },
     { "@type": "LocationFeatureSpecification", name: "Full cocktail bar", value: true },
   ],
-  areaServed: {
+  areaServed: ["Alpharetta", "Johns Creek", "Milton", "Cumming"].map((name) => ({
     "@type": "City",
-    name: "Alpharetta",
+    name,
     containedInPlace: { "@type": "State", name: "Georgia" },
-  },
+  })),
   address: {
     "@type": "PostalAddress",
     streetAddress: "124 Devore Rd",

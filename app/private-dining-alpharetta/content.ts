@@ -75,7 +75,7 @@ export const BLOCKS: Block[] = [
     alt: "Tables set along the windows in the dining room at Siena Restaurant & Bar, Alpharetta",
     paras: [
       "The room is the first thing people notice. Warm and upscale but still easy to relax in. Bold lighting, inviting tables, and a bit of energy to the space.",
-      "We can set it up a few ways depending on your numbers and the mood you want. One long table so everyone can talk, or a cluster of tables for a bigger party. Tell us how many people you are expecting and what the night is about, and we will shape the setup around it.",
+      "We host private events for 30 to 50 guests, and smaller group dinners too. We can set it up a few ways depending on your numbers and the mood you want. One long table so everyone can talk, or a cluster of tables for a bigger party. Tell us how many people you are expecting and what the night is about, and we will shape the setup around it.",
       "We are a dinner and bar room, so evenings are our thing. That makes us a strong pick for after-work parties, celebration dinners and late group nights at the weekend.",
     ],
   },
@@ -121,7 +121,7 @@ export const BLOCKS: Block[] = [
     paras: [
       "The bar is a real part of the night. Twelve house cocktails, a <a href=\"/wine-bar-alpharetta\">thirty-bottle wine list</a> and a deep spirits shelf. The Italian Job and the espresso martini are the usual openers.",
       "There is a happy hour menu Tuesday through Thursday from 4 to 6pm if your group wants to start early and keep it casual, which works well for after-work bookings.",
-      "On Friday live music plays from 7 to 10pm, and the whole room lifts. If your date is flexible, a Friday booking gives you music without arranging anything yourself. <a href=\"/live-music-fridays\">See what Friday looks like</a>.",
+      "On Friday live music plays from 7 to 10pm, and the whole room lifts. On Saturday there is live guitar from 6 to 9pm at Siena Saturday Social. If your date is flexible, either night gives you music without arranging anything yourself. <a href=\"/live-music-fridays\">See the live music nights</a>.",
     ],
   },
   {
@@ -148,7 +148,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "How many people can you take?",
-    a: "It depends on the date and how you want the room arranged, from a long table for one group to a cluster of tables for a bigger party. Send us your headcount and we will tell you what works.",
+    a: "We host private events for 30 to 50 guests, and smaller group dinners too. The setup depends on the date and how you want the room arranged, from a long table for one group to a cluster of tables for a bigger party. Send us your headcount and we will tell you what works.",
   },
   {
     q: "How do I book?",
@@ -160,7 +160,7 @@ export const FAQS: Faq[] = [
   },
   {
     q: "Can we have live music?",
-    a: "Live music plays on <a href=\"/live-music-fridays\">Friday nights</a> from 7 to 10pm as part of the normal evening. If your date is flexible, booking a Friday gets you music without arranging anything.",
+    a: "Live music plays on <a href=\"/live-music-fridays\">Friday nights</a> from 7 to 10pm, and live guitar plays on Saturdays from 6 to 9pm at Siena Saturday Social, as part of the normal evening. If your date is flexible, booking either night gets you music without arranging anything.",
   },
   {
     q: "Where are you and what are the hours?",

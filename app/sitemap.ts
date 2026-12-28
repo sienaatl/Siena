@@ -15,7 +15,7 @@ const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   // are not listed here because they already appear further down under the URLs they
   // were first published on; their content was rewritten rather than duplicated at a
   // second address.
-  { path: "/italian-restaurant-alpharetta", priority: 0.9, lastModified: "2026-10-25" },
+  { path: "/italian-restaurant-alpharetta", priority: 0.9, lastModified: "2026-12-28" },
 
   // Second batch, chosen from Search Console rather than guessed. "new restaurants"
   // and "downtown alpharetta" carry the most demand of anything the site does not
@@ -35,7 +35,7 @@ const PAGES: { path: string; priority: number; lastModified?: string }[] = [
   { path: "/dinner-alpharetta", priority: 0.7, lastModified: "2026-10-25" },
   { path: "/vegetarian-restaurant-alpharetta", priority: 0.7, lastModified: "2026-12-09" },
   { path: "/best-restaurants-alpharetta", priority: 0.8, lastModified: "2026-12-09" },
-  { path: "/private-dining-alpharetta", priority: 0.85, lastModified: "2026-12-09" },
+  { path: "/private-dining-alpharetta", priority: 0.85, lastModified: "2026-12-28" },
   { path: "/catering-alpharetta", priority: 0.85, lastModified: "2026-12-03" },
   { path: "/alpharetta-restaurant-week", priority: 0.3, lastModified: "2026-12-03" },
   { path: "/date-night-alpharetta", priority: 0.8, lastModified: "2026-12-09" },
